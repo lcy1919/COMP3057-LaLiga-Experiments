@@ -10,7 +10,7 @@ Dixon-Coles goal-distribution output head. A final system **E\*** (post hoc) ave
 strength and line-ups with the classical Dixon-Coles model. Betting odds are never used.
 
 This repository holds the experiments and their data: code, data, trained weights, every result file and the
-figures. The report, presentation video, proposal and development notes were submitted separately.
+figures. The report, presentation video, proposal and development notes are kept outside this repository.
 
 ## Folders
 

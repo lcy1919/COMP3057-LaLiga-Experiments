@@ -7,7 +7,7 @@
 | `tabpfn_weights/v2/` | 28 MB | `1_Source_Code/data/external/tabpfn_weights/v2/` | TabPFN v2 classifier weights, Prior Labs on Hugging Face |
 
 A copy of all three is kept on Google Drive and shared on request. The complete project, with these files included,
-was submitted on Moodle.
+is packaged separately for Moodle.
 
 ## Running in Google Colab
 

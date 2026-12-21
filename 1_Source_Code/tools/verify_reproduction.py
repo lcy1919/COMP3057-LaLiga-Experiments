@@ -107,7 +107,7 @@ def predictions():
     bad, skipped = [], ''
     for v, want in EXPECTED.items():
         if v == 'E*' and not X.LINEUPS.exists():                  # third-party line-ups not present (GitHub copy)
-            skipped = ' (E* skipped: needs the Transfermarkt line-up table, see HOSTING.md)'
+            skipped = 'E* skipped: needs the Transfermarkt line-up table, see HOSTING.md'
             continue
         r = P.predict_e_star('Real Madrid', 'Barcelona', '2024-10-26') if v == 'E*' else P.predict_match('Real Madrid', 'Barcelona', '2024-10-26', v)
         got = tuple(r['probabilities'][c] for c in ts.CLASSES)

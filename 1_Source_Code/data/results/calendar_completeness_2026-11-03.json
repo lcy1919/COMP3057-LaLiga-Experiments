@@ -1,0 +1,660 @@
+{
+ "checked_date_local": "2026-11-03",
+ "club_ids": {
+  "Celta": [
+   "940"
+  ],
+  "Malaga": [
+   "1084"
+  ],
+  "Mallorca": [
+   "237"
+  ],
+  "Espanol": [
+   "714"
+  ],
+  "Sevilla": [
+   "368"
+  ],
+  "Getafe": [
+   "3709"
+  ],
+  "Ath Bilbao": [
+   "621"
+  ],
+  "Betis": [
+   "150"
+  ],
+  "Barcelona": [
+   "131"
+  ],
+  "Sociedad": [
+   "681"
+  ],
+  "Levante": [
+   "3368"
+  ],
+  "Ath Madrid": [
+   "13"
+  ],
+  "Real Madrid": [
+   "418"
+  ],
+  "Valencia": [
+   "1049"
+  ],
+  "La Coruna": [
+   "897"
+  ],
+  "Osasuna": [
+   "331"
+  ],
+  "Vallecano": [
+   "367"
+  ],
+  "Granada": [
+   "16795"
+  ],
+  "Zaragoza": [
+   "142"
+  ],
+  "Valladolid": [
+   "366"
+  ],
+  "Almeria": [
+   "3302"
+  ],
+  "Villarreal": [
+   "1050"
+  ],
+  "Elche": [
+   "1531"
+  ],
+  "Eibar": [
+   "1533"
+  ],
+  "Cordoba": [
+   "993"
+  ],
+  "Las Palmas": [
+   "472"
+  ],
+  "Sp Gijon": [
+   "2448"
+  ],
+  "Alaves": [
+   "1108"
+  ],
+  "Leganes": [
+   "1244"
+  ],
+  "Girona": [
+   "12321"
+  ],
+  "Huesca": [
+   "5358"
+  ],
+  "Cadiz": [
+   "2687"
+  ],
+  "Oviedo": [
+   "2497"
+  ]
+ },
+ "unmapped_fd_teams": [
+  "Santander"
+ ],
+ "1a_comp_totals_vs_format": [
+  {
+   "comp": "CL",
+   "season": "2025",
+   "games": 188,
+   "expected": 189
+  },
+  {
+   "comp": "EL",
+   "season": "2020",
+   "games": 198,
+   "expected": 205
+  },
+  {
+   "comp": "EL",
+   "season": "2021",
+   "games": 139,
+   "expected": 141
+  },
+  {
+   "comp": "EL",
+   "season": "2025",
+   "games": 188,
+   "expected": 189
+  },
+  {
+   "comp": "UCOL",
+   "season": "2025",
+   "games": 152,
+   "expected": 153
+  }
+ ],
+ "1a_comp_totals": {
+  "CLQ_2012": 88,
+  "CLQ_2013": 88,
+  "CLQ_2014": 90,
+  "CLQ_2015": 92,
+  "CLQ_2016": 92,
+  "CLQ_2017": 94,
+  "CLQ_2018": 91,
+  "CLQ_2019": 91,
+  "CLQ_2020": 53,
+  "CLQ_2021": 93,
+  "CLQ_2022": 89,
+  "CLQ_2023": 89,
+  "CLQ_2024": 90,
+  "CLQ_2025": 92,
+  "CL_2012": 125,
+  "CL_2013": 125,
+  "CL_2014": 125,
+  "CL_2015": 125,
+  "CL_2016": 125,
+  "CL_2017": 125,
+  "CL_2018": 125,
+  "CL_2019": 119,
+  "CL_2020": 125,
+  "CL_2021": 125,
+  "CL_2022": 125,
+  "CL_2023": 125,
+  "CL_2024": 189,
+  "CL_2025": 188,
+  "ELQ_2012": 274,
+  "ELQ_2013": 274,
+  "ELQ_2014": 278,
+  "ELQ_2015": 270,
+  "ELQ_2016": 263,
+  "ELQ_2017": 268,
+  "ELQ_2018": 314,
+  "ELQ_2019": 314,
+  "ELQ_2020": 156,
+  "ELQ_2021": 36,
+  "ELQ_2022": 34,
+  "ELQ_2023": 34,
+  "ELQ_2024": 80,
+  "ELQ_2025": 82,
+  "EL_2012": 205,
+  "EL_2013": 205,
+  "EL_2014": 205,
+  "EL_2015": 205,
+  "EL_2016": 205,
+  "EL_2017": 205,
+  "EL_2018": 205,
+  "EL_2019": 197,
+  "EL_2020": 198,
+  "EL_2021": 139,
+  "EL_2022": 141,
+  "EL_2023": 141,
+  "EL_2024": 189,
+  "EL_2025": 188,
+  "ECLQ_2021": 282,
+  "ECLQ_2022": 274,
+  "ECLQ_2023": 276,
+  "ECLQ_2024": 256,
+  "ECLQ_2025": 256,
+  "UCOL_2021": 141,
+  "UCOL_2022": 141,
+  "UCOL_2023": 141,
+  "UCOL_2024": 153,
+  "UCOL_2025": 152,
+  "CDR_2012": 112,
+  "CDR_2013": 112,
+  "CDR_2014": 112,
+  "CDR_2015": 111,
+  "CDR_2016": 112,
+  "CDR_2017": 111,
+  "CDR_2018": 112,
+  "CDR_2019": 126,
+  "CDR_2020": 127,
+  "CDR_2021": 127,
+  "CDR_2022": 126,
+  "CDR_2023": 126,
+  "CDR_2024": 126,
+  "CDR_2025": 137,
+  "SUC_2012": 2,
+  "SUC_2013": 2,
+  "SUC_2014": 2,
+  "SUC_2015": 2,
+  "SUC_2016": 2,
+  "SUC_2017": 2,
+  "SUC_2018": 1,
+  "SUC_2019": 3,
+  "SUC_2020": 3,
+  "SUC_2021": 3,
+  "SUC_2022": 3,
+  "SUC_2023": 3,
+  "SUC_2024": 3,
+  "SUC_2025": 3,
+  "USC_2012": 1,
+  "USC_2013": 1,
+  "USC_2014": 1,
+  "USC_2015": 1,
+  "USC_2016": 1,
+  "USC_2017": 1,
+  "USC_2018": 1,
+  "USC_2019": 1,
+  "USC_2020": 1,
+  "USC_2021": 1,
+  "USC_2022": 1,
+  "USC_2023": 1,
+  "USC_2024": 1,
+  "USC_2025": 1,
+  "KLUB_2012": 8,
+  "KLUB_2013": 8,
+  "KLUB_2014": 8,
+  "KLUB_2015": 8,
+  "KLUB_2016": 8,
+  "KLUB_2017": 8,
+  "KLUB_2018": 8,
+  "KLUB_2019": 8,
+  "KLUB_2020": 7,
+  "KLUB_2021": 8,
+  "KLUB_2022": 7,
+  "KLUB_2023": 7,
+  "KLUB_2025": 63
+ },
+ "1b_group_stage": [
+  {
+   "season": "2020",
+   "club": "Sociedad",
+   "comp": "EL",
+   "group": "Group F",
+   "own_games": 5,
+   "expected_own": 6,
+   "group_games": 10,
+   "expected_group": 12,
+   "position": 2,
+   "next_expected": "knockout",
+   "next_found": "knockout",
+   "ok": false,
+   "missing_matchday_dates": [
+    "2020-10-22"
+   ],
+   "group_incomplete": true
+  }
+ ],
+ "1b_group_stage_checked": 98,
+ "1c_knockout_issues": [
+  {
+   "type": "skipped_round",
+   "season": "2014",
+   "club": "Oviedo",
+   "path": "CDR",
+   "skipped_ranks": [
+    3
+   ],
+   "own_rounds": [
+    [
+     "2014-09-03",
+     "CDR",
+     "First Round Replay"
+    ],
+    [
+     "2014-10-15",
+     "CDR",
+     "Third Round Replay"
+    ],
+    [
+     "2014-12-04",
+     "CDR",
+     "4th round 1st leg"
+    ],
+    [
+     "2014-12-17",
+     "CDR",
+     "4th round 2nd leg"
+    ]
+   ],
+   "club_in_laliga_that_season": false
+  },
+  {
+   "type": "legs",
+   "season": "2015",
+   "club": "Cadiz",
+   "path": "CDR",
+   "games": [
+    [
+     "2015-12-02",
+     "CDR",
+     "4th round 1st leg",
+     "Cádiz CF",
+     "Real Madrid"
+    ]
+   ],
+   "club_in_laliga_that_season": false
+  },
+  {
+   "type": "skipped_round",
+   "season": "2015",
+   "club": "Huesca",
+   "path": "CDR",
+   "skipped_ranks": [
+    4
+   ],
+   "own_rounds": [
+    [
+     "2015-09-10",
+     "CDR",
+     "Second Round Replay"
+    ],
+    [
+     "2015-12-03",
+     "CDR",
+     "4th round 1st leg"
+    ],
+    [
+     "2015-12-17",
+     "CDR",
+     "4th round 2nd leg"
+    ]
+   ],
+   "club_in_laliga_that_season": false
+  },
+  {
+   "type": "legs",
+   "season": "2015",
+   "club": "Real Madrid",
+   "path": "CDR",
+   "games": [
+    [
+     "2015-12-02",
+     "CDR",
+     "4th round 1st leg",
+     "Cádiz CF",
+     "Real Madrid"
+    ]
+   ],
+   "club_in_laliga_that_season": true
+  },
+  {
+   "type": "skipped_round",
+   "season": "2016",
+   "club": "Huesca",
+   "path": "CDR",
+   "skipped_ranks": [
+    4
+   ],
+   "own_rounds": [
+    [
+     "2016-09-08",
+     "CDR",
+     "Second Round Replay"
+    ],
+    [
+     "2016-12-01",
+     "CDR",
+     "intermediate stage 1st leg"
+    ],
+    [
+     "2016-12-20",
+     "CDR",
+     "intermediate stage 2nd leg"
+    ]
+   ],
+   "club_in_laliga_that_season": false
+  },
+  {
+   "type": "skipped_round",
+   "season": "2018",
+   "club": "Mallorca",
+   "path": "CDR",
+   "skipped_ranks": [
+    4
+   ],
+   "own_rounds": [
+    [
+     "2018-09-11",
+     "CDR",
+     "Second Round Replay"
+    ],
+    [
+     "2018-10-31",
+     "CDR",
+     "intermediate stage 1st leg"
+    ],
+    [
+     "2018-12-05",
+     "CDR",
+     "intermediate stage 2nd leg"
+    ]
+   ],
+   "club_in_laliga_that_season": false
+  },
+  {
+   "type": "last_tie_not_lost",
+   "season": "2025",
+   "club": "Ath Madrid",
+   "path": "CL",
+   "last": [
+    "2026-05-05",
+    "CL",
+    "Semi-Finals 2nd Leg",
+    "Arsenal FC",
+    "Atlético de Madrid",
+    "1",
+    "0",
+    "1:0"
+   ],
+   "club_in_laliga_that_season": true
+  },
+  {
+   "type": "last_tie_not_lost",
+   "season": "2025",
+   "club": "Vallecano",
+   "path": "UCOL",
+   "last": [
+    "2026-05-07",
+    "UCOL",
+    "Semi-Finals 2nd Leg",
+    "RC Strasbourg Alsace",
+    "Rayo Vallecano",
+    "0",
+    "1",
+    "0:1"
+   ],
+   "club_in_laliga_that_season": true
+  }
+ ],
+ "1c_ties_checked": 1564,
+ "1d_laliga_club_without_cdr": [],
+ "2_records": {
+  "duplicate_game_ids": 0,
+  "duplicate_date_pair": [],
+  "alias_ids_same_name": {},
+  "spanish_cup_europe_games": 2280,
+  "empty_scores_spanish": [],
+  "missing_club_id_spanish": {}
+ },
+ "3_same_day": [],
+ "4_one_day_gaps": [],
+ "5_season_profile_context_v2": {
+  "1213": {
+   "sides": 741,
+   "rest_le_3": 0.123,
+   "prev_nonleague": 0.229,
+   "mean_n14": 1.937
+  },
+  "1314": {
+   "sides": 760,
+   "rest_le_3": 0.217,
+   "prev_nonleague": 0.229,
+   "mean_n14": 2.005
+  },
+  "1415": {
+   "sides": 760,
+   "rest_le_3": 0.233,
+   "prev_nonleague": 0.226,
+   "mean_n14": 1.978
+  },
+  "1516": {
+   "sides": 760,
+   "rest_le_3": 0.243,
+   "prev_nonleague": 0.237,
+   "mean_n14": 2.114
+  },
+  "1617": {
+   "sides": 760,
+   "rest_le_3": 0.237,
+   "prev_nonleague": 0.203,
+   "mean_n14": 2.02
+  },
+  "1718": {
+   "sides": 760,
+   "rest_le_3": 0.236,
+   "prev_nonleague": 0.225,
+   "mean_n14": 2.062
+  },
+  "1819": {
+   "sides": 760,
+   "rest_le_3": 0.232,
+   "prev_nonleague": 0.228,
+   "mean_n14": 2.029
+  },
+  "1920": {
+   "sides": 760,
+   "rest_le_3": 0.32,
+   "prev_nonleague": 0.178,
+   "mean_n14": 2.172
+  },
+  "2021": {
+   "sides": 760,
+   "rest_le_3": 0.287,
+   "prev_nonleague": 0.204,
+   "mean_n14": 2.189
+  },
+  "2122": {
+   "sides": 760,
+   "rest_le_3": 0.25,
+   "prev_nonleague": 0.203,
+   "mean_n14": 1.913
+  },
+  "2223": {
+   "sides": 760,
+   "rest_le_3": 0.203,
+   "prev_nonleague": 0.172,
+   "mean_n14": 1.983
+  },
+  "2324": {
+   "sides": 760,
+   "rest_le_3": 0.163,
+   "prev_nonleague": 0.183,
+   "mean_n14": 1.888
+  },
+  "2425": {
+   "sides": 760,
+   "rest_le_3": 0.208,
+   "prev_nonleague": 0.213,
+   "mean_n14": 1.958
+  },
+  "2526": {
+   "sides": 760,
+   "rest_le_3": 0.178,
+   "prev_nonleague": 0.23,
+   "mean_n14": 1.951
+  }
+ },
+ "5_nonleague_games_laliga_clubs": {
+  "2012": {
+   "clubs": 20,
+   "nonleague_games": 171
+  },
+  "2013": {
+   "clubs": 20,
+   "nonleague_games": 185
+  },
+  "2014": {
+   "clubs": 20,
+   "nonleague_games": 182
+  },
+  "2015": {
+   "clubs": 20,
+   "nonleague_games": 192
+  },
+  "2016": {
+   "clubs": 20,
+   "nonleague_games": 175
+  },
+  "2017": {
+   "clubs": 20,
+   "nonleague_games": 177
+  },
+  "2018": {
+   "clubs": 20,
+   "nonleague_games": 180
+  },
+  "2019": {
+   "clubs": 20,
+   "nonleague_games": 149
+  },
+  "2020": {
+   "clubs": 20,
+   "nonleague_games": 156
+  },
+  "2021": {
+   "clubs": 20,
+   "nonleague_games": 161
+  },
+  "2022": {
+   "clubs": 20,
+   "nonleague_games": 153
+  },
+  "2023": {
+   "clubs": 20,
+   "nonleague_games": 152
+  },
+  "2024": {
+   "clubs": 20,
+   "nonleague_games": 174
+  },
+  "2025": {
+   "clubs": 20,
+   "nonleague_games": 189
+  }
+ },
+ "missing_games_impact": [
+  {
+   "club": "Sociedad",
+   "season": "2020",
+   "comp": "EL",
+   "date": "2020-10-22",
+   "date_quality": "matchday date",
+   "affected": [
+    {
+     "date": "2020-10-25",
+     "season": "2021",
+     "split": "train",
+     "side": "home",
+     "rest_days_now": 7,
+     "rest_days_true": 3,
+     "n7_now": 1,
+     "n14_now": 1,
+     "fields": [
+      "n14",
+      "n7",
+      "rest_days",
+      "prev_comp"
+     ]
+    },
+    {
+     "date": "2020-11-01",
+     "season": "2021",
+     "split": "train",
+     "side": "away",
+     "rest_days_now": 3,
+     "rest_days_true": 3,
+     "n7_now": 2,
+     "n14_now": 3,
+     "fields": [
+      "n14"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+{"file": "data/results/forward/retro_20261210T133115Z.csv", "sha256": "7a4aa3641d30067054116727800314d8d7c9a7af561865a5624918bfc223c7fc", "logged_utc": "2026-12-10T13:31:15+00:00", "kind": "retro", "matches": 152}
+{"file": "data/results/forward/2026-12-12_20261212T030958Z.csv", "sha256": "844e2bb578482a1a1657701a0107060da99392480f1dd010a3023413f657a217", "logged_utc": "2026-12-12T03:09:58+00:00", "kind": "blind", "matches": 9}

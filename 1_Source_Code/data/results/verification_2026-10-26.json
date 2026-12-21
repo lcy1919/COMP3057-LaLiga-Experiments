@@ -1,0 +1,474 @@
+{
+  "checked_date_local": "2026-10-26",
+  "sp1_structure": {
+    "1213": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1314": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1415": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1516": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1617": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1718": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1819": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1920": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2021": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2122": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2223": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2324": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2425": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2526": {
+      "rows": 380,
+      "teams": 20,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2627": {
+      "rows": 89,
+      "teams": 20,
+      "complete_double_round_robin": false,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    }
+  },
+  "sp2_structure": {
+    "1213": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1314": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1415": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1516": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1617": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1718": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1819": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "1920": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2021": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2122": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2223": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2324": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2425": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2526": {
+      "rows": 462,
+      "teams": 22,
+      "complete_double_round_robin": true,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    },
+    "2627": {
+      "rows": 110,
+      "teams": 22,
+      "complete_double_round_robin": false,
+      "duplicate_pairs": 0,
+      "team_twice_same_day": 0,
+      "ftr_mismatch": 0
+    }
+  },
+  "promoted_team_rank_in_previous_segunda": {
+    "1314": {
+      "Almeria": 3,
+      "Elche": 1,
+      "Villarreal": 2
+    },
+    "1415": {
+      "Cordoba": 7,
+      "Eibar": 1,
+      "La Coruna": 2
+    },
+    "1516": {
+      "Betis": 1,
+      "Las Palmas": 4,
+      "Sp Gijon": 2
+    },
+    "1617": {
+      "Alaves": 1,
+      "Leganes": 2,
+      "Osasuna": 6
+    },
+    "1718": {
+      "Getafe": 3,
+      "Girona": 2,
+      "Levante": 1
+    },
+    "1819": {
+      "Huesca": 2,
+      "Valladolid": 5,
+      "Vallecano": 1
+    },
+    "1920": {
+      "Granada": 2,
+      "Mallorca": 5,
+      "Osasuna": 1
+    },
+    "2021": {
+      "Cadiz": 2,
+      "Elche": 6,
+      "Huesca": 1
+    },
+    "2122": {
+      "Espanol": 1,
+      "Mallorca": 2,
+      "Vallecano": 6
+    },
+    "2223": {
+      "Almeria": 1,
+      "Girona": 7,
+      "Valladolid": 2
+    },
+    "2324": {
+      "Alaves": 4,
+      "Granada": 1,
+      "Las Palmas": 2
+    },
+    "2425": {
+      "Espanol": 4,
+      "Leganes": 1,
+      "Valladolid": 2
+    },
+    "2526": {
+      "Elche": 2,
+      "Levante": 1,
+      "Oviedo": 4
+    },
+    "2627": {
+      "La Coruna": 2,
+      "Malaga": 4,
+      "Santander": 1
+    }
+  },
+  "football_data_vs_transfermarkt": {
+    "counts": {
+      "checked": 5320,
+      "score_equal": 5320,
+      "date_equal": 5318
+    },
+    "team_names_mapped": 33,
+    "ambiguous_name_votes": {},
+    "issues": [
+      [
+        "2223",
+        "2022-12-29",
+        "Ath Madrid",
+        "Elche",
+        "2022-12-30",
+        "2",
+        "0"
+      ],
+      [
+        "2324",
+        "2023-12-11",
+        "Granada",
+        "Ath Bilbao",
+        "2023-12-10",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "feature_recompute": {
+    "rows": 5409,
+    "max_abs_diff": 0.0,
+    "rows_differing": 0
+  },
+  "feature_leakage_perturbation": {
+    "keys_on_or_before_checked": 59130,
+    "keys_on_or_before_changed": 0,
+    "later_keys_changed": 831
+  },
+  "absence_leakage_perturbation": {
+    "perturbed_games": 150,
+    "own_feature_changed": 0,
+    "next_game_feature_changed": 150
+  },
+  "metric_vs_sklearn": {
+    "accuracy": [
+      0.31,
+      0.31
+    ],
+    "macro_f1": [
+      0.309511,
+      0.309511
+    ],
+    "log_loss": [
+      1.56705,
+      1.56705
+    ],
+    "brier": [
+      0.859698,
+      0.859698
+    ]
+  },
+  "model_sanity": {
+    "sklearn_logreg_val": {
+      "accuracy": 0.5210526315789473,
+      "macro_f1": 0.39719871868550594,
+      "log_loss": 1.0121572017669678,
+      "brier": 0.6050831597317319,
+      "recall": {
+        "H": 0.8402366863905325,
+        "D": 0.030927835051546393,
+        "A": 0.4649122807017544
+      },
+      "predicted_share": {
+        "H": 0.7052631578947368,
+        "D": 0.018421052631578946,
+        "A": 0.27631578947368424
+      }
+    },
+    "mlp_on_shuffled_labels_val": {
+      "accuracy": 0.44298245614035087,
+      "macro_f1": 0.20466024638175728,
+      "log_loss": 1.0679271618525188
+    },
+    "mlp_with_noisy_label_feature_val": {
+      "accuracy": 0.9815789473684211,
+      "macro_f1": 0.9806807656256066,
+      "log_loss": 0.051997702568769455,
+      "brier": 0.023996249945192453,
+      "recall": {
+        "H": 0.9763313609467456,
+        "D": 0.979381443298969,
+        "A": 0.9912280701754386
+      },
+      "predicted_share": {
+        "H": 0.4368421052631579,
+        "D": 0.2578947368421053,
+        "A": 0.30526315789473685
+      }
+    },
+    "mlp_val_calibration": {
+      "bins[lo,hi,n,mean_conf,accuracy]": [
+        [
+          0.33,
+          0.47,
+          193,
+          0.405,
+          0.487
+        ],
+        [
+          0.47,
+          0.6,
+          126,
+          0.524,
+          0.452
+        ],
+        [
+          0.6,
+          0.73,
+          53,
+          0.661,
+          0.736
+        ],
+        [
+          0.73,
+          0.87,
+          7,
+          0.776,
+          1.0
+        ],
+        [
+          0.87,
+          1.0,
+          1,
+          0.871,
+          1.0
+        ]
+      ],
+      "ece": 0.0803,
+      "mean_prob_vs_share": {
+        "H": [
+          0.445,
+          0.445
+        ],
+        "D": [
+          0.257,
+          0.255
+        ],
+        "A": [
+          0.297,
+          0.3
+        ]
+      }
+    }
+  }
+}

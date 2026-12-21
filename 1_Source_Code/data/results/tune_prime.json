@@ -1,0 +1,665 @@
+{
+ "protocol": "Equal-budget tuning of the four B' variants (plan C: B + both teams' pre-match Elo), as run_variants.py did for B.\n\nconfigs/variants.json x configs/grid.json -> 4 x 8 specs on B' inputs (plan_c.fold_inputs), each on all 9 walk-forward\nfolds with 5 seeds. Selection: lowest ensemble log loss on folds 1-8; fold 9 (2024/25) is confirmation; the nested\nestimate (fold v uses the config best on folds 1..v-1, folds 2-9) is free of selection bias. 2025/26 and 2026/27 are\nnever loaded. Writes data/results/tune_prime.json and configs/tuned_specs_prime.json (never overwritten silently;\n--overwrite to replace). Predictions are cached under data/results/tune_prime/.\nUsage: tune_prime.py [--overwrite]",
+ "grid": [
+  {
+   "dropout": 0.2,
+   "hidden": 32,
+   "lr": 0.001
+  },
+  {
+   "dropout": 0.2,
+   "hidden": 32,
+   "lr": 0.003
+  },
+  {
+   "dropout": 0.2,
+   "hidden": 64,
+   "lr": 0.001
+  },
+  {
+   "dropout": 0.2,
+   "hidden": 64,
+   "lr": 0.003
+  },
+  {
+   "dropout": 0.4,
+   "hidden": 32,
+   "lr": 0.001
+  },
+  {
+   "dropout": 0.4,
+   "hidden": 32,
+   "lr": 0.003
+  },
+  {
+   "dropout": 0.4,
+   "hidden": 64,
+   "lr": 0.001
+  },
+  {
+   "dropout": 0.4,
+   "hidden": 64,
+   "lr": 0.003
+  }
+ ],
+ "tuning_table": {
+  "B'": [
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9966236352920532,
+    "confirmation_log_loss": 0.9826986789703369
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9975661635398865,
+    "confirmation_log_loss": 0.9840027093887329
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9987926483154297,
+    "confirmation_log_loss": 0.9860031008720398
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9988515973091125,
+    "confirmation_log_loss": 0.9857820272445679
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9948741793632507,
+    "confirmation_log_loss": 0.9835836291313171
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.995490550994873,
+    "confirmation_log_loss": 0.9821146726608276
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.99606853723526,
+    "confirmation_log_loss": 0.9850108623504639
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9970516562461853,
+    "confirmation_log_loss": 0.984700083732605
+   }
+  ],
+  "B'+M1": [
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9977583289146423,
+    "confirmation_log_loss": 0.9866790771484375
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9971477389335632,
+    "confirmation_log_loss": 0.9861937165260315
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9977743029594421,
+    "confirmation_log_loss": 0.9847537279129028
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9977935552597046,
+    "confirmation_log_loss": 0.984495222568512
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9982314109802246,
+    "confirmation_log_loss": 0.9897600412368774
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9977714419364929,
+    "confirmation_log_loss": 0.9899081587791443
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9985383749008179,
+    "confirmation_log_loss": 0.9849442839622498
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9972352385520935,
+    "confirmation_log_loss": 0.9857608079910278
+   }
+  ],
+  "B'+M2": [
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9915726780891418,
+    "confirmation_log_loss": 0.9864471554756165
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.991506814956665,
+    "confirmation_log_loss": 0.9871646165847778
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9923555254936218,
+    "confirmation_log_loss": 0.988844633102417
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9929326772689819,
+    "confirmation_log_loss": 0.9864614605903625
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9904580116271973,
+    "confirmation_log_loss": 0.9870455265045166
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.990630567073822,
+    "confirmation_log_loss": 0.9867591261863708
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9912112355232239,
+    "confirmation_log_loss": 0.9861174821853638
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9916216135025024,
+    "confirmation_log_loss": 0.9880985617637634
+   }
+  ],
+  "B'+M1+M2": [
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9922178387641907,
+    "confirmation_log_loss": 0.9847950339317322
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9929365515708923,
+    "confirmation_log_loss": 0.9863312840461731
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9929700493812561,
+    "confirmation_log_loss": 0.988437831401825
+   },
+   {
+    "config": {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9917594790458679,
+    "confirmation_log_loss": 0.9883959293365479
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9919653534889221,
+    "confirmation_log_loss": 0.9849567413330078
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9926643967628479,
+    "confirmation_log_loss": 0.9864481091499329
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    "selection_log_loss": 0.9924018383026123,
+    "confirmation_log_loss": 0.9852609634399414
+   },
+   {
+    "config": {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    "selection_log_loss": 0.9933968186378479,
+    "confirmation_log_loss": 0.9864977598190308
+   }
+  ]
+ },
+ "selected": {
+  "B'": {
+   "dropout": 0.4,
+   "hidden": 32,
+   "lr": 0.001
+  },
+  "B'+M1": {
+   "kind": "gated",
+   "drop": "absence",
+   "dropout": 0.2,
+   "hidden": 32,
+   "lr": 0.003
+  },
+  "B'+M2": {
+   "head": "dc",
+   "dropout": 0.4,
+   "hidden": 32,
+   "lr": 0.001
+  },
+  "B'+M1+M2": {
+   "kind": "gated",
+   "head": "dc",
+   "drop": "absence",
+   "dropout": 0.2,
+   "hidden": 64,
+   "lr": 0.003
+  }
+ },
+ "summary": {
+  "B'": {
+   "config": {
+    "dropout": 0.4,
+    "hidden": 32,
+    "lr": 0.001
+   },
+   "selection_folds_log_loss_optimistic": 0.9948741793632507,
+   "confirmation_2024_25_log_loss": 0.9835836291313171,
+   "all_9_folds_log_loss_optimistic": 0.9936197400093079,
+   "nested_folds_2_9_log_loss": 0.9997725025542374,
+   "nested_picks": [
+    {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    }
+   ],
+   "untuned_all_9_folds_log_loss": 0.9960591197013855,
+   "untuned_folds_2_9_log_loss": 1.001310110092163
+  },
+  "B'+M1": {
+   "config": {
+    "dropout": 0.2,
+    "hidden": 32,
+    "lr": 0.003
+   },
+   "selection_folds_log_loss_optimistic": 0.9971477389335632,
+   "confirmation_2024_25_log_loss": 0.9861937165260315,
+   "all_9_folds_log_loss_optimistic": 0.995930552482605,
+   "nested_folds_2_9_log_loss": 1.0034370961421366,
+   "nested_picks": [
+    {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.2,
+     "hidden": 32,
+     "lr": 0.003
+    }
+   ],
+   "untuned_all_9_folds_log_loss": 0.995930552482605,
+   "untuned_folds_2_9_log_loss": 1.0023897886276245,
+   "vs_B'_nested_folds_2_9": {
+    "cluster_bootstrap": [
+     0.0036645935878990904,
+     -3.3667146206808916e-05,
+     0.007882433495619089
+    ],
+    "fold_t": {
+     "mean": 0.0036645935878990904,
+     "ci95": [
+      -0.0015460818380741027,
+      0.008875269013872283
+     ],
+     "folds_below_zero": 2,
+     "folds": 8
+    }
+   }
+  },
+  "B'+M2": {
+   "config": {
+    "dropout": 0.4,
+    "hidden": 32,
+    "lr": 0.001
+   },
+   "selection_folds_log_loss_optimistic": 0.9904580116271973,
+   "confirmation_2024_25_log_loss": 0.9870455265045166,
+   "all_9_folds_log_loss_optimistic": 0.990078866481781,
+   "nested_folds_2_9_log_loss": 0.9955747387543517,
+   "nested_picks": [
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    }
+   ],
+   "untuned_all_9_folds_log_loss": 0.9910032153129578,
+   "untuned_folds_2_9_log_loss": 0.9960995316505432,
+   "vs_B'_nested_folds_2_9": {
+    "cluster_bootstrap": [
+     -0.0041977637998857785,
+     -0.008318637911916563,
+     -0.0001513947022000426
+    ],
+    "fold_t": {
+     "mean": -0.0041977637998857785,
+     "ci95": [
+      -0.009376645502462595,
+      0.0009811179026910383
+     ],
+     "folds_below_zero": 5,
+     "folds": 8
+    }
+   }
+  },
+  "B'+M1+M2": {
+   "config": {
+    "dropout": 0.2,
+    "hidden": 64,
+    "lr": 0.003
+   },
+   "selection_folds_log_loss_optimistic": 0.9917594790458679,
+   "confirmation_2024_25_log_loss": 0.9883959293365479,
+   "all_9_folds_log_loss_optimistic": 0.9913857579231262,
+   "nested_folds_2_9_log_loss": 0.9983908098289057,
+   "nested_picks": [
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.4,
+     "hidden": 32,
+     "lr": 0.001
+    },
+    {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.003
+    },
+    {
+     "dropout": 0.2,
+     "hidden": 64,
+     "lr": 0.003
+    }
+   ],
+   "untuned_all_9_folds_log_loss": 0.9911866784095764,
+   "untuned_folds_2_9_log_loss": 0.9979731440544128,
+   "vs_B'_nested_folds_2_9": {
+    "cluster_bootstrap": [
+     -0.0013816927253317676,
+     -0.0072798470400371835,
+     0.0033600595702208778
+    ],
+    "fold_t": {
+     "mean": -0.0013816927253317679,
+     "ci95": [
+      -0.008412167338506447,
+      0.005648781887842911
+     ],
+     "folds_below_zero": 3,
+     "folds": 8
+    }
+   }
+  }
+ },
+ "ablation_2x2": {
+  "confirmation_2024_25": {
+   "log_loss": {
+    "B": 0.9835836291313171,
+    "B+M1": 0.9861937165260315,
+    "B+M2": 0.9870455265045166,
+    "B+M1+M2": 0.9883959293365479
+   },
+   "M1_main_effect": 0.0019802451133728027,
+   "M2_main_effect": 0.00283205509185791,
+   "interaction": -0.0012596845626831055
+  },
+  "nested_folds_2_9": {
+   "log_loss": {
+    "B": 0.9997725025542374,
+    "B+M1": 1.0034370961421366,
+    "B+M2": 0.9955747387543517,
+    "B+M1+M2": 0.9983908098289057
+   },
+   "M1_main_effect": 0.003240332331226614,
+   "M2_main_effect": -0.004622025056558343,
+   "interaction": -0.0008485225133451069
+  }
+ }
+}

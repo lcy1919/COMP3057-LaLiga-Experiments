@@ -1,0 +1,745 @@
+{
+  "checked_date_local": "2026-10-26",
+  "availability_commit": "5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd",
+  "purpose": "raw download audit only; no features or models",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/athletic-bilbao.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\athletic-bilbao.json",
+      "bytes": 155681,
+      "sha256": "97a42eb0ad20a0c6652906d03f0e294a995491ab7a1a36a716a79ec88b2f7032"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/atletico-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\atletico-madrid.json",
+      "bytes": 202416,
+      "sha256": "8c29fe2393667c39d9af161de610d23d521bf171f70d51d18ac070d4244e17db"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/ca-osasuna.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\ca-osasuna.json",
+      "bytes": 161267,
+      "sha256": "d9101926642e4842fc521b543cbc2535dc43495bf4b6fb58975d39a87d585c96"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/celta-vigo.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\celta-vigo.json",
+      "bytes": 173679,
+      "sha256": "c9132e68f01fc19f42c8bf1e428a37cc2f078afd09407acc5665f45234312e55"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/deportivo-alaves.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\deportivo-alaves.json",
+      "bytes": 148123,
+      "sha256": "d512f47d080a96ee00c97f7a11bc67a9f5fb4eded68aa9db213e9a34f606f438"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/fc-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\fc-barcelona.json",
+      "bytes": 193607,
+      "sha256": "18a33b8a87169f3477e4d3fe16d1590054223e3077b60632aadaaabd497417b3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/fc-cadiz.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\fc-cadiz.json",
+      "bytes": 172508,
+      "sha256": "3541b26208300438a7af0f2f14b92aa2b2aca825c8aa919928b586e68b4d2cb0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/fc-elche.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\fc-elche.json",
+      "bytes": 170596,
+      "sha256": "5c1e9d5d0b49f7dea057782c17fdc79b73489c74e4843a6fb9541a311792b3ab"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/fc-getafe.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\fc-getafe.json",
+      "bytes": 137264,
+      "sha256": "a0787ca72bf8cc911bcd5cf5ae6a74332b8b4f6142413cbb661bb1decdeda406"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/fc-granada.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\fc-granada.json",
+      "bytes": 279496,
+      "sha256": "9dee7d64c636f9efeb309def9e5a33f95a9d593bd30a667127cf9f356f22646c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/fc-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\fc-sevilla.json",
+      "bytes": 217124,
+      "sha256": "348a286235cee62391355385a56c067fa4b3bc1b6bdd609bd27a8cba3e8774d0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/fc-valencia.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\fc-valencia.json",
+      "bytes": 153030,
+      "sha256": "192feee338eb9b7c267923545292ed8ac1c053b35f33d38fa1107e45456ca50e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/fc-villarreal.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\fc-villarreal.json",
+      "bytes": 225931,
+      "sha256": "0c06040d6f1b400753324e7d5849372c5da29f5e4fb2019a1d931d0eb3d9fb1e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/real-betis-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\real-betis-sevilla.json",
+      "bytes": 153438,
+      "sha256": "046d5b43719dda061b4b43bc1179b98e012709c300ed21eff663cde4b3efac11"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/real-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\real-madrid.json",
+      "bytes": 220472,
+      "sha256": "4ec2edc274e040eb0e284d04f8bc13fb9c995ddd39f85db04b4f20849affed09"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/real-sociedad-san-sebastian.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\real-sociedad-san-sebastian.json",
+      "bytes": 206888,
+      "sha256": "90e681d25cf19d0666d7e2a7387a9716525d7005d855ea9c959e53ebd96f83d8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/real-valladolid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\real-valladolid.json",
+      "bytes": 181746,
+      "sha256": "cb20454a0006f5451ae31ff3d43f1876978c06a7edd247dd936d812eb8fde5b0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/sd-eibar.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\sd-eibar.json",
+      "bytes": 142671,
+      "sha256": "dd48937166502f3f990752d376f80dd352fbb96d2a8bde797442fb1926923ed7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/sd-huesca.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\sd-huesca.json",
+      "bytes": 141739,
+      "sha256": "8ad0fb4da3d490239bed4f470c50b9b90dac6460317df2fe9a54fa30bf388ce7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2020/ud-levante.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2020\\ud-levante.json",
+      "bytes": 157211,
+      "sha256": "89b002486a16f4939ec57e43b75e6c069f56bd52d1a663104149feea9d1d663e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/athletic-bilbao.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\athletic-bilbao.json",
+      "bytes": 155007,
+      "sha256": "d7f883a119c430a397d6aaf16f730acac1eaf1e2c78db311a8a7b52ab3470004"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/atletico-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\atletico-madrid.json",
+      "bytes": 242699,
+      "sha256": "f180918f3304fe91ae419c95292439d0838cbda01f531fcc88451c2704a34efb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/ca-osasuna.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\ca-osasuna.json",
+      "bytes": 136498,
+      "sha256": "04075342b93ff67054c9036ba53575ae5afc109a623e14671a00a21dc3c821fd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/celta-vigo.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\celta-vigo.json",
+      "bytes": 141818,
+      "sha256": "aab80e437576f243b5edc6a45067b8e387ffc1b92bf9e550718085c8c2a0dbde"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/deportivo-alaves.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\deportivo-alaves.json",
+      "bytes": 178138,
+      "sha256": "c940c2671b3b1286d1bf6c9af75d942f12f07a10d7c2b9827b0ac2636c58be45"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/espanyol-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\espanyol-barcelona.json",
+      "bytes": 161800,
+      "sha256": "3f99419c093d0d09cd32e6a2328db35b8d6101ec13bcc4fb933000f80ee72789"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/fc-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\fc-barcelona.json",
+      "bytes": 292757,
+      "sha256": "35b1be3a5fe8b90729da2bf638e94f5a63bb3bda623ed21f0e549738c0a104d9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/fc-cadiz.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\fc-cadiz.json",
+      "bytes": 161376,
+      "sha256": "60e9007f8f86ee3d96268642ac51dfd2cd43ea33c0b1b4e797b79320a137f368"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/fc-elche.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\fc-elche.json",
+      "bytes": 156559,
+      "sha256": "3e318b773966a647715019e1f0fdc7224919682f701ab127394161d00465057d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/fc-getafe.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\fc-getafe.json",
+      "bytes": 178097,
+      "sha256": "96d05e52869b8fbfe8f140a3a5d4286543a9735a0c7d7453809cac7e00ff0f4c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/fc-granada.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\fc-granada.json",
+      "bytes": 161374,
+      "sha256": "e0d80691e4aa42dc8bdf9e136afc768565879fd10c4b15bb5eb20836db202643"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/fc-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\fc-sevilla.json",
+      "bytes": 250630,
+      "sha256": "b411c32579e76ca4fc93ae1b0ffe9de9605c60cc1b207ae0292770a9a75bd78b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/fc-valencia.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\fc-valencia.json",
+      "bytes": 210621,
+      "sha256": "d1c1324a3e24928e30a67e4a476b8b6d9f9a1d406a2c2ec9b5985580160f1d82"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/fc-villarreal.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\fc-villarreal.json",
+      "bytes": 228014,
+      "sha256": "fb374b9220558ba6926d5b3f5394d3e9304a27c8fc7386f02f5a5e0ee07c15e2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/rayo-vallecano.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\rayo-vallecano.json",
+      "bytes": 164933,
+      "sha256": "e7cb0d01dd31fd7afc45ebf91c83b7876b0099ffb8e38956e32425399105c56d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/rcd-mallorca.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\rcd-mallorca.json",
+      "bytes": 181300,
+      "sha256": "f1849b61762e71e6450952d56bd016ffe02519f73844bbadd8fc1c7ff041be06"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/real-betis-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\real-betis-sevilla.json",
+      "bytes": 222435,
+      "sha256": "5b95988fc073c64fca710bad9cd02e5d88f44eb2e4110090868e4cd7ee4c4473"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/real-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\real-madrid.json",
+      "bytes": 226684,
+      "sha256": "92cb2e12fbbf1ab31602eb8691d0d82c32635a3f9f3683a017cc6cc6dbeb3917"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/real-sociedad-san-sebastian.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\real-sociedad-san-sebastian.json",
+      "bytes": 228019,
+      "sha256": "aea2ffba4c1563996e823d5d6ab141047a23fde940bd2f4dbe57b2b48de6c186"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2021/ud-levante.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2021\\ud-levante.json",
+      "bytes": 176116,
+      "sha256": "ba845299c3d9d6454ba4ed4764cb5cb497a6d66541b87215c5a549603d0aecec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/athletic-bilbao.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\athletic-bilbao.json",
+      "bytes": 147749,
+      "sha256": "a31d4123b98488f997504574848381eab86481f2d18d32135841dc9ab631f34e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/atletico-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\atletico-madrid.json",
+      "bytes": 209213,
+      "sha256": "62cbb6bc1e27886d71b515757953182c738a99e9bae3b58c7ec96fdc4f5ede15"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/ca-osasuna.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\ca-osasuna.json",
+      "bytes": 148516,
+      "sha256": "d6e4497b016987c49b5b0d6f0010790b9c9ea00646e226155ce4623aa5c065bf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/celta-vigo.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\celta-vigo.json",
+      "bytes": 153152,
+      "sha256": "b115937f472f1c348249bbd9197a30e7ebad625d5c326ab457cb6b9e345d60f9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/espanyol-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\espanyol-barcelona.json",
+      "bytes": 160345,
+      "sha256": "939d3a90ca5508617ee8de774fd2e46bd86d6a10b554cc8485d0c4695939ac70"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/fc-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\fc-barcelona.json",
+      "bytes": 244021,
+      "sha256": "aa42b3d0bfda81934f9da644cd42a656f22921ccb4e685bfb487afb6cfa51850"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/fc-cadiz.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\fc-cadiz.json",
+      "bytes": 194401,
+      "sha256": "1e0e7e033cfbd10ffb58217d5270ceb68e6c76b57cd7fe0eecda57e015ad493b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/fc-elche.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\fc-elche.json",
+      "bytes": 168838,
+      "sha256": "98ee391e8602ed81570fee9d509d9fb5a3ef4ad7a38dd8952a2cb0b632347596"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/fc-getafe.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\fc-getafe.json",
+      "bytes": 143402,
+      "sha256": "79e70ebf80e379189799b426d1026f8e2e42db8dfb1cb124161c1b96f8274d45"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/fc-girona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\fc-girona.json",
+      "bytes": 157876,
+      "sha256": "3b72fc67c922df699ac4926e0b9f5361b8d5609881f2cd05f56c99feb053894b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/fc-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\fc-sevilla.json",
+      "bytes": 270110,
+      "sha256": "08c634144397c9832fa340972009818ac66038480058caa5ccb93243d7955da4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/fc-valencia.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\fc-valencia.json",
+      "bytes": 180562,
+      "sha256": "3e8e9926da52a8ef8c9e262318fc5f30f453abd318b8b47a8b9415b691a5f1d3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/fc-villarreal.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\fc-villarreal.json",
+      "bytes": 244437,
+      "sha256": "87880c90c57f4c4ad705b684a0ff2da36bc725e7de010446302ab2254ec1c15a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/rayo-vallecano.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\rayo-vallecano.json",
+      "bytes": 120416,
+      "sha256": "795ca86c6b09a75e7bacb73210e110ae4df93af3d8d30505978ffe601827fb80"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/rcd-mallorca.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\rcd-mallorca.json",
+      "bytes": 163714,
+      "sha256": "57114c4af8994ec3176c9ba87ff5a6e87cea7d6105a732bccd1a0791341d477e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/real-betis-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\real-betis-sevilla.json",
+      "bytes": 203757,
+      "sha256": "217d281c38fa8c2704e74c7a77325eec60c2c6b2ca051d24916ab1776d5338ec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/real-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\real-madrid.json",
+      "bytes": 246367,
+      "sha256": "b9145ae16327a8fb2b86115159cbe4e8e0a877986923fa0b935327a2f919b177"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/real-sociedad-san-sebastian.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\real-sociedad-san-sebastian.json",
+      "bytes": 213053,
+      "sha256": "5adaee6fa483b6dc12f19037166cf621c2b89591aef7b67364eee0d2048ec85d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/real-valladolid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\real-valladolid.json",
+      "bytes": 177619,
+      "sha256": "9a9bbd0e1ce40a101ab099a724968e6640d69ebbf9c3f728b383676d1102047a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2022/ud-almeria.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2022\\ud-almeria.json",
+      "bytes": 145557,
+      "sha256": "8c4256338ff9b957c667875cc0570ad753e0e3b4bde703ace48af1dc6987742a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/athletic-bilbao.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\athletic-bilbao.json",
+      "bytes": 151237,
+      "sha256": "c9f096b236f4c73727c9e96d589af5265959b8b817f9e972e8562aab51dab1e7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/atletico-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\atletico-madrid.json",
+      "bytes": 255502,
+      "sha256": "47b1427ee1e8dce4e488ef5b0bf1a8ddca380fa353f57c35eb093f80550ac87e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/ca-osasuna.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\ca-osasuna.json",
+      "bytes": 154251,
+      "sha256": "5e8b9ee2cf51f89aed14b299b6e7103c8d6707a2e2982f2a92b40e954494e4a9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/celta-vigo.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\celta-vigo.json",
+      "bytes": 176752,
+      "sha256": "24dc50a133a784e3561d33f43a27b48b55a5cafe6927307ba47e546e2181f7a5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/deportivo-alaves.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\deportivo-alaves.json",
+      "bytes": 182426,
+      "sha256": "a30137bfa11c6c5acd5635788cad81f340b5c44c265985e1e6bff61940cd8d95"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/fc-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\fc-barcelona.json",
+      "bytes": 227969,
+      "sha256": "422a8c19abc0d59abd8c50b34b37e89f78f2132e207a755f0d803e7932e455bf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/fc-cadiz.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\fc-cadiz.json",
+      "bytes": 183805,
+      "sha256": "099655922bd345a5922cf27b002ad237d1df3985722a4a4aefd1f6db75512aa7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/fc-getafe.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\fc-getafe.json",
+      "bytes": 176484,
+      "sha256": "489953d2e937521cb94596a7e915f84704ad5ec1eec0dd715e6cdb648120c14b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/fc-girona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\fc-girona.json",
+      "bytes": 168194,
+      "sha256": "6aecef230e7bd88d2162acecca1531dae031e6bb6119f38f6a1ccb6d9c8ccb61"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/fc-granada.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\fc-granada.json",
+      "bytes": 185218,
+      "sha256": "d17f1967a3d10a1863c149bc4bbe38070df9770991862e6ea0cd7149409bac41"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/fc-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\fc-sevilla.json",
+      "bytes": 277471,
+      "sha256": "23a91a8a9a6941139069fd73a2d3e7949e6243f89fc79c787073688439fa3626"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/fc-valencia.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\fc-valencia.json",
+      "bytes": 160631,
+      "sha256": "fc9b0ff09ce2ee91382e79e1b9bd8eceffc10ab7071c163c5a5ce169a314d23a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/fc-villarreal.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\fc-villarreal.json",
+      "bytes": 208694,
+      "sha256": "cef06f61a92f4e921770416dc106977922b8181459878151e12bbd1665f748f2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/rayo-vallecano.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\rayo-vallecano.json",
+      "bytes": 126722,
+      "sha256": "e04c592518a1e33dd00c375d3934053717067a1a123b1f08b8decb9251e6ffdf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/rcd-mallorca.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\rcd-mallorca.json",
+      "bytes": 163169,
+      "sha256": "3c394e202d20ffffa3bce138002de6d5f93e19be6397013166319f9c2feef9cb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/real-betis-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\real-betis-sevilla.json",
+      "bytes": 231606,
+      "sha256": "baf0b0b6bc202e336c45be42767b6a8c2b0ec95aa2eae65f578cfbe4561799ec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/real-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\real-madrid.json",
+      "bytes": 229082,
+      "sha256": "2eb03fe95d71051d2b7557dae1e7df0fb102322f2a450e1ae82575c7bbfedb62"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/real-sociedad-san-sebastian.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\real-sociedad-san-sebastian.json",
+      "bytes": 235647,
+      "sha256": "4bb269bd5d99c9fa3b29d5a36b68a84231238e04e93d03672e73cffdec5a2954"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/ud-almeria.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\ud-almeria.json",
+      "bytes": 171273,
+      "sha256": "fb3a304eca8c73a4f8df7e7e1a048f3e6637aba67cabb72837bf56c13fd96d15"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2023/ud-las-palmas.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2023\\ud-las-palmas.json",
+      "bytes": 149667,
+      "sha256": "3df510cefe879950d234892d975e5310a8145c1019d4a51328bcd4d5b73286cf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/athletic-bilbao.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\athletic-bilbao.json",
+      "bytes": 200957,
+      "sha256": "d0c64f8e6b76ff17693ab7a7cf448c7d5ba5631d6bf3411b5e4b205ff74cff53"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/atletico-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\atletico-madrid.json",
+      "bytes": 240834,
+      "sha256": "8bb5484a67ad0f8638e1e2747ea688ed1c2abbc987b14ac5b367afa56453188f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/ca-osasuna.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\ca-osasuna.json",
+      "bytes": 144713,
+      "sha256": "2517cf300dc54e1c9413bdf9e4653d4f3d0bd408782ee8c60bc0799aa80be467"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/cd-leganes.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\cd-leganes.json",
+      "bytes": 158568,
+      "sha256": "7ee5685952f3cf5670420bfc62395c17fe2a0dbd1ab2e469d3e1a622e9ecf4d7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/celta-vigo.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\celta-vigo.json",
+      "bytes": 150325,
+      "sha256": "a726810eb0c39ed79217143509ed716388aa52c4aca26f39c4871d8324db485a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/deportivo-alaves.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\deportivo-alaves.json",
+      "bytes": 148915,
+      "sha256": "46c0ce21a07840461454c80b2bdd0bb9e11d7963b029cc0073b1bd2e8cb8f5ec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/espanyol-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\espanyol-barcelona.json",
+      "bytes": 151625,
+      "sha256": "ec5d82c12c93d79c6715659b6308e29b4064b1ecbc8c1ba0b3927282a0b0212d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/fc-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\fc-barcelona.json",
+      "bytes": 248439,
+      "sha256": "6ff22d769c2881d1c849b29d389836d87ed5e4ee93cd32ce064970cc228f5166"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/fc-getafe.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\fc-getafe.json",
+      "bytes": 159393,
+      "sha256": "056e3d31d30b888d70d9d7e06aaff10b49f5a6e7e6730ef25a03bf81ece9a201"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/fc-girona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\fc-girona.json",
+      "bytes": 206625,
+      "sha256": "043b9afd5f2db51af52e15ab9d338b1d2fa32f83789fdd53ce31156106162b2f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/fc-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\fc-sevilla.json",
+      "bytes": 187784,
+      "sha256": "99b7e3320997e17a1cb31204eb78930bc046904ddea5b445f56f449651fe6f55"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/fc-valencia.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\fc-valencia.json",
+      "bytes": 183149,
+      "sha256": "80bd6f8ee863a7a430f5548dbbf15c535d05dbafaa9e7a940e2b55c2ec62de9f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/fc-villarreal.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\fc-villarreal.json",
+      "bytes": 148259,
+      "sha256": "3e3b21b98f832b3284aa0bafae1819738c6ebb1e837d8ce4b520be008ddf4d33"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/rayo-vallecano.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\rayo-vallecano.json",
+      "bytes": 136242,
+      "sha256": "762daeabcadecc5494037ce425ae2c3d61aa519f7e8b2740ecdaa3cf063769e9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/rcd-mallorca.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\rcd-mallorca.json",
+      "bytes": 131062,
+      "sha256": "cf2c80f019c3acf167d275f8fcaa8850446e5d0480ef9b5983ff0c82f96db346"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/real-betis-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\real-betis-sevilla.json",
+      "bytes": 263339,
+      "sha256": "a7b1afa2a620ec48d5d037822c649d93b9749059101045c96e3ab0f612e25a89"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/real-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\real-madrid.json",
+      "bytes": 294127,
+      "sha256": "27d65829fb8a73366ce1407d56de087d7cc6c1b46d85a6adf36d62d3fcfbc08c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/real-sociedad-san-sebastian.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\real-sociedad-san-sebastian.json",
+      "bytes": 218768,
+      "sha256": "8cf5b2d19a2280275538f9fe2f7cbd8da1e016b4a6bc0cd3605bcb686620a465"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/real-valladolid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\real-valladolid.json",
+      "bytes": 175611,
+      "sha256": "295a4d31f8009236fc5734e627db4e5ee83f1f00bc85dbffabdc0ace7795a022"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2024/ud-las-palmas.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2024\\ud-las-palmas.json",
+      "bytes": 168217,
+      "sha256": "9cedd9fff32ea33b14efb12ee209daa7ce3b5e7d5d1ac43fd124c2ce4476546a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/athletic-bilbao.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\athletic-bilbao.json",
+      "bytes": 212836,
+      "sha256": "d65a5dbad2ad8c0f8005d6bde9729c530a218cdff3cea963bd0c2be4b0315424"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/atletico-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\atletico-madrid.json",
+      "bytes": 260399,
+      "sha256": "d348455f5efed2c8f62dccf0ba85ebebadb6ba90a2a54ad062b2ae1233fe5736"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/ca-osasuna.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\ca-osasuna.json",
+      "bytes": 129922,
+      "sha256": "55a0311dd587089ab837a9ea4beac2d78254128a0de5ec7ca12a68a79e82ef87"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/celta-vigo.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\celta-vigo.json",
+      "bytes": 199286,
+      "sha256": "78f50fda0f4e4af941840420ebeaaae95cfc993d81f0c362f2be4a28b3ba249a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/deportivo-alaves.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\deportivo-alaves.json",
+      "bytes": 157843,
+      "sha256": "80bd4dc8bb60c44680835c9a1d19d9643f0db30f378475d0960a9b6a3920c0a3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/espanyol-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\espanyol-barcelona.json",
+      "bytes": 141696,
+      "sha256": "6d5b1120bcc55083acf73a5119ec182e0562562a0cdc01f98eeb79cc1da1273f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/fc-barcelona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\fc-barcelona.json",
+      "bytes": 216617,
+      "sha256": "aab99d4850e8dcdd6f9397cbf041ced9e2e207fb5afa9d8fb24e6b78d9097c72"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/fc-elche.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\fc-elche.json",
+      "bytes": 176982,
+      "sha256": "d508af932b4349462369e4362f02ac8cc7f3dccdf127e61572cacc170391a978"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/fc-getafe.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\fc-getafe.json",
+      "bytes": 178585,
+      "sha256": "01a8eb987616324072e9ce1394f39f9266285017bb68ff8e0426fdb4302066a9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/fc-girona.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\fc-girona.json",
+      "bytes": 182235,
+      "sha256": "7403f0abbadea0555a40f4434efd96bea6667cb9254777ec3fe08e598a0a1146"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/fc-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\fc-sevilla.json",
+      "bytes": 173893,
+      "sha256": "c8afb209f45486694e739fab5d3b70863519f5b87f312664f01e757f669118d9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/fc-valencia.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\fc-valencia.json",
+      "bytes": 176870,
+      "sha256": "43323a09496725abf6ed126ce03d6f7c64baf018e33d5780ddd91e999039e4ba"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/fc-villarreal.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\fc-villarreal.json",
+      "bytes": 203381,
+      "sha256": "d4779f870a8ae4ca38223cfe133f2d621e85594cad31242a9e5db38fe851d658"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/rayo-vallecano.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\rayo-vallecano.json",
+      "bytes": 185783,
+      "sha256": "3779baa9216f1716c7460de5acf6bd31e3a8959967052f02d86d1219d5dbee9b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/rcd-mallorca.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\rcd-mallorca.json",
+      "bytes": 156992,
+      "sha256": "60baeef847190a1647f8060a62f3e3099fa6ed913e4f3dc8ed7c8a10565f66f1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/real-betis-sevilla.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\real-betis-sevilla.json",
+      "bytes": 212884,
+      "sha256": "1aa1d933a508199b36a82a1c919077fccb103613cc07981152ee74b272e24523"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/real-madrid.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\real-madrid.json",
+      "bytes": 255769,
+      "sha256": "a14365c43a4a7645565f3a8fb48a452475861322e4e98e48945a951fcd637590"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/real-oviedo.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\real-oviedo.json",
+      "bytes": 153095,
+      "sha256": "b6bcde30f69478a49a1cfd5d83689f34b4e01a24dde1c9d8db476ee1541f403b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/real-sociedad-san-sebastian.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\real-sociedad-san-sebastian.json",
+      "bytes": 201299,
+      "sha256": "9195b7fd25bef300539364e8693664b3bbab7cc383f2c800923af641373837cc"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/withqwerty/availability-data/5c6286c24dd58b3c9a6b4f5ccbd0c6e6466cb7dd/raw/ES1/2025/ud-levante.json",
+      "file": "data\\external\\2026-10-26_round3\\availability\\2025\\ud-levante.json",
+      "bytes": 151435,
+      "sha256": "2990ef39e60a32855b30c49fdb743dc627bff52a42a0ec1e36071daf70c31400"
+    },
+    {
+      "url": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/appearances.csv.gz",
+      "file": "data\\external\\2026-10-26_round3\\tm_appearances.csv.gz",
+      "bytes": 45253638,
+      "sha256": "e096c2b158fc3d52c4550526c4d4850dd62f31007652f4bcae112eadb1646802"
+    },
+    {
+      "url": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/game_lineups.csv.gz",
+      "file": "data\\external\\2026-10-26_round3\\tm_game_lineups.csv.gz",
+      "bytes": 125814089,
+      "sha256": "5e83d6fad28364aadfea608013700cf09990062eede1ad9ef189189b0af47ba2"
+    },
+    {
+      "url": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/game_events.csv.gz",
+      "file": "data\\external\\2026-10-26_round3\\tm_game_events.csv.gz",
+      "bytes": 45466137,
+      "sha256": "80eb3b2a85c780b2caaf1e8850c3d16de7f8b1240b53aaf415bdc56b641d7d68"
+    }
+  ]
+}

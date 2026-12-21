@@ -1,0 +1,455 @@
+[
+ {
+  "file": "1213_SP1.csv",
+  "bytes": 110545,
+  "sha256_manual": "d06f76e576cde8d6f4dfa51fc70a1fb6bf01e700e5bb2808838cf685a644d1d7",
+  "sha256_scripted": "d06f76e576cde8d6f4dfa51fc70a1fb6bf01e700e5bb2808838cf685a644d1d7",
+  "status": "identical"
+ },
+ {
+  "file": "1213_SP2.csv",
+  "bytes": 122149,
+  "sha256_manual": "df6a8c5bb262b35f90a2f8e716326ed2e03b31689368e768c86213315ca2e3c3",
+  "sha256_scripted": "df6a8c5bb262b35f90a2f8e716326ed2e03b31689368e768c86213315ca2e3c3",
+  "status": "identical"
+ },
+ {
+  "file": "1314_SP1.csv",
+  "bytes": 100249,
+  "sha256_manual": "d7a71640628bced0fef0d38c4ccf20cb96f6b9cc433df01a1b613b644ca9dc19",
+  "sha256_scripted": "d7a71640628bced0fef0d38c4ccf20cb96f6b9cc433df01a1b613b644ca9dc19",
+  "status": "identical"
+ },
+ {
+  "file": "1314_SP2.csv",
+  "bytes": 110653,
+  "sha256_manual": "790148564edd8465236c66a761efdd5be5b76cff5a255f9d5ebbbc94accc3950",
+  "sha256_scripted": "790148564edd8465236c66a761efdd5be5b76cff5a255f9d5ebbbc94accc3950",
+  "status": "identical"
+ },
+ {
+  "file": "1415_SP1.csv",
+  "bytes": 97119,
+  "sha256_manual": "28c64013605cde831af022c4192616464550afd0ed9ca96cc59afe67ca5a9009",
+  "sha256_scripted": "28c64013605cde831af022c4192616464550afd0ed9ca96cc59afe67ca5a9009",
+  "status": "identical"
+ },
+ {
+  "file": "1415_SP2.csv",
+  "bytes": 106268,
+  "sha256_manual": "cf0bdd5960124c8d1a407d3548ea577debc1b4574f03c30d86e153d7f10eede9",
+  "sha256_scripted": "cf0bdd5960124c8d1a407d3548ea577debc1b4574f03c30d86e153d7f10eede9",
+  "status": "identical"
+ },
+ {
+  "file": "1516_SP1.csv",
+  "bytes": 96045,
+  "sha256_manual": "f8e59217c158bd1bac302bcfc8555b88661dfe065571809bf51c1df69753d977",
+  "sha256_scripted": "f8e59217c158bd1bac302bcfc8555b88661dfe065571809bf51c1df69753d977",
+  "status": "identical"
+ },
+ {
+  "file": "1516_SP2.csv",
+  "bytes": 104203,
+  "sha256_manual": "abd69c3e6364ab324fadcfea68218c5c1ebcabe20e90ab5b4f461b1a0bb262d2",
+  "sha256_scripted": "abd69c3e6364ab324fadcfea68218c5c1ebcabe20e90ab5b4f461b1a0bb262d2",
+  "status": "identical"
+ },
+ {
+  "file": "1617_SP1.csv",
+  "bytes": 96226,
+  "sha256_manual": "6f5794a69decfb863ecb6a0b865ffd3241eb5028035d9f19c48a299c5baa8f9a",
+  "sha256_scripted": "6f5794a69decfb863ecb6a0b865ffd3241eb5028035d9f19c48a299c5baa8f9a",
+  "status": "identical"
+ },
+ {
+  "file": "1617_SP2.csv",
+  "bytes": 103750,
+  "sha256_manual": "0da4da3d216300f1344b5566fe58d735240d2c5ff8b1d344629e97590a01c381",
+  "sha256_scripted": "0da4da3d216300f1344b5566fe58d735240d2c5ff8b1d344629e97590a01c381",
+  "status": "identical"
+ },
+ {
+  "file": "1718_SP1.csv",
+  "bytes": 96801,
+  "sha256_manual": "5786719e06d1a5387cb90fac71597c890f496df19e8e1aa868bbc852f7e730fd",
+  "sha256_scripted": "5786719e06d1a5387cb90fac71597c890f496df19e8e1aa868bbc852f7e730fd",
+  "status": "identical"
+ },
+ {
+  "file": "1718_SP2.csv",
+  "bytes": 117387,
+  "sha256_manual": "2ebe70adceddcb8957f0e6f90a80d5d9c00f199ab524250e2f00cb29073f0bfd",
+  "sha256_scripted": "2ebe70adceddcb8957f0e6f90a80d5d9c00f199ab524250e2f00cb29073f0bfd",
+  "status": "identical"
+ },
+ {
+  "file": "1819_SP1.csv",
+  "bytes": 92914,
+  "sha256_manual": "9b8cece2c85e90e382b30dc4fc5046534f12c6d2b0efa74cd7d1d52e90a0c201",
+  "sha256_scripted": "9b8cece2c85e90e382b30dc4fc5046534f12c6d2b0efa74cd7d1d52e90a0c201",
+  "status": "identical"
+ },
+ {
+  "file": "1819_SP2.csv",
+  "bytes": 110019,
+  "sha256_manual": "c5393852f1ba364f702db9e3b88b662262ab277b5d5ad6ccc78ce789f5484b00",
+  "sha256_scripted": "c5393852f1ba364f702db9e3b88b662262ab277b5d5ad6ccc78ce789f5484b00",
+  "status": "identical"
+ },
+ {
+  "file": "1920_SP1.csv",
+  "bytes": 171484,
+  "sha256_manual": "a05d5d60eee0b1414c56d6d6817f860cdc620e206234069a1886c98a8cb318da",
+  "sha256_scripted": "a05d5d60eee0b1414c56d6d6817f860cdc620e206234069a1886c98a8cb318da",
+  "status": "identical"
+ },
+ {
+  "file": "1920_SP2.csv",
+  "bytes": 208074,
+  "sha256_manual": "7ec2137c792b81257647b9a03c0664d5dd1a75cee029281ce654cd43bfb50af1",
+  "sha256_scripted": "7ec2137c792b81257647b9a03c0664d5dd1a75cee029281ce654cd43bfb50af1",
+  "status": "identical"
+ },
+ {
+  "file": "2021_SP1.csv",
+  "bytes": 171721,
+  "sha256_manual": "b4137db923101f464e8403c4973acbfaf7d71724ce93b4336fad580e894d9591",
+  "sha256_scripted": "452586dd68c3fe7ef2bce747ef42e123f1f72659c5bd2b0e3fbe5df23dc25cc1",
+  "status": "bytes differ",
+  "rows_manual": 380,
+  "rows_scripted": 380,
+  "only_manual": [],
+  "only_scripted": [],
+  "result_changed": [],
+  "columns_added": [],
+  "columns_removed": []
+ },
+ {
+  "file": "2021_SP2.csv",
+  "bytes": 207328,
+  "sha256_manual": "f700d763d539e61ec9c23638907354cd9cd6f9156a5846d4ff82ef3fc1d14427",
+  "sha256_scripted": "f700d763d539e61ec9c23638907354cd9cd6f9156a5846d4ff82ef3fc1d14427",
+  "status": "identical"
+ },
+ {
+  "file": "2122_SP1.csv",
+  "bytes": 172174,
+  "sha256_manual": "2d9e619700712823d15716c07715133f8c3b1a09046930dcfc785a38633dee2e",
+  "sha256_scripted": "34c7dfca71d4811d8dca1a30271006bec7f42892453601b1076cc297b28a1037",
+  "status": "bytes differ",
+  "rows_manual": 380,
+  "rows_scripted": 380,
+  "only_manual": [],
+  "only_scripted": [],
+  "result_changed": [],
+  "columns_added": [],
+  "columns_removed": []
+ },
+ {
+  "file": "2122_SP2.csv",
+  "bytes": 207787,
+  "sha256_manual": "6f586b7d80dee6785ca248597cf2962145fdd72113588b807159b03baa5df831",
+  "sha256_scripted": "6f586b7d80dee6785ca248597cf2962145fdd72113588b807159b03baa5df831",
+  "status": "identical"
+ },
+ {
+  "file": "2223_SP1.csv",
+  "bytes": 172199,
+  "sha256_manual": "53348112526b5165539df240be350083989bb258f30c0ff7cacbc0165ca7e4b3",
+  "sha256_scripted": "a14f0133951dd721f310e3378efe591a241e647342c18825223e05dc8aadb003",
+  "status": "bytes differ",
+  "rows_manual": 380,
+  "rows_scripted": 380,
+  "only_manual": [],
+  "only_scripted": [],
+  "result_changed": [],
+  "columns_added": [],
+  "columns_removed": []
+ },
+ {
+  "file": "2223_SP2.csv",
+  "bytes": 202621,
+  "sha256_manual": "1b233ea48be17ae413b05fd132f8a26ac7f1bc69a4bc9ee2a3470b9909b410a8",
+  "sha256_scripted": "1b233ea48be17ae413b05fd132f8a26ac7f1bc69a4bc9ee2a3470b9909b410a8",
+  "status": "identical"
+ },
+ {
+  "file": "2324_SP1.csv",
+  "bytes": 168164,
+  "sha256_manual": "5323f596c7ed318e4bce95557a369d809d98501fa499ea5f41350cd45cf3c7d9",
+  "sha256_scripted": "c124815dae7337325a67623fa05493ef870f67f78828aa86b0f60d5bea20f0fc",
+  "status": "bytes differ",
+  "rows_manual": 380,
+  "rows_scripted": 380,
+  "only_manual": [],
+  "only_scripted": [],
+  "result_changed": [],
+  "columns_added": [],
+  "columns_removed": []
+ },
+ {
+  "file": "2324_SP2.csv",
+  "bytes": 199754,
+  "sha256_manual": "e09c2d18bd41c1f735aba730d31d0db778c0b7086973ae979a52dd814f1d345a",
+  "sha256_scripted": "e09c2d18bd41c1f735aba730d31d0db778c0b7086973ae979a52dd814f1d345a",
+  "status": "identical"
+ },
+ {
+  "file": "2425_SP1.csv",
+  "bytes": 192863,
+  "sha256_manual": "c086e96d6a53f6e6c0fce4e35db0d1728c773b4362323da0161a34769e315a36",
+  "sha256_scripted": "f3e31cb6453f331f5c2918380824efa457505c04813513db135e35f0eff26c90",
+  "status": "bytes differ",
+  "rows_manual": 380,
+  "rows_scripted": 380,
+  "only_manual": [],
+  "only_scripted": [],
+  "result_changed": [],
+  "columns_added": [],
+  "columns_removed": []
+ },
+ {
+  "file": "2425_SP2.csv",
+  "bytes": 230032,
+  "sha256_manual": "60a8a03e5a477a10bcea5e31379df089d1927b6e388e333e115274dba78b79a3",
+  "sha256_scripted": "60a8a03e5a477a10bcea5e31379df089d1927b6e388e333e115274dba78b79a3",
+  "status": "identical"
+ },
+ {
+  "file": "2526_SP1.csv",
+  "bytes": 197653,
+  "sha256_manual": "4ca2e285f3ee0702f6bc55fcaa4f5a15cb3aef6220735a1d15398131e21d63f5",
+  "sha256_scripted": "f98617a3cd98c6a08cd91cf78bc236aabb14d4c946f8611171956aaf66e1bdfc",
+  "status": "bytes differ",
+  "rows_manual": 380,
+  "rows_scripted": 380,
+  "only_manual": [],
+  "only_scripted": [],
+  "result_changed": [],
+  "columns_added": [],
+  "columns_removed": []
+ },
+ {
+  "file": "2526_SP2.csv",
+  "bytes": 237701,
+  "sha256_manual": "4986060e5c1d55626aef24c4bbeaaea2278b27a0b7696927405705aaa57405de",
+  "sha256_scripted": "4986060e5c1d55626aef24c4bbeaaea2278b27a0b7696927405705aaa57405de",
+  "status": "identical"
+ },
+ {
+  "file": "2627_SP1.csv",
+  "bytes": 51631,
+  "sha256_manual": "b0ff724913018e01485c15c12c13244136e6f47c58d0a041e062534d658099d8",
+  "sha256_scripted": "f47b111b98918ecf57f5b6fd652393e0017be4ca05c04c287ef4119448cd2c19",
+  "status": "bytes differ",
+  "rows_manual": 108,
+  "rows_scripted": 89,
+  "only_manual": [
+   [
+    "01/11/2026",
+    "Ath Bilbao",
+    "Sociedad"
+   ],
+   [
+    "01/11/2026",
+    "Elche",
+    "Valencia"
+   ],
+   [
+    "01/11/2026",
+    "Getafe",
+    "Sevilla"
+   ],
+   [
+    "01/11/2026",
+    "Santander",
+    "Real Madrid"
+   ],
+   [
+    "23/10/2026",
+    "Alaves",
+    "Malaga"
+   ],
+   [
+    "24/10/2026",
+    "Ath Madrid",
+    "La Coruna"
+   ],
+   [
+    "24/10/2026",
+    "Santander",
+    "Espanol"
+   ],
+   [
+    "24/10/2026",
+    "Valencia",
+    "Villarreal"
+   ],
+   [
+    "24/10/2026",
+    "Vallecano",
+    "Elche"
+   ],
+   [
+    "25/10/2026",
+    "Ath Bilbao",
+    "Getafe"
+   ],
+   [
+    "25/10/2026",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "25/10/2026",
+    "Celta",
+    "Betis"
+   ],
+   [
+    "25/10/2026",
+    "Sociedad",
+    "Levante"
+   ],
+   [
+    "26/10/2026",
+    "Sevilla",
+    "Osasuna"
+   ],
+   [
+    "30/10/2026",
+    "Villarreal",
+    "Espanol"
+   ],
+   [
+    "31/10/2026",
+    "Barcelona",
+    "Alaves"
+   ],
+   [
+    "31/10/2026",
+    "Betis",
+    "Malaga"
+   ],
+   [
+    "31/10/2026",
+    "Levante",
+    "Ath Madrid"
+   ],
+   [
+    "31/10/2026",
+    "Vallecano",
+    "Celta"
+   ]
+  ],
+  "only_scripted": [],
+  "result_changed": [],
+  "columns_added": [],
+  "columns_removed": []
+ },
+ {
+  "file": "2627_SP2.csv",
+  "bytes": 60805,
+  "sha256_manual": "03c69a086d17adc410f85afbab097abb3c3a6db4e541d2e5e425962f6d3362d5",
+  "sha256_scripted": "e6e00e2e160f57a3ab8b1c177b21d05014ebb2f854946b8f3a63eee3fe8b6d89",
+  "status": "bytes differ",
+  "rows_manual": 128,
+  "rows_scripted": 110,
+  "only_manual": [
+   [
+    "01/11/2026",
+    "Burgos",
+    "Castellon"
+   ],
+   [
+    "01/11/2026",
+    "Ceuta",
+    "Sp Gijon"
+   ],
+   [
+    "01/11/2026",
+    "Eldense",
+    "Granada"
+   ],
+   [
+    "23/10/2026",
+    "Granada",
+    "Valladolid"
+   ],
+   [
+    "24/10/2026",
+    "Almeria",
+    "Oviedo"
+   ],
+   [
+    "24/10/2026",
+    "Cordoba",
+    "Eibar"
+   ],
+   [
+    "24/10/2026",
+    "Girona",
+    "Celta B"
+   ],
+   [
+    "24/10/2026",
+    "Las Palmas",
+    "Sociedad B"
+   ],
+   [
+    "24/10/2026",
+    "Leganes",
+    "Mallorca"
+   ],
+   [
+    "25/10/2026",
+    "Albacete",
+    "Eldense"
+   ],
+   [
+    "25/10/2026",
+    "Cadiz",
+    "Ceuta"
+   ],
+   [
+    "25/10/2026",
+    "Castellon",
+    "Sp Gijon"
+   ],
+   [
+    "25/10/2026",
+    "Sabadell",
+    "Tenerife"
+   ],
+   [
+    "26/10/2026",
+    "Andorra",
+    "Burgos"
+   ],
+   [
+    "31/10/2026",
+    "Albacete",
+    "Sabadell"
+   ],
+   [
+    "31/10/2026",
+    "Celta B",
+    "Cordoba"
+   ],
+   [
+    "31/10/2026",
+    "Eibar",
+    "Almeria"
+   ],
+   [
+    "31/10/2026",
+    "Sociedad B",
+    "Girona"
+   ]
+  ],
+  "only_scripted": [],
+  "result_changed": [],
+  "columns_added": [],
+  "columns_removed": []
+ }
+]

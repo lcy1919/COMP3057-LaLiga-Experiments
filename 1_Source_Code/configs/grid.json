@@ -1,0 +1,6 @@
+{
+  "_note": "Equal tuning budget for every variant (proposal and plan phase 3): 2 x 2 x 2 = 8 configurations. hidden = width of the shared hidden vector h (trunk 2*hidden -> hidden). weight_decay 1e-4 and 5 seeds fixed. Selection: lowest ensemble log loss on walk-forward folds 1-8 (2016/17-2023/24); fold 9 (2024/25) is confirmation data only.",
+  "lr": [0.001, 0.003],
+  "dropout": [0.2, 0.4],
+  "hidden": [32, 64]
+}

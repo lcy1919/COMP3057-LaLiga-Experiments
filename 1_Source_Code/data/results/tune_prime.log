@@ -1,0 +1,62 @@
+32 specs, 288 fold jobs to train
+  [9/288] done {"dropout": 0.2, "hidden": 32, "lr": 0.001}
+  [18/288] done {"dropout": 0.2, "hidden": 32, "lr": 0.003}
+  [27/288] done {"dropout": 0.2, "hidden": 64, "lr": 0.001}
+  [36/288] done {"dropout": 0.2, "hidden": 64, "lr": 0.003}
+  [45/288] done {"dropout": 0.4, "hidden": 32, "lr": 0.001}
+  [54/288] done {"dropout": 0.4, "hidden": 32, "lr": 0.003}
+  [63/288] done {"dropout": 0.4, "hidden": 64, "lr": 0.001}
+  [72/288] done {"dropout": 0.4, "hidden": 64, "lr": 0.003}
+  [81/288] done {"drop": "absence", "dropout": 0.2, "hidden": 32, "kind": "gated", "lr": 0.001}
+  [90/288] done {"drop": "absence", "dropout": 0.2, "hidden": 32, "kind": "gated", "lr": 0.003}
+  [99/288] done {"drop": "absence", "dropout": 0.2, "hidden": 64, "kind": "gated", "lr": 0.001}
+  [108/288] done {"drop": "absence", "dropout": 0.2, "hidden": 64, "kind": "gated", "lr": 0.003}
+  [117/288] done {"drop": "absence", "dropout": 0.4, "hidden": 32, "kind": "gated", "lr": 0.001}
+  [126/288] done {"drop": "absence", "dropout": 0.4, "hidden": 32, "kind": "gated", "lr": 0.003}
+  [135/288] done {"drop": "absence", "dropout": 0.4, "hidden": 64, "kind": "gated", "lr": 0.001}
+  [144/288] done {"drop": "absence", "dropout": 0.4, "hidden": 64, "kind": "gated", "lr": 0.003}
+  [153/288] done {"dropout": 0.2, "head": "dc", "hidden": 32, "lr": 0.001}
+  [162/288] done {"dropout": 0.2, "head": "dc", "hidden": 32, "lr": 0.003}
+  [171/288] done {"dropout": 0.2, "head": "dc", "hidden": 64, "lr": 0.001}
+  [180/288] done {"dropout": 0.2, "head": "dc", "hidden": 64, "lr": 0.003}
+  [189/288] done {"dropout": 0.4, "head": "dc", "hidden": 32, "lr": 0.001}
+  [198/288] done {"dropout": 0.4, "head": "dc", "hidden": 32, "lr": 0.003}
+  [207/288] done {"dropout": 0.4, "head": "dc", "hidden": 64, "lr": 0.001}
+  [216/288] done {"dropout": 0.4, "head": "dc", "hidden": 64, "lr": 0.003}
+  [225/288] done {"drop": "absence", "dropout": 0.2, "head": "dc", "hidden": 32, "kind": "gated", "lr": 0.001}
+  [234/288] done {"drop": "absence", "dropout": 0.2, "head": "dc", "hidden": 32, "kind": "gated", "lr": 0.003}
+  [243/288] done {"drop": "absence", "dropout": 0.2, "head": "dc", "hidden": 64, "kind": "gated", "lr": 0.001}
+  [252/288] done {"drop": "absence", "dropout": 0.2, "head": "dc", "hidden": 64, "kind": "gated", "lr": 0.003}
+  [261/288] done {"drop": "absence", "dropout": 0.4, "head": "dc", "hidden": 32, "kind": "gated", "lr": 0.001}
+  [270/288] done {"drop": "absence", "dropout": 0.4, "head": "dc", "hidden": 32, "kind": "gated", "lr": 0.003}
+  [279/288] done {"drop": "absence", "dropout": 0.4, "head": "dc", "hidden": 64, "kind": "gated", "lr": 0.001}
+  [288/288] done {"drop": "absence", "dropout": 0.4, "head": "dc", "hidden": 64, "kind": "gated", "lr": 0.003}
+B'         {'dropout': 0.4, 'hidden': 32, 'lr': 0.001} | nested 2-9 0.9998 (untuned 1.0013) | 24/25 0.9836
+B'+M1      {'dropout': 0.2, 'hidden': 32, 'lr': 0.003} | nested 2-9 1.0034 (untuned 1.0024) | 24/25 0.9862 | vs B' +0.0037 [-0.0015, +0.0089] 2/8
+B'+M2      {'dropout': 0.4, 'hidden': 32, 'lr': 0.001} | nested 2-9 0.9956 (untuned 0.9961) | 24/25 0.9870 | vs B' -0.0042 [-0.0094, +0.0010] 5/8
+B'+M1+M2   {'dropout': 0.2, 'hidden': 64, 'lr': 0.003} | nested 2-9 0.9984 (untuned 0.9980) | 24/25 0.9884 | vs B' -0.0014 [-0.0084, +0.0056] 3/8
+{
+ "confirmation_2024_25": {
+  "log_loss": {
+   "B": 0.9835836291313171,
+   "B+M1": 0.9861937165260315,
+   "B+M2": 0.9870455265045166,
+   "B+M1+M2": 0.9883959293365479
+  },
+  "M1_main_effect": 0.0019802451133728027,
+  "M2_main_effect": 0.00283205509185791,
+  "interaction": -0.0012596845626831055
+ },
+ "nested_folds_2_9": {
+  "log_loss": {
+   "B": 0.9997725025542374,
+   "B+M1": 1.0034370961421366,
+   "B+M2": 0.9955747387543517,
+   "B+M1+M2": 0.9983908098289057
+  },
+  "M1_main_effect": 0.003240332331226614,
+  "M2_main_effect": -0.004622025056558343,
+  "interaction": -0.0008485225133451069
+ }
+}
+exit 0

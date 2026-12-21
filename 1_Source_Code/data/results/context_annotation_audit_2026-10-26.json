@@ -1,0 +1,179 @@
+{
+  "checked_date_local": "2026-10-26",
+  "rows": 5409,
+  "tm_snapshot_last_game": "2026-07-06",
+  "tm_join": {
+    "same_date": 5318,
+    "date_differs": 2,
+    "none": 89
+  },
+  "coverage_by_season": {
+    "1213": {
+      "rows": 380,
+      "sched_ok": 0.975,
+      "susp_ok": 0.0,
+      "inj_ok": 0.0,
+      "league_rest_known": 0.974
+    },
+    "1314": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.974,
+      "inj_ok": 0.0,
+      "league_rest_known": 1.0
+    },
+    "1415": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.984,
+      "inj_ok": 0.0,
+      "league_rest_known": 1.0
+    },
+    "1516": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.995,
+      "inj_ok": 0.0,
+      "league_rest_known": 1.0
+    },
+    "1617": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.996,
+      "inj_ok": 0.0,
+      "league_rest_known": 1.0
+    },
+    "1718": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.996,
+      "inj_ok": 0.0,
+      "league_rest_known": 1.0
+    },
+    "1819": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.87,
+      "inj_ok": 0.0,
+      "league_rest_known": 1.0
+    },
+    "1920": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.996,
+      "inj_ok": 0.0,
+      "league_rest_known": 1.0
+    },
+    "2021": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.995,
+      "inj_ok": 0.972,
+      "league_rest_known": 1.0
+    },
+    "2122": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.993,
+      "inj_ok": 0.993,
+      "league_rest_known": 1.0
+    },
+    "2223": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.996,
+      "inj_ok": 0.996,
+      "league_rest_known": 1.0
+    },
+    "2324": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.996,
+      "inj_ok": 0.996,
+      "league_rest_known": 1.0
+    },
+    "2425": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.996,
+      "inj_ok": 0.996,
+      "league_rest_known": 1.0
+    },
+    "2526": {
+      "rows": 380,
+      "sched_ok": 1.0,
+      "susp_ok": 0.996,
+      "inj_ok": 0.996,
+      "league_rest_known": 1.0
+    },
+    "2627": {
+      "rows": 89,
+      "sched_ok": 0.0,
+      "susp_ok": 0.0,
+      "inj_ok": 0.0,
+      "league_rest_known": 1.0
+    }
+  },
+  "prev_comp_counts": {
+    "": 197,
+    "uel_uecl": 481,
+    "league": 8376,
+    "ucl": 587,
+    "supercup": 32,
+    "cup": 1138,
+    "other": 7
+  },
+  "truncation_leakage_test": {
+    "cut_dates": 20,
+    "rows_checked": 61,
+    "rows_changed": 0
+  },
+  "vs_schedule_pilot_2021_2026": {
+    "sides": 3796,
+    "identical": 3778,
+    "differs_pilot_gap_over_30d": 15,
+    "differs_other": 3
+  },
+  "vs_schedule_pilot_other_examples": [
+    [
+      "2023-01-06",
+      "Elche",
+      3,
+      "3"
+    ],
+    [
+      "2023-12-16",
+      "Granada",
+      5,
+      "6"
+    ],
+    [
+      "2023-12-16",
+      "Ath Bilbao",
+      5,
+      "6"
+    ]
+  ],
+  "vs_absence_features_csv": {
+    "sides": 4560,
+    "masked_now": 38,
+    "differs": 150,
+    "identical": 4372
+  },
+  "benchmark_sizes": [
+    {
+      "season": "2425",
+      "rows": 380,
+      "congestion_S1_rest_le_3": 129,
+      "congestion_S2_rest_gap_ge_2": 146,
+      "absence_weight_ge_1": 146
+    },
+    {
+      "season": "2526",
+      "rows": 380,
+      "congestion_S1_rest_le_3": 109,
+      "congestion_S2_rest_gap_ge_2": 144,
+      "absence_weight_ge_1": 122
+    }
+  ]
+}

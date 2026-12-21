@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# third-party data, kept on Google Drive (see HOSTING.md)
+1_Source_Code/data/external/2026-10-26_round3/tm_*.csv.gz
+1_Source_Code/data/external/2026-10-26_round3/availability/
+1_Source_Code/data/external/tabpfn_weights/

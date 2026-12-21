@@ -1,0 +1,29 @@
+{
+  "_note": "selected on walk-forward folds 1-8 by run_variants.py (2026-11-03)",
+  "B": {
+    "dropout": 0.2,
+    "hidden": 32,
+    "lr": 0.003
+  },
+  "B+M1": {
+    "kind": "gated",
+    "drop": "absence",
+    "dropout": 0.2,
+    "hidden": 32,
+    "lr": 0.003
+  },
+  "B+M2": {
+    "head": "dc",
+    "dropout": 0.2,
+    "hidden": 32,
+    "lr": 0.001
+  },
+  "B+M1+M2": {
+    "kind": "gated",
+    "head": "dc",
+    "drop": "absence",
+    "dropout": 0.4,
+    "hidden": 32,
+    "lr": 0.001
+  }
+}

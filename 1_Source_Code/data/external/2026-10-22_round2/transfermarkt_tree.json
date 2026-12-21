@@ -1,0 +1,1307 @@
+{
+  "sha": "e44f186d6f06dd8452aaf54c7921ba66c961f637",
+  "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/e44f186d6f06dd8452aaf54c7921ba66c961f637",
+  "tree": [
+    {
+      "path": ".claude",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4fe7f55694fa0610e53c33014f75acf311cb3074",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/4fe7f55694fa0610e53c33014f75acf311cb3074"
+    },
+    {
+      "path": ".claude/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c8f89adb420b26f8bb689594c5971446fe102c3e",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/c8f89adb420b26f8bb689594c5971446fe102c3e"
+    },
+    {
+      "path": ".claude/skills/process-issue",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa8b145148223454777ee1e3091e51ec2988e6a9",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/aa8b145148223454777ee1e3091e51ec2988e6a9"
+    },
+    {
+      "path": ".claude/skills/process-issue/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80bb2b99041ed3e08436d13b7d681190ddd2cf23",
+      "size": 9661,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/80bb2b99041ed3e08436d13b7d681190ddd2cf23"
+    },
+    {
+      "path": ".devcontainer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "14f71954aab650bffc335e7b44062ac109f5b916",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/14f71954aab650bffc335e7b44062ac109f5b916"
+    },
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f60537592e14e444d8d29089a8d9c9e82ce0c0b",
+      "size": 1031,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/6f60537592e14e444d8d29089a8d9c9e82ce0c0b"
+    },
+    {
+      "path": ".dockerignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e81f0e24bd46759329cc8f9341c2b880240104f3",
+      "size": 69,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/e81f0e24bd46759329cc8f9341c2b880240104f3"
+    },
+    {
+      "path": ".dvc",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "48471f4b7ca3247defd9b630bdf14538f0346e6c",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/48471f4b7ca3247defd9b630bdf14538f0346e6c"
+    },
+    {
+      "path": ".dvc/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9614e4e9d70332896b65413ecc9192ae620462a2",
+      "size": 88,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/9614e4e9d70332896b65413ecc9192ae620462a2"
+    },
+    {
+      "path": ".dvc/config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dff43be10c5c6f03a753e64e71b6b52800a91e7",
+      "size": 259,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/6dff43be10c5c6f03a753e64e71b6b52800a91e7"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa8ae837abefcaf8e056950622d234673fb9a18c",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/aa8ae837abefcaf8e056950622d234673fb9a18c"
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d9b06b8015d21ab80c7f24e509073ba6f81a075",
+      "size": 19,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/7d9b06b8015d21ab80c7f24e509073ba6f81a075"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "27e7cfb4b9a60145757bf873a2d6b5786b808139",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/27e7cfb4b9a60145757bf873a2d6b5786b808139"
+    },
+    {
+      "path": ".github/workflows/acquire-national-teams.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "548df82dac866daf565e8baa2c5be7ce3163d30c",
+      "size": 4449,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/548df82dac866daf565e8baa2c5be7ce3163d30c"
+    },
+    {
+      "path": ".github/workflows/acquire-tournament-games.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "592c4e208990591746ff6a3a05ba21f279327677",
+      "size": 1583,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/592c4e208990591746ff6a3a05ba21f279327677"
+    },
+    {
+      "path": ".github/workflows/acquire-transfermarkt-api.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e12cf04d826c886ed92d06a328d05a489ee5f56",
+      "size": 3072,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/9e12cf04d826c886ed92d06a328d05a489ee5f56"
+    },
+    {
+      "path": ".github/workflows/acquire-transfermarkt-scraper.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04e2c3802feeac869cdd9fc04fddde0e4d769028",
+      "size": 6313,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/04e2c3802feeac869cdd9fc04fddde0e4d769028"
+    },
+    {
+      "path": ".github/workflows/build-contribution.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a4ce9eb1283f92bf315443fb663000ab77a5b67",
+      "size": 798,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/8a4ce9eb1283f92bf315443fb663000ab77a5b67"
+    },
+    {
+      "path": ".github/workflows/build.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e09724fb0a55278b4f099b58aa203dc2fdb4ba1",
+      "size": 2073,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/4e09724fb0a55278b4f099b58aa203dc2fdb4ba1"
+    },
+    {
+      "path": ".github/workflows/sync-kaggle.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4deb53f8cd3fcce8112a33216c5dc2f85956d009",
+      "size": 1160,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/4deb53f8cd3fcce8112a33216c5dc2f85956d009"
+    },
+    {
+      "path": ".github/workflows/sync-streamlit.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9e7b22d08cb6a81ed0bee5110735945d09b9fde",
+      "size": 698,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/a9e7b22d08cb6a81ed0bee5110735945d09b9fde"
+    },
+    {
+      "path": ".github/workflows/test_events",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "74f4863af18a8b8eb938b8562c8179c2cee89885",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/74f4863af18a8b8eb938b8562c8179c2cee89885"
+    },
+    {
+      "path": ".github/workflows/test_events/workflow_run.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3fb6574bb381f1c590cf3d3127275c6377fd0c2",
+      "size": 66,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/a3fb6574bb381f1c590cf3d3127275c6377fd0c2"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9490abd6c70ae67d492c02f4c106c98542e2c1de",
+      "size": 1302,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/9490abd6c70ae67d492c02f4c106c98542e2c1de"
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2838b54e1db70a465000ec62bcc187832a0c8ee2",
+      "size": 211,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/2838b54e1db70a465000ec62bcc187832a0c8ee2"
+    },
+    {
+      "path": ".python-version",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "871f80a34bee8d31d18202d8a434da137374886f",
+      "size": 7,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/871f80a34bee8d31d18202d8a434da137374886f"
+    },
+    {
+      "path": ".streamlit",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fbc1d02761f0367b93cb8d3341c1e35e801f8b74",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/fbc1d02761f0367b93cb8d3341c1e35e801f8b74"
+    },
+    {
+      "path": ".streamlit/config.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1df2e7789de630811bf016c1a6913a075ae50b2",
+      "size": 7357,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/c1df2e7789de630811bf016c1a6913a075ae50b2"
+    },
+    {
+      "path": "CLAUDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb6d45987f6a71411f721096f7e51cd3e25dd6f3",
+      "size": 3513,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/fb6d45987f6a71411f721096f7e51cd3e25dd6f3"
+    },
+    {
+      "path": "Dockerfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dbe3927cb8e35046b8229c69030a24194f75387",
+      "size": 836,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/4dbe3927cb8e35046b8229c69030a24194f75387"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "size": 7048,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/0e259d42c996742e9e3cba14c677129b2c1b6311"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdf41e1d826b08a0fce8a9e072235c995936c982",
+      "size": 8735,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/bdf41e1d826b08a0fce8a9e072235c995936c982"
+    },
+    {
+      "path": "config.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d47b4f6f425b5d63e450353d524c510ea49970e",
+      "size": 3696,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/2d47b4f6f425b5d63e450353d524c510ea49970e"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b297274db6aecfc51c304ffebcdf0ba770352dec",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/b297274db6aecfc51c304ffebcdf0ba770352dec"
+    },
+    {
+      "path": "data/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd5099eac7ffd1f1c1f395ff3d95ebb6fcd4163b",
+      "size": 46,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/bd5099eac7ffd1f1c1f395ff3d95ebb6fcd4163b"
+    },
+    {
+      "path": "data/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71ea04e1646d58fc0875c6d03d5cb82a9f1e53b8",
+      "size": 438,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/71ea04e1646d58fc0875c6d03d5cb82a9f1e53b8"
+    },
+    {
+      "path": "data/competitions.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99539ad9360dac4ed12b3cb8b306858ffb2a5cbf",
+      "size": 30900,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/99539ad9360dac4ed12b3cb8b306858ffb2a5cbf"
+    },
+    {
+      "path": "data/countries.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "370ac7a86de76ac2f4e3ec3650a84d4bdeefb49b",
+      "size": 54860,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/370ac7a86de76ac2f4e3ec3650a84d4bdeefb49b"
+    },
+    {
+      "path": "data/prep",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e1f133ccffc22a9ada33df5dd2c7e5949578d146",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/e1f133ccffc22a9ada33df5dd2c7e5949578d146"
+    },
+    {
+      "path": "data/prep/dataset-metadata.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af22022ed8dc45267e2e99ea64666698ec3b8adf",
+      "size": 25423,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/af22022ed8dc45267e2e99ea64666698ec3b8adf"
+    },
+    {
+      "path": "data/raw",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1780196f9da7fc849b297a37d0de9dbc93042ca7",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/1780196f9da7fc849b297a37d0de9dbc93042ca7"
+    },
+    {
+      "path": "data/raw/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c4f754310159df20830ab9fffd3c56dde133212",
+      "size": 42,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/5c4f754310159df20830ab9fffd3c56dde133212"
+    },
+    {
+      "path": "data/raw/transfermarkt-api.dvc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a561ba34092a5aba47994ebe73cba8adb4b9483a",
+      "size": 119,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/a561ba34092a5aba47994ebe73cba8adb4b9483a"
+    },
+    {
+      "path": "data/raw/transfermarkt-scraper.dvc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35580f4b6f4f39e4d42fa0f3d1f5d708552c3fa4",
+      "size": 123,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/35580f4b6f4f39e4d42fa0f3d1f5d708552c3fa4"
+    },
+    {
+      "path": "data/supplemental_competitions.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04389b976c29f2b13d7b6da5884a4a95969735a7",
+      "size": 989,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/04389b976c29f2b13d7b6da5884a4a95969735a7"
+    },
+    {
+      "path": "data/tournament_editions.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6184bc97f7623ca24cd66f660c20eab2f2c04671",
+      "size": 1577,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/6184bc97f7623ca24cd66f660c20eab2f2c04671"
+    },
+    {
+      "path": "dbt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3361021d917233cc6e1b16f04dc3f3684c3fad3b",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/3361021d917233cc6e1b16f04dc3f3684c3fad3b"
+    },
+    {
+      "path": "dbt/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d96fd089374205ee546227f1c2902cab52f3ed55",
+      "size": 56,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/d96fd089374205ee546227f1c2902cab52f3ed55"
+    },
+    {
+      "path": "dbt/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7874ac842b282e6d65e006caf4e1746d00d36b8f",
+      "size": 571,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/7874ac842b282e6d65e006caf4e1746d00d36b8f"
+    },
+    {
+      "path": "dbt/dbt_project.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e426ebf03e81c1848f67487038c1e34df73c18d8",
+      "size": 2044,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/e426ebf03e81c1848f67487038c1e34df73c18d8"
+    },
+    {
+      "path": "dbt/duckdb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "929805035e1c69ca980b5e0750d0d4b7cc3c7f3e",
+      "size": 12288,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/929805035e1c69ca980b5e0750d0d4b7cc3c7f3e"
+    },
+    {
+      "path": "dbt/macros",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "08059b5fdb4f692717270a1e815627f4f6d61c94",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/08059b5fdb4f692717270a1e815627f4f6d61c94"
+    },
+    {
+      "path": "dbt/macros/helpers.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90c389c179867e3c03f23bfbfe9cad63d9f23cf1",
+      "size": 552,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/90c389c179867e3c03f23bfbfe9cad63d9f23cf1"
+    },
+    {
+      "path": "dbt/macros/io.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "921d81c1ec641d849046f8a9380e0eafdbaadeef",
+      "size": 900,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/921d81c1ec641d849046f8a9380e0eafdbaadeef"
+    },
+    {
+      "path": "dbt/macros/parsing.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29333e033666779c93e99304a44011ee13420350",
+      "size": 2146,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/29333e033666779c93e99304a44011ee13420350"
+    },
+    {
+      "path": "dbt/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6fd015538d38f1384a3ef8a7a9644747f2d3c979",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/6fd015538d38f1384a3ef8a7a9644747f2d3c979"
+    },
+    {
+      "path": "dbt/models/base",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "613f098480eccdf304ac6be2a631a2385542d3ac",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/613f098480eccdf304ac6be2a631a2385542d3ac"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_api",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f4ed6fef0e6c55ef0be0eef67cd2f738ac933aec",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/f4ed6fef0e6c55ef0be0eef67cd2f738ac933aec"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_api/base_market_value_development.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e340e082470bff0f53d4691aa857e8acc4e4f13",
+      "size": 2423,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/2e340e082470bff0f53d4691aa857e8acc4e4f13"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_api/base_transfers.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7844a608c9d5891b95065b735aa6c612913e8a4",
+      "size": 4155,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/f7844a608c9d5891b95065b735aa6c612913e8a4"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_api/models.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a88a460f2173f72ce37f045ffb35a28f803fce3",
+      "size": 260,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/4a88a460f2173f72ce37f045ffb35a28f803fce3"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_api/sources.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f9c292eca3587131a520b797e3ee2037697c772",
+      "size": 717,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/7f9c292eca3587131a520b797e3ee2037697c772"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "933dcfd384dc135f763ab79beb9bef7cdf7e9cc2",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/933dcfd384dc135f763ab79beb9bef7cdf7e9cc2"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_appearances.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "209ef4bd570a07782ece012a8568a5525e9ae873",
+      "size": 2413,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/209ef4bd570a07782ece012a8568a5525e9ae873"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_clubs.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb4dc32b64e075d64c2d196fe6661dd172d088bd",
+      "size": 2691,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/bb4dc32b64e075d64c2d196fe6661dd172d088bd"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_competitions.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "735ff83ea7719a5188ccfdb8690f918156a84925",
+      "size": 1559,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/735ff83ea7719a5188ccfdb8690f918156a84925"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_countries.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6819c8c3a924d8a978b7e4c720ffb6057a340a2",
+      "size": 1247,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/f6819c8c3a924d8a978b7e4c720ffb6057a340a2"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_game_events.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "070c97cee7069f2e63b74fbb474ddb476a302f80",
+      "size": 1172,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/070c97cee7069f2e63b74fbb474ddb476a302f80"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_game_lineups.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e30c716707717bb45482cf63fb8cbaac77b890e",
+      "size": 2595,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/5e30c716707717bb45482cf63fb8cbaac77b890e"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_games.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fa7fb4f1475b02f0eaad4e8625267a016609210",
+      "size": 4223,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/5fa7fb4f1475b02f0eaad4e8625267a016609210"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_national_teams.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fad42a79e64beb4de8c413a5a34df3044a9fb615",
+      "size": 2795,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/fad42a79e64beb4de8c413a5a34df3044a9fb615"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/base_players.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d716c36b2d876bda71e1bff21eead6177e0c908",
+      "size": 4636,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/0d716c36b2d876bda71e1bff21eead6177e0c908"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/models.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80b6d7c45cba05c37a28dca258f4ad941998fc99",
+      "size": 611,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/80b6d7c45cba05c37a28dca258f4ad941998fc99"
+    },
+    {
+      "path": "dbt/models/base/transfermarkt_scraper/sources.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83343ef46191da8997d944d1a52165f4878aea29",
+      "size": 2620,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/83343ef46191da8997d944d1a52165f4878aea29"
+    },
+    {
+      "path": "dbt/models/curated",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1a6352b0d8fca5774a6f386ad579402ca9146d9e",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/1a6352b0d8fca5774a6f386ad579402ca9146d9e"
+    },
+    {
+      "path": "dbt/models/curated/appearances.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bba395357557e9e0251057bcafa8c6a3531161e",
+      "size": 827,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/6bba395357557e9e0251057bcafa8c6a3531161e"
+    },
+    {
+      "path": "dbt/models/curated/club_games.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd66fd551010a69592fa5a4802711b6c1fde2fbd",
+      "size": 1145,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/dd66fd551010a69592fa5a4802711b6c1fde2fbd"
+    },
+    {
+      "path": "dbt/models/curated/clubs.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c078e8e6199f9b8670fd228027053f4bdafa164c",
+      "size": 110,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/c078e8e6199f9b8670fd228027053f4bdafa164c"
+    },
+    {
+      "path": "dbt/models/curated/competitions.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab59a12300ae1cbb2ad150a33b96d52cd8f71985",
+      "size": 70,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/ab59a12300ae1cbb2ad150a33b96d52cd8f71985"
+    },
+    {
+      "path": "dbt/models/curated/countries.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d806edc8bf121446619174d5489e3c94c18ff3f3",
+      "size": 62,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/d806edc8bf121446619174d5489e3c94c18ff3f3"
+    },
+    {
+      "path": "dbt/models/curated/game_events.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c06e026395552f4339a43ec64bfeb04fe9f4d5d",
+      "size": 605,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/2c06e026395552f4339a43ec64bfeb04fe9f4d5d"
+    },
+    {
+      "path": "dbt/models/curated/game_lineups.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "704728ff42c73aa7de779e1ab56de50879489d2b",
+      "size": 893,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/704728ff42c73aa7de779e1ab56de50879489d2b"
+    },
+    {
+      "path": "dbt/models/curated/games.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afd1dd5a89f54d76f0494a673b855f5d27a97433",
+      "size": 1164,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/afd1dd5a89f54d76f0494a673b855f5d27a97433"
+    },
+    {
+      "path": "dbt/models/curated/models.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da0dc81e9cacabf7f7bef21cebf6b5129ac36b6e",
+      "size": 12431,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/da0dc81e9cacabf7f7bef21cebf6b5129ac36b6e"
+    },
+    {
+      "path": "dbt/models/curated/national_teams.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6676eb91de9e487a2bcac9c4bd13d963b584e08",
+      "size": 632,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/e6676eb91de9e487a2bcac9c4bd13d963b584e08"
+    },
+    {
+      "path": "dbt/models/curated/player_valuations.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf4b95afa710bd7900792b1072e15169b9fd5c2b",
+      "size": 1641,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/bf4b95afa710bd7900792b1072e15169b9fd5c2b"
+    },
+    {
+      "path": "dbt/models/curated/players.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a60c36229924e26ab694a8f0e79ae3ada1f4fc3e",
+      "size": 1113,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/a60c36229924e26ab694a8f0e79ae3ada1f4fc3e"
+    },
+    {
+      "path": "dbt/models/curated/transfers.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcf59e087267fa68957b7a06ca31442b1c2276f6",
+      "size": 677,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/fcf59e087267fa68957b7a06ca31442b1c2276f6"
+    },
+    {
+      "path": "dbt/package-lock.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fe754da09b41559e5521c7143bf7da2e15f6ba6",
+      "size": 295,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/3fe754da09b41559e5521c7143bf7da2e15f6ba6"
+    },
+    {
+      "path": "dbt/packages.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4cb206b939530627e24ffb4b8e8e598e1cd6fe6",
+      "size": 275,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/c4cb206b939530627e24ffb4b8e8e598e1cd6fe6"
+    },
+    {
+      "path": "dbt/profiles.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb83ef3b42ef8651cff46eda490a231b15a7b28d",
+      "size": 178,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/eb83ef3b42ef8651cff46eda490a231b15a7b28d"
+    },
+    {
+      "path": "dbt/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "432495ff7ce961a82794e9ca82ec49ad130f814b",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/432495ff7ce961a82794e9ca82ec49ad130f814b"
+    },
+    {
+      "path": "dbt/tests/consistent_club_ids_in_appearances.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "170fc623cf7716877db0de2a760836002b3565fe",
+      "size": 711,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/170fc623cf7716877db0de2a760836002b3565fe"
+    },
+    {
+      "path": "dbt/tests/consistent_number_of_games_per_matchday.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f170922b0d0c638cfabfc65d4907f42da085cc6e",
+      "size": 520,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/f170922b0d0c638cfabfc65d4907f42da085cc6e"
+    },
+    {
+      "path": "dbt/tests/every_first_tier_league_has_clubs.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10ea6c32d0d9c11233ad4f1e588a8600352f7720",
+      "size": 666,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/10ea6c32d0d9c11233ad4f1e588a8600352f7720"
+    },
+    {
+      "path": "dbt/tests/every_first_tier_league_has_games.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91db9cc86fc493bd9cb315be9e7d2f2fbecc98df",
+      "size": 3669,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/91db9cc86fc493bd9cb315be9e7d2f2fbecc98df"
+    },
+    {
+      "path": "dbt/tests/expected_number_of_first_tier_leagues.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03034f8c99163def255d1683255b310f49d66cd9",
+      "size": 376,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/03034f8c99163def255d1683255b310f49d66cd9"
+    },
+    {
+      "path": "dbt/tests/generic",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "61a100a06ed32a839ae45ead395fe6f8aca456ac",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/61a100a06ed32a839ae45ead395fe6f8aca456ac"
+    },
+    {
+      "path": "dbt/tests/generic/too_many_missings.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b20f50c0369ea12caadead52944c45f8dd2472d9",
+      "size": 426,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/b20f50c0369ea12caadead52944c45f8dd2472d9"
+    },
+    {
+      "path": "dbt/tests/market_value_development_null_responses.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2012a46af61bf787bfc503be2655294f4c57a22",
+      "size": 921,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/b2012a46af61bf787bfc503be2655294f4c57a22"
+    },
+    {
+      "path": "dbt/tests/player_valuations_club_transitions.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8048bcd06cecfd48773d1d32446a728cdb5a990",
+      "size": 523,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/b8048bcd06cecfd48773d1d32446a728cdb5a990"
+    },
+    {
+      "path": "dbt/tests/transfers_null_responses_do_not_drop_players.sql",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c152ff907ebebf7febd683996f3ffea11a03f0b9",
+      "size": 1995,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/c152ff907ebebf7febd683996f3ffea11a03f0b9"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f3b998cec0bffb8a75d53e18b6ed1ae68454559e",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/f3b998cec0bffb8a75d53e18b6ed1ae68454559e"
+    },
+    {
+      "path": "docs/developer-guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "300326e09b280277ebaa049cd87f439cfa94f86c",
+      "size": 7314,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/300326e09b280277ebaa049cd87f439cfa94f86c"
+    },
+    {
+      "path": "docs/resources",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2607da227bc716265e94ee290a8a35a991349b1c",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/2607da227bc716265e94ee290a8a35a991349b1c"
+    },
+    {
+      "path": "docs/resources/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e63439ca8d43321cc19470a6d09b514103ea76a",
+      "size": 299,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/5e63439ca8d43321cc19470a6d09b514103ea76a"
+    },
+    {
+      "path": "docs/resources/dbt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f500ee641cd062bb73683f8182c9096a7f80c4b",
+      "size": 310786,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/1f500ee641cd062bb73683f8182c9096a7f80c4b"
+    },
+    {
+      "path": "docs/resources/diagram.mmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd8c973998f55767e5d324985324b20bdb097433",
+      "size": 917,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/fd8c973998f55767e5d324985324b20bdb097433"
+    },
+    {
+      "path": "docs/resources/diagram.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44498521ec9a337608521d367f698e1e33957a2c",
+      "size": 26532,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/44498521ec9a337608521d367f698e1e33957a2c"
+    },
+    {
+      "path": "docs/vision.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f1d67885c936b9be4cdd70a26338236e277790f",
+      "size": 7800,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/3f1d67885c936b9be4cdd70a26338236e277790f"
+    },
+    {
+      "path": "fly.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42b46c042952e0144522297172dcfa7561063b44",
+      "size": 818,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/42b46c042952e0144522297172dcfa7561063b44"
+    },
+    {
+      "path": "infra",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e596eeb585fa82c37531b7f0fe2c025e5cbca20a",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/e596eeb585fa82c37531b7f0fe2c025e5cbca20a"
+    },
+    {
+      "path": "infra/.terraform-version",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f01291b87fd57485703e1abae333e341d0af57b8",
+      "size": 6,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/f01291b87fd57485703e1abae333e341d0af57b8"
+    },
+    {
+      "path": "infra/base",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ff14bd9497925c4135a64c4f4a902a62f2a7b353",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/ff14bd9497925c4135a64c4f4a902a62f2a7b353"
+    },
+    {
+      "path": "infra/base/base.tf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f2c5cf7879e7704b0d402ac5b6eb616a19cadd3",
+      "size": 927,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/6f2c5cf7879e7704b0d402ac5b6eb616a19cadd3"
+    },
+    {
+      "path": "infra/iam",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9b30dd99fea31fe91be709550f914a2c92d7c665",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/9b30dd99fea31fe91be709550f914a2c92d7c665"
+    },
+    {
+      "path": "infra/iam/iam.tf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a52a31f2b7f88335f2c0aa8df205d93e70a8a18",
+      "size": 2036,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/8a52a31f2b7f88335f2c0aa8df205d93e70a8a18"
+    },
+    {
+      "path": "infra/main.tf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97f6abbefc08b128e0bca64f6d448b1d279374e3",
+      "size": 1112,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/97f6abbefc08b128e0bca64f6d448b1d279374e3"
+    },
+    {
+      "path": "infra/r2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b11fbca108c05be6f9c2f5ed065307b2e0a92a99",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/b11fbca108c05be6f9c2f5ed065307b2e0a92a99"
+    },
+    {
+      "path": "infra/r2/r2.tf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "661926cea2dedcd72b4f5f5a51a641a2cf38169e",
+      "size": 438,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/661926cea2dedcd72b4f5f5a51a641a2cf38169e"
+    },
+    {
+      "path": "justfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ec20232d40f3eafa130684d368d83e7023c32a3",
+      "size": 3599,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/7ec20232d40f3eafa130684d368d83e7023c32a3"
+    },
+    {
+      "path": "poetry.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cd711fa12c3ebb1db2d7bd0fed1ad5593c60b00",
+      "size": 568722,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/6cd711fa12c3ebb1db2d7bd0fed1ad5593c60b00"
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea9cb3e5d292f66bb8450aa075d31616de7737f2",
+      "size": 810,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/ea9cb3e5d292f66bb8450aa075d31616de7737f2"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "881f91d1d27ceb6aa778ecf15425e327c2d7f7e2",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/881f91d1d27ceb6aa778ecf15425e327c2d7f7e2"
+    },
+    {
+      "path": "scripts/acquiring",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1bf5a5dc57d964dc5c1ffe1e1653a56e1ba0e5ed",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/1bf5a5dc57d964dc5c1ffe1e1653a56e1ba0e5ed"
+    },
+    {
+      "path": "scripts/acquiring/transfermarkt-api.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f6bc80cb74eaabc52a3137468024e1eee7f4b1a",
+      "size": 14583,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/3f6bc80cb74eaabc52a3137468024e1eee7f4b1a"
+    },
+    {
+      "path": "scripts/acquiring/transfermarkt-scraper.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7d34fc30cc7c438310da40a4d72835032816b16",
+      "size": 26796,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/c7d34fc30cc7c438310da40a4d72835032816b16"
+    },
+    {
+      "path": "scripts/bootstrap.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f6106b77c5c7c661134196b3189e5b99a5ce52ce",
+      "size": 525,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/f6106b77c5c7c661134196b3189e5b99a5ce52ce"
+    },
+    {
+      "path": "scripts/runner.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a56d91e5e4566981930028a667e425edf6c1adfe",
+      "size": 1222,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/a56d91e5e4566981930028a667e425edf6c1adfe"
+    },
+    {
+      "path": "scripts/synching",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf38522f869537998fd461c56029eda361878577",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/cf38522f869537998fd461c56029eda361878577"
+    },
+    {
+      "path": "scripts/synching/export-duckdb.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "337bde2e1643bfbda65080adc832b4b1e2a9ac56",
+      "size": 2224,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/337bde2e1643bfbda65080adc832b4b1e2a9ac56"
+    },
+    {
+      "path": "scripts/synching/sync-kaggle.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "26bebbe6a674d21299b756abe6edfcc900a4d50d",
+      "size": 931,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/26bebbe6a674d21299b756abe6edfcc900a4d50d"
+    },
+    {
+      "path": "scripts/synching/sync-r2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9825a76ed140b347f494067a6eff30ddba38093a",
+      "size": 1732,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/9825a76ed140b347f494067a6eff30ddba38093a"
+    },
+    {
+      "path": "streamlit",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7f73ea8651e9cf28dc94a2a4f3bcd055602ca8f9",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/7f73ea8651e9cf28dc94a2a4f3bcd055602ca8f9"
+    },
+    {
+      "path": "streamlit/01_👋_about.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c11de6064dcaf8e9ca9db5466ab67977763c8641",
+      "size": 2784,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/c11de6064dcaf8e9ca9db5466ab67977763c8641"
+    },
+    {
+      "path": "streamlit/pages",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "44f761c712c724b9ae94029dcf676beb1901ffd9",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/44f761c712c724b9ae94029dcf676beb1901ffd9"
+    },
+    {
+      "path": "streamlit/pages/02_🔎_app:_explore_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d7defcbc47a56ee1514284e96f367ec74947081",
+      "size": 1226,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/5d7defcbc47a56ee1514284e96f367ec74947081"
+    },
+    {
+      "path": "streamlit/pages/03_💰_app:_player_value.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "731456c95327444cae6dd877aa95d337ba2c26d4",
+      "size": 2473,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/731456c95327444cae6dd877aa95d337ba2c26d4"
+    },
+    {
+      "path": "streamlit/pages/04_📈_app:_manager_performance.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f85a2e47b147ff3546503f39e1005a0b8100a703",
+      "size": 5301,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/f85a2e47b147ff3546503f39e1005a0b8100a703"
+    },
+    {
+      "path": "streamlit/pages/05_🧮_app:_match_overview.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af6a47b082d7fb6d939498776d0ac8bc3adbda79",
+      "size": 2361,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/af6a47b082d7fb6d939498776d0ac8bc3adbda79"
+    },
+    {
+      "path": "streamlit/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f1f702733dbd7acb7193652d22f6594541fefed",
+      "size": 5478,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/0f1f702733dbd7acb7193652d22f6594541fefed"
+    },
+    {
+      "path": "transfermarkt_datasets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7d1d1740026b6bcd5cb7b8cdb2e14c7582fecb23",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/7d1d1740026b6bcd5cb7b8cdb2e14c7582fecb23"
+    },
+    {
+      "path": "transfermarkt_datasets/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1801cedbcc2172ffbf39b54c2f7176b99d0e9df4",
+      "size": 48,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/1801cedbcc2172ffbf39b54c2f7176b99d0e9df4"
+    },
+    {
+      "path": "transfermarkt_datasets/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf638440cebf280825f649bb3d65ab3c30a79f52",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/cf638440cebf280825f649bb3d65ab3c30a79f52"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_appearances.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b90f00072c9f7fcfeb7f8fb667e5da9bb545f434",
+      "size": 1710,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/b90f00072c9f7fcfeb7f8fb667e5da9bb545f434"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_club_games.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76d4cd73b03f04e54f460334613070eb27d417ff",
+      "size": 2517,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/76d4cd73b03f04e54f460334613070eb27d417ff"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_clubs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "649422cace967f5fcceab503a4c892ec255625a7",
+      "size": 2200,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/649422cace967f5fcceab503a4c892ec255625a7"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_competitions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f90fdd811b2f7e66e654bd24c7f9d39894c1eb2",
+      "size": 1417,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/3f90fdd811b2f7e66e654bd24c7f9d39894c1eb2"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_countries.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "233288f2d0585c466dfe17531d89bf35bf34346b",
+      "size": 1083,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/233288f2d0585c466dfe17531d89bf35bf34346b"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_game_events.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99eccf558a5f2c9fb1ea7fe10f0e75d14b9d979d",
+      "size": 1800,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/99eccf558a5f2c9fb1ea7fe10f0e75d14b9d979d"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_game_lineups.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cd1810f693e2508199024c50a3f9ffafb073c67",
+      "size": 1320,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/6cd1810f693e2508199024c50a3f9ffafb073c67"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_games.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4c6e239094593179ad616b8eb78ee05746fb97c",
+      "size": 1903,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/d4c6e239094593179ad616b8eb78ee05746fb97c"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_national_teams.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b662ab9082650ff430a456ac0c4b7af55109a88f",
+      "size": 1572,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/b662ab9082650ff430a456ac0c4b7af55109a88f"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_player_valuations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dbc17891b3a23943614dc3dc398b3fcb8b4d429",
+      "size": 1183,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/5dbc17891b3a23943614dc3dc398b3fcb8b4d429"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_players.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49840576a41650f9dc61a9388b4eecd7bdc8fe3d",
+      "size": 2510,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/49840576a41650f9dc61a9388b4eecd7bdc8fe3d"
+    },
+    {
+      "path": "transfermarkt_datasets/assets/cur_transfers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "329a663bef31710d00f2664b697d4ac959b2f90d",
+      "size": 1749,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/329a663bef31710d00f2664b697d4ac959b2f90d"
+    },
+    {
+      "path": "transfermarkt_datasets/core",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e2bab15cef5535e1d3423da07122276722f97cc",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/7e2bab15cef5535e1d3423da07122276722f97cc"
+    },
+    {
+      "path": "transfermarkt_datasets/core/asset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "891d6c63ed5fffe89eb5dc95c6516ee681e225bf",
+      "size": 4666,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/891d6c63ed5fffe89eb5dc95c6516ee681e225bf"
+    },
+    {
+      "path": "transfermarkt_datasets/core/dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf0d418c713876a6d52b59e73ed25cf6f02c93d6",
+      "size": 4557,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/cf0d418c713876a6d52b59e73ed25cf6f02c93d6"
+    },
+    {
+      "path": "transfermarkt_datasets/core/schema.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95ef2b0ba8346ee89cad6bf6c030eb4a0a3e2048",
+      "size": 2356,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/95ef2b0ba8346ee89cad6bf6c030eb4a0a3e2048"
+    },
+    {
+      "path": "transfermarkt_datasets/core/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "084e09bb50fcf8007ac6d9f7078d4e0071441909",
+      "size": 3040,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/084e09bb50fcf8007ac6d9f7078d4e0071441909"
+    },
+    {
+      "path": "transfermarkt_datasets/datapackage_description.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f39f9519b8cd7c2fe938bba28c706801fd69b2e4",
+      "size": 3044,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/f39f9519b8cd7c2fe938bba28c706801fd69b2e4"
+    },
+    {
+      "path": "transfermarkt_datasets/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "92e0610974f3493e7442e82c08c5c79b951bba55",
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/trees/92e0610974f3493e7442e82c08c5c79b951bba55"
+    },
+    {
+      "path": "transfermarkt_datasets/tests/test_acquire_transfermarkt_api.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfd9e90cca473abce24caec3df84fc8b00906c8c",
+      "size": 4283,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/dfd9e90cca473abce24caec3df84fc8b00906c8c"
+    },
+    {
+      "path": "transfermarkt_datasets/tests/test_assets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cca929db29b59db291cc7c3eecf33e01565a1b92",
+      "size": 3126,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/cca929db29b59db291cc7c3eecf33e01565a1b92"
+    },
+    {
+      "path": "transfermarkt_datasets/tests/test_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a74b0d439f5455fdffd1e399501506d5961ef262",
+      "size": 3264,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/a74b0d439f5455fdffd1e399501506d5961ef262"
+    },
+    {
+      "path": "transfermarkt_datasets/tests/test_schema.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d914f9e5acb058bd872599fbdf0a2fdf29de86f",
+      "size": 856,
+      "url": "https://api.github.com/repos/dcaribou/transfermarkt-datasets/git/blobs/1d914f9e5acb058bd872599fbdf0a2fdf29de86f"
+    }
+  ],
+  "truncated": false
+}

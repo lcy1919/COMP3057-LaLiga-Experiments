@@ -1,0 +1,1899 @@
+season_code,date,home,away,tm_game_id,stadium_retro_record,home_recorded_calendar_gap_days,home_gap_within_30d,home_usable_recent_gap_days,home_calendar_completeness_verified,home_previous_recorded_competition,home_laliga_gap_days,home_recorded_matches_previous_7d,home_recorded_matches_previous_14d,away_recorded_calendar_gap_days,away_gap_within_30d,away_usable_recent_gap_days,away_calendar_completeness_verified,away_previous_recorded_competition,away_laliga_gap_days,away_recorded_matches_previous_7d,away_recorded_matches_previous_14d
+2122,2021-08-13,Valencia,Getafe,3605045,Mestalla,83,0,,0,ES1,83,0,0,82,0,,0,ES1,82,0,0
+2122,2021-08-14,Cadiz,Levante,3605042,Nuevo Mirandilla,85,0,,0,ES1,85,0,0,85,0,,0,ES1,85,0,0
+2122,2021-08-14,Mallorca,Betis,3605041,Mallorca Son Moix,220,0,,0,CDR,391,0,0,84,0,,0,ES1,84,0,0
+2122,2021-08-14,Alaves,Real Madrid,3605038,Mendizorroza,83,0,,0,ES1,83,0,0,84,0,,0,ES1,84,0,0
+2122,2021-08-14,Osasuna,Espanol,3605043,El Sadar,84,0,,0,ES1,84,0,0,209,0,,0,CDR,391,0,0
+2122,2021-08-15,Celta,Ath Madrid,3605040,Abanca Balaídos,85,0,,0,ES1,85,0,0,85,0,,0,ES1,85,0,0
+2122,2021-08-15,Barcelona,Sociedad,3605039,Spotify Camp Nou,85,0,,0,ES1,85,0,0,85,0,,0,ES1,85,0,0
+2122,2021-08-15,Sevilla,Vallecano,3605044,Ramón Sánchez-Pizjuán,84,0,,0,ES1,84,0,0,200,0,,0,CDR,820,0,0
+2122,2021-08-16,Villarreal,Granada,3605046,La Cerámica,5,1,5,0,USC,86,1,1,85,0,,0,ES1,85,0,0
+2122,2021-08-16,Elche,Ath Bilbao,3605047,Manuel Martínez Valero,86,0,,0,ES1,86,0,0,86,0,,0,ES1,86,0,0
+2122,2021-08-20,Betis,Cadiz,3605051,Benito Villamarín,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2122,2021-08-21,Alaves,Mallorca,3605048,Mendizorroza,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2122,2021-08-21,Espanol,Villarreal,3605054,RCDE Stadium,7,1,7,0,ES1,7,1,1,5,1,5,0,ES1,5,1,2
+2122,2021-08-21,Granada,Valencia,3605053,Nuevo Los Cármenes,5,1,5,0,ES1,5,1,1,8,1,8,0,ES1,8,0,1
+2122,2021-08-21,Ath Bilbao,Barcelona,3605049,San Mamés,5,1,5,0,ES1,5,1,1,6,1,6,0,ES1,6,1,1
+2122,2021-08-22,Sociedad,Vallecano,3605057,Reale Arena,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2122,2021-08-22,Ath Madrid,Elche,3605050,Riyadh Air Metropolitano,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2122,2021-08-22,Levante,Real Madrid,3605055,Ciutat de València,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,1
+2122,2021-08-23,Getafe,Sevilla,3605052,Coliseum,10,1,10,0,ES1,10,0,1,8,1,8,0,ES1,8,0,1
+2122,2021-08-23,Osasuna,Celta,3605056,El Sadar,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2122,2021-08-27,Mallorca,Espanol,3605062,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2122,2021-08-27,Valencia,Alaves,3605065,Mestalla,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2122,2021-08-28,Celta,Ath Bilbao,3605061,Abanca Balaídos,5,1,5,0,ES1,5,1,2,7,1,7,0,ES1,7,1,2
+2122,2021-08-28,Elche,Sevilla,3605067,Manuel Martínez Valero,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2122,2021-08-28,Sociedad,Levante,3605064,Reale Arena,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2122,2021-08-28,Betis,Real Madrid,3605060,Benito Villamarín,8,1,8,0,ES1,8,0,2,6,1,6,0,ES1,6,1,2
+2122,2021-08-29,Barcelona,Getafe,3605059,Spotify Camp Nou,8,1,8,0,ES1,8,0,2,6,1,6,0,ES1,6,1,1
+2122,2021-08-29,Cadiz,Osasuna,3605063,Nuevo Mirandilla,9,1,9,0,ES1,9,0,1,6,1,6,0,ES1,6,1,1
+2122,2021-08-29,Vallecano,Granada,3605066,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2122,2021-08-29,Ath Madrid,Villarreal,3605058,Riyadh Air Metropolitano,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2122,2021-09-11,Levante,Vallecano,3605199,Ciutat de València,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2122,2021-09-11,Ath Bilbao,Mallorca,3605194,San Mamés,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2122,2021-09-12,Espanol,Ath Madrid,3605198,RCDE Stadium,16,1,16,0,ES1,16,0,0,14,1,14,0,ES1,14,0,1
+2122,2021-09-12,Osasuna,Valencia,3605200,El Sadar,14,1,14,0,ES1,14,0,1,16,1,16,0,ES1,16,0,0
+2122,2021-09-12,Cadiz,Sociedad,3605196,Nuevo Mirandilla,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2122,2021-09-12,Real Madrid,Celta,3605201,Santiago Bernabéu,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2122,2021-09-13,Getafe,Elche,3605195,Coliseum,15,1,15,0,ES1,15,0,0,16,1,16,0,ES1,16,0,0
+2122,2021-09-13,Granada,Betis,3605197,Nuevo Los Cármenes,15,1,15,0,ES1,15,0,0,16,1,16,0,ES1,16,0,0
+2122,2021-09-17,Celta,Cadiz,3605208,Abanca Balaídos,5,1,5,0,ES1,5,1,1,5,1,5,0,ES1,5,1,1
+2122,2021-09-18,Vallecano,Getafe,3605212,Estadio de Vallecas,7,1,7,0,ES1,7,1,1,5,1,5,0,ES1,5,1,1
+2122,2021-09-18,Ath Madrid,Ath Bilbao,3605205,Riyadh Air Metropolitano,3,1,3,0,CL,6,2,2,7,1,7,0,ES1,7,1,1
+2122,2021-09-18,Elche,Levante,3605213,Manuel Martínez Valero,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,1
+2122,2021-09-18,Alaves,Osasuna,3605204,Mendizorroza,22,1,22,0,ES1,22,0,0,6,1,6,0,ES1,6,1,1
+2122,2021-09-19,Mallorca,Villarreal,3605209,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,5,1,5,0,CL,21,1,1
+2122,2021-09-19,Sociedad,Sevilla,3605210,Reale Arena,3,1,3,0,EL,7,2,2,5,1,5,0,CL,22,1,1
+2122,2021-09-19,Betis,Espanol,3605207,Benito Villamarín,3,1,3,0,EL,6,2,2,7,1,7,0,ES1,7,1,1
+2122,2021-09-19,Valencia,Real Madrid,3605211,Mestalla,7,1,7,0,ES1,7,1,1,4,1,4,0,CL,7,2,2
+2122,2021-09-20,Barcelona,Granada,3605206,Spotify Camp Nou,6,1,6,0,CL,22,1,1,7,1,7,0,ES1,7,1,1
+2122,2021-09-21,Getafe,Ath Madrid,3605215,Coliseum,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,3
+2122,2021-09-21,Ath Bilbao,Vallecano,3605214,San Mamés,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2021-09-21,Levante,Celta,3605219,Ciutat de València,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2122,2021-09-22,Espanol,Alaves,3605218,RCDE Stadium,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,1
+2122,2021-09-22,Sevilla,Valencia,3605222,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2021-09-22,Real Madrid,Mallorca,3605221,Santiago Bernabéu,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2122,2021-09-22,Villarreal,Elche,3605223,La Cerámica,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2122,2021-09-23,Granada,Sociedad,3605217,Nuevo Los Cármenes,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,2,3
+2122,2021-09-23,Osasuna,Betis,3605220,El Sadar,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,3
+2122,2021-09-23,Cadiz,Barcelona,3605216,Nuevo Mirandilla,6,1,6,0,ES1,6,1,2,3,1,3,0,ES1,3,1,2
+2122,2021-09-25,Alaves,Ath Madrid,3605276,Mendizorroza,3,1,3,0,ES1,3,2,2,4,1,4,0,ES1,4,2,4
+2122,2021-09-25,Valencia,Ath Bilbao,3605284,Mestalla,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,3
+2122,2021-09-25,Sevilla,Espanol,3605283,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2122,2021-09-25,Real Madrid,Villarreal,3605281,Santiago Bernabéu,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,2,3
+2122,2021-09-26,Mallorca,Osasuna,3605280,Mallorca Son Moix,4,1,4,0,ES1,4,2,2,3,1,3,0,ES1,3,1,3
+2122,2021-09-26,Barcelona,Levante,3605277,Spotify Camp Nou,3,1,3,0,ES1,3,2,3,5,1,5,0,ES1,5,1,2
+2122,2021-09-26,Sociedad,Elche,3605282,Reale Arena,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,3
+2122,2021-09-26,Vallecano,Cadiz,3605285,Estadio de Vallecas,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,1,3
+2122,2021-09-26,Betis,Getafe,3605278,Benito Villamarín,3,1,3,0,ES1,3,2,4,5,1,5,0,ES1,5,1,3
+2122,2021-09-27,Celta,Granada,3605279,Abanca Balaídos,6,1,6,0,ES1,6,1,2,4,1,4,0,ES1,4,2,3
+2122,2021-10-01,Ath Bilbao,Alaves,3605294,San Mamés,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2122,2021-10-02,Osasuna,Vallecano,3605301,El Sadar,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2122,2021-10-02,Mallorca,Levante,3605296,Mallorca Son Moix,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2122,2021-10-02,Cadiz,Valencia,3605298,Nuevo Mirandilla,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,3
+2122,2021-10-02,Ath Madrid,Barcelona,3605295,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,4,3,1,3,0,CL,6,2,4
+2122,2021-10-03,Elche,Celta,3605303,Manuel Martínez Valero,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2122,2021-10-03,Espanol,Real Madrid,3605300,RCDE Stadium,8,1,8,0,ES1,8,0,3,5,1,5,0,CL,8,1,4
+2122,2021-10-03,Getafe,Sociedad,3605297,Coliseum,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,7,2,4
+2122,2021-10-03,Villarreal,Betis,3605302,La Cerámica,4,1,4,0,CL,8,1,4,3,1,3,0,EL,7,2,4
+2122,2021-10-03,Granada,Sevilla,3605299,Nuevo Los Cármenes,6,1,6,0,ES1,6,1,3,4,1,4,0,CL,8,1,4
+2122,2021-10-16,Levante,Getafe,3605309,Ciutat de València,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2122,2021-10-16,Sociedad,Mallorca,3605311,Reale Arena,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2122,2021-10-17,Vallecano,Elche,3605312,Estadio de Vallecas,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2122,2021-10-17,Celta,Sevilla,3605306,Abanca Balaídos,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2122,2021-10-17,Villarreal,Osasuna,3605313,La Cerámica,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2122,2021-10-17,Barcelona,Valencia,3605305,Spotify Camp Nou,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2122,2021-10-18,Alaves,Betis,3605304,Mendizorroza,17,1,17,0,ES1,17,0,0,15,1,15,0,ES1,15,0,0
+2122,2021-10-18,Espanol,Cadiz,3605308,RCDE Stadium,15,1,15,0,ES1,15,0,0,16,1,16,0,ES1,16,0,0
+2122,2021-10-22,Osasuna,Granada,3605328,El Sadar,5,1,5,0,ES1,5,1,1,19,1,19,0,ES1,19,0,0
+2122,2021-10-23,Valencia,Mallorca,3605330,Mestalla,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2122,2021-10-23,Cadiz,Alaves,3605327,Nuevo Mirandilla,5,1,5,0,ES1,5,1,1,5,1,5,0,ES1,5,1,1
+2122,2021-10-23,Elche,Espanol,3605331,Manuel Martínez Valero,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2122,2021-10-23,Ath Bilbao,Villarreal,3605322,San Mamés,22,1,22,0,ES1,22,0,0,3,1,3,0,CL,6,2,2
+2122,2021-10-24,Sevilla,Levante,3605329,Ramón Sánchez-Pizjuán,4,1,4,0,CL,7,2,2,8,1,8,0,ES1,8,0,1
+2122,2021-10-24,Barcelona,Real Madrid,3605324,Spotify Camp Nou,4,1,4,0,CL,7,2,2,5,1,5,0,CL,21,1,1
+2122,2021-10-24,Betis,Vallecano,3605325,Benito Villamarín,3,1,3,0,EL,6,2,2,7,1,7,0,ES1,7,1,1
+2122,2021-10-24,Ath Madrid,Sociedad,3605323,Riyadh Air Metropolitano,5,1,5,0,CL,22,1,1,3,1,3,0,EL,8,1,2
+2122,2021-10-25,Getafe,Celta,3605326,Coliseum,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2122,2021-10-26,Alaves,Elche,3607521,Mendizorroza,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2021-10-26,Espanol,Ath Bilbao,3607526,RCDE Stadium,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,1
+2122,2021-10-26,Villarreal,Cadiz,3607530,La Cerámica,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2122,2021-10-27,Mallorca,Sevilla,3607524,Mallorca Son Moix,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,3
+2122,2021-10-27,Vallecano,Barcelona,3607529,Estadio de Vallecas,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,3
+2122,2021-10-27,Betis,Valencia,3607522,Benito Villamarín,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,2
+2122,2021-10-27,Real Madrid,Osasuna,3607528,Santiago Bernabéu,3,1,3,0,ES1,3,1,2,5,1,5,0,ES1,5,1,2
+2122,2021-10-28,Celta,Sociedad,3607523,Abanca Balaídos,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,2,3
+2122,2021-10-28,Granada,Getafe,3607525,Nuevo Los Cármenes,6,1,6,0,ES1,6,1,1,3,1,3,0,ES1,3,1,2
+2122,2021-10-28,Levante,Ath Madrid,3607527,Ciutat de València,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2122,2021-10-30,Elche,Real Madrid,3607540,Manuel Martínez Valero,4,1,4,0,ES1,4,2,3,3,1,3,0,ES1,3,2,3
+2122,2021-10-30,Sevilla,Osasuna,3607537,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,1,3
+2122,2021-10-30,Valencia,Villarreal,3607538,Mestalla,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,4
+2122,2021-10-30,Barcelona,Alaves,3607532,Spotify Camp Nou,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,2,3
+2122,2021-10-31,Cadiz,Mallorca,3607534,Nuevo Mirandilla,5,1,5,0,ES1,5,1,3,4,1,4,0,ES1,4,1,2
+2122,2021-10-31,Ath Madrid,Betis,3607531,Riyadh Air Metropolitano,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,4
+2122,2021-10-31,Getafe,Espanol,3607533,Coliseum,3,1,3,0,ES1,3,2,2,5,1,5,0,ES1,5,1,3
+2122,2021-10-31,Sociedad,Ath Bilbao,3607536,Reale Arena,3,1,3,0,ES1,3,2,3,5,1,5,0,ES1,5,1,2
+2122,2021-11-01,Vallecano,Celta,3607539,Estadio de Vallecas,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,2
+2122,2021-11-01,Levante,Granada,3607535,Ciutat de València,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2122,2021-11-05,Ath Bilbao,Cadiz,3607542,San Mamés,5,1,5,0,ES1,5,1,3,5,1,5,0,ES1,5,1,3
+2122,2021-11-06,Espanol,Granada,3607546,RCDE Stadium,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,2
+2122,2021-11-06,Celta,Barcelona,3607544,Abanca Balaídos,5,1,5,0,ES1,5,1,3,4,1,4,0,CL,7,2,4
+2122,2021-11-06,Alaves,Levante,3607541,Mendizorroza,7,1,7,0,ES1,7,1,3,5,1,5,0,ES1,5,1,3
+2122,2021-11-06,Real Madrid,Vallecano,3607548,Santiago Bernabéu,3,1,3,0,CL,7,2,4,5,1,5,0,ES1,5,1,3
+2122,2021-11-07,Villarreal,Getafe,3607550,La Cerámica,5,1,5,0,CL,8,1,3,7,1,7,0,ES1,7,1,3
+2122,2021-11-07,Valencia,Ath Madrid,3607549,Mestalla,8,1,8,0,ES1,8,0,2,4,1,4,0,CL,7,2,4
+2122,2021-11-07,Mallorca,Elche,3607545,Mallorca Son Moix,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2122,2021-11-07,Osasuna,Sociedad,3607547,El Sadar,8,1,8,0,ES1,8,0,2,3,1,3,0,EL,7,2,4
+2122,2021-11-07,Betis,Sevilla,3607543,Benito Villamarín,3,1,3,0,EL,7,2,4,5,1,5,0,CL,8,1,4
+2122,2021-11-19,Levante,Ath Bilbao,3607556,Ciutat de València,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2122,2021-11-20,Celta,Villarreal,3607553,Abanca Balaídos,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2122,2021-11-20,Sevilla,Alaves,3607558,Ramón Sánchez-Pizjuán,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2122,2021-11-20,Ath Madrid,Osasuna,3607551,Riyadh Air Metropolitano,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2122,2021-11-20,Barcelona,Espanol,3607552,Spotify Camp Nou,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2122,2021-11-21,Getafe,Cadiz,3607554,Coliseum,14,1,14,0,ES1,14,0,1,16,1,16,0,ES1,16,0,0
+2122,2021-11-21,Granada,Real Madrid,3607555,Nuevo Los Cármenes,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2122,2021-11-21,Elche,Betis,3607560,Manuel Martínez Valero,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2122,2021-11-21,Sociedad,Valencia,3607557,Reale Arena,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2122,2021-11-22,Vallecano,Mallorca,3607559,Estadio de Vallecas,16,1,16,0,ES1,16,0,0,15,1,15,0,ES1,15,0,0
+2122,2021-11-26,Ath Bilbao,Granada,3607562,San Mamés,7,1,7,0,ES1,7,1,1,5,1,5,0,ES1,5,1,1
+2122,2021-11-27,Alaves,Celta,3607561,Mendizorroza,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2122,2021-11-27,Valencia,Vallecano,3607569,Mestalla,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2122,2021-11-27,Mallorca,Getafe,3607564,Mallorca Son Moix,5,1,5,0,ES1,5,1,1,6,1,6,0,ES1,6,1,1
+2122,2021-11-27,Villarreal,Barcelona,3607570,La Cerámica,4,1,4,0,CL,7,2,2,4,1,4,0,CL,7,2,2
+2122,2021-11-28,Betis,Levante,3607563,Benito Villamarín,3,1,3,0,EL,7,2,2,9,1,9,0,ES1,9,0,1
+2122,2021-11-28,Espanol,Sociedad,3607566,RCDE Stadium,8,1,8,0,ES1,8,0,1,3,1,3,0,EL,7,2,2
+2122,2021-11-28,Cadiz,Ath Madrid,3607565,Nuevo Mirandilla,7,1,7,0,ES1,7,1,1,4,1,4,0,CL,8,1,2
+2122,2021-11-28,Real Madrid,Sevilla,3607568,Santiago Bernabéu,4,1,4,0,CL,7,2,2,5,1,5,0,CL,8,1,2
+2122,2021-11-29,Osasuna,Elche,3607567,El Sadar,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2122,2021-12-01,Real Madrid,Ath Bilbao,3605310,Santiago Bernabéu,3,1,3,0,ES1,3,2,3,5,1,5,0,ES1,5,1,2
+2122,2021-12-03,Granada,Alaves,3607575,Nuevo Los Cármenes,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,6,2,3
+2122,2021-12-04,Sevilla,Villarreal,3607578,Ramón Sánchez-Pizjuán,3,1,3,0,CDR,6,2,4,4,1,4,0,CDR,7,2,4
+2122,2021-12-04,Barcelona,Betis,3607572,Spotify Camp Nou,7,1,7,0,ES1,7,1,3,3,1,3,0,CDR,6,2,4
+2122,2021-12-04,Ath Madrid,Mallorca,3607571,Riyadh Air Metropolitano,6,1,6,0,ES1,6,1,3,3,1,3,0,CDR,7,2,3
+2122,2021-12-04,Sociedad,Real Madrid,3607577,Reale Arena,3,1,3,0,CDR,6,2,4,3,1,3,0,ES1,3,2,4
+2122,2021-12-05,Vallecano,Espanol,3607579,Estadio de Vallecas,3,1,3,0,CDR,8,1,3,4,1,4,0,CDR,7,2,2
+2122,2021-12-05,Elche,Cadiz,3607580,Manuel Martínez Valero,3,1,3,0,CDR,6,2,3,3,1,3,0,CDR,7,2,3
+2122,2021-12-05,Levante,Osasuna,3607576,Ciutat de València,3,1,3,0,CDR,7,2,2,3,1,3,0,CDR,6,2,2
+2122,2021-12-05,Celta,Valencia,3607573,Abanca Balaídos,5,1,5,0,CDR,8,1,2,3,1,3,0,CDR,8,1,3
+2122,2021-12-06,Getafe,Ath Bilbao,3607574,Coliseum,6,1,6,0,CDR,9,1,2,5,1,5,0,ES1,5,1,2
+2122,2021-12-10,Mallorca,Celta,3607592,Mallorca Son Moix,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,3
+2122,2021-12-11,Espanol,Levante,3607594,RCDE Stadium,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2122,2021-12-11,Alaves,Getafe,3607589,Mendizorroza,8,1,8,0,ES1,8,0,3,5,1,5,0,ES1,5,1,3
+2122,2021-12-11,Valencia,Elche,3607597,Mestalla,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2122,2021-12-11,Ath Bilbao,Sevilla,3607590,San Mamés,5,1,5,0,ES1,5,1,2,3,1,3,0,CL,7,2,4
+2122,2021-12-12,Villarreal,Vallecano,3607598,La Cerámica,3,1,3,0,CL,8,1,3,7,1,7,0,ES1,7,1,2
+2122,2021-12-12,Osasuna,Barcelona,3607595,El Sadar,7,1,7,0,ES1,7,1,3,4,1,4,0,CL,8,1,2
+2122,2021-12-12,Betis,Sociedad,3607591,Benito Villamarín,3,1,3,0,EL,8,1,4,3,1,3,0,EL,8,1,4
+2122,2021-12-12,Real Madrid,Ath Madrid,3607596,Santiago Bernabéu,5,1,5,0,CL,8,1,4,5,1,5,0,CL,8,1,3
+2122,2021-12-13,Cadiz,Granada,3607593,Nuevo Mirandilla,8,1,8,0,ES1,8,0,2,10,1,10,0,ES1,10,0,2
+2122,2021-12-17,Celta,Espanol,3607601,Abanca Balaídos,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,6,2,3
+2122,2021-12-18,Vallecano,Alaves,3607608,Estadio de Vallecas,3,1,3,0,CDR,6,2,3,4,1,4,0,CDR,7,2,2
+2122,2021-12-18,Sociedad,Villarreal,3607606,Reale Arena,3,1,3,0,CDR,6,2,4,3,1,3,0,CDR,6,2,4
+2122,2021-12-18,Barcelona,Elche,3607600,Spotify Camp Nou,6,1,6,0,ES1,6,1,3,3,1,3,0,CDR,7,2,3
+2122,2021-12-18,Sevilla,Ath Madrid,3607607,Ramón Sánchez-Pizjuán,3,1,3,0,CDR,7,2,4,6,1,6,0,ES1,6,1,3
+2122,2021-12-19,Granada,Mallorca,3607603,Nuevo Los Cármenes,3,1,3,0,CDR,6,2,2,3,1,3,0,CDR,9,1,2
+2122,2021-12-19,Ath Bilbao,Betis,3607599,San Mamés,8,1,8,0,ES1,8,0,2,3,1,3,0,CDR,7,2,3
+2122,2021-12-19,Getafe,Osasuna,3607602,Coliseum,3,1,3,0,CDR,8,1,3,3,1,3,0,CDR,7,2,3
+2122,2021-12-19,Real Madrid,Cadiz,3607605,Santiago Bernabéu,7,1,7,0,ES1,7,1,2,3,1,3,0,CDR,6,2,3
+2122,2021-12-20,Levante,Valencia,3607604,Ciutat de València,6,1,6,0,CDR,9,1,2,4,1,4,0,CDR,9,1,2
+2122,2021-12-21,Villarreal,Alaves,3605203,La Cerámica,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,2,3
+2122,2021-12-21,Sevilla,Barcelona,3605202,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,1,3
+2122,2021-12-22,Granada,Ath Madrid,3605307,Nuevo Los Cármenes,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,2
+2122,2021-12-22,Ath Bilbao,Real Madrid,3610270,San Mamés,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2021-12-31,Valencia,Espanol,3607616,Mestalla,11,1,11,0,ES1,11,0,1,14,1,14,0,ES1,14,0,1
+2122,2022-01-02,Getafe,Real Madrid,3607613,Coliseum,14,1,14,0,ES1,14,0,1,11,1,11,0,ES1,11,0,2
+2122,2022-01-02,Ath Madrid,Vallecano,3607610,Riyadh Air Metropolitano,11,1,11,0,ES1,11,0,1,15,1,15,0,ES1,15,0,0
+2122,2022-01-02,Elche,Granada,3607618,Manuel Martínez Valero,15,1,15,0,ES1,15,0,0,11,1,11,0,ES1,11,0,2
+2122,2022-01-02,Alaves,Sociedad,3607609,Mendizorroza,12,1,12,0,ES1,12,0,1,15,1,15,0,ES1,15,0,0
+2122,2022-01-02,Betis,Celta,3607611,Benito Villamarín,14,1,14,0,ES1,14,0,1,16,1,16,0,ES1,16,0,0
+2122,2022-01-02,Mallorca,Barcelona,3607612,Mallorca Son Moix,14,1,14,0,ES1,14,0,1,12,1,12,0,ES1,12,0,1
+2122,2022-01-03,Villarreal,Levante,3607617,La Cerámica,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2122,2022-01-03,Osasuna,Ath Bilbao,3607615,El Sadar,15,1,15,0,ES1,15,0,0,12,1,12,0,ES1,12,0,1
+2122,2022-01-03,Cadiz,Sevilla,3607614,Nuevo Mirandilla,15,1,15,0,ES1,15,0,0,13,1,13,0,ES1,13,0,1
+2122,2022-01-08,Levante,Mallorca,3607622,Ciutat de València,5,1,5,0,ES1,5,1,1,3,1,3,0,CDR,6,2,2
+2122,2022-01-08,Sociedad,Celta,3607625,Reale Arena,3,1,3,0,CDR,6,2,2,3,1,3,0,CDR,6,2,2
+2122,2022-01-08,Granada,Barcelona,3607620,Nuevo Los Cármenes,6,1,6,0,ES1,6,1,1,3,1,3,0,CDR,6,2,2
+2122,2022-01-08,Real Madrid,Valencia,3607624,Santiago Bernabéu,3,1,3,0,CDR,6,2,2,3,1,3,0,CDR,8,1,2
+2122,2022-01-09,Vallecano,Betis,3607627,Estadio de Vallecas,4,1,4,0,CDR,7,2,2,4,1,4,0,CDR,7,2,2
+2122,2022-01-09,Sevilla,Getafe,3607626,Ramón Sánchez-Pizjuán,3,1,3,0,CDR,6,2,2,7,1,7,0,ES1,7,1,1
+2122,2022-01-09,Alaves,Ath Bilbao,3607619,Mendizorroza,7,1,7,0,ES1,7,1,1,3,1,3,0,CDR,6,2,2
+2122,2022-01-09,Osasuna,Cadiz,3607623,El Sadar,3,1,3,0,CDR,6,2,2,3,1,3,0,CDR,6,2,2
+2122,2022-01-09,Villarreal,Ath Madrid,3607628,La Cerámica,3,1,3,0,CDR,6,2,2,3,1,3,0,CDR,7,2,2
+2122,2022-01-10,Espanol,Elche,3607621,RCDE Stadium,6,1,6,0,CDR,10,1,2,4,1,4,0,CDR,8,1,2
+2122,2022-01-16,Elche,Villarreal,3610279,Manuel Martínez Valero,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,3
+2122,2022-01-18,Betis,Alaves,3610273,Benito Villamarín,2,1,2,0,CDR,9,1,3,9,1,9,0,ES1,9,0,1
+2122,2022-01-18,Cadiz,Espanol,3610277,Nuevo Mirandilla,3,1,3,0,CDR,9,1,3,3,1,3,0,CDR,8,1,3
+2122,2022-01-19,Celta,Osasuna,3610274,Abanca Balaídos,11,1,11,0,ES1,11,0,2,10,1,10,0,ES1,10,0,2
+2122,2022-01-19,Valencia,Sevilla,3610278,Mestalla,3,1,3,0,CDR,11,1,3,3,1,3,0,CDR,10,1,3
+2122,2022-01-20,Getafe,Granada,3610276,Coliseum,11,1,11,0,ES1,11,0,1,12,1,12,0,ES1,12,0,1
+2122,2022-01-21,Espanol,Betis,3610293,RCDE Stadium,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2122,2022-01-22,Levante,Cadiz,3610294,Ciutat de València,14,1,14,0,ES1,14,0,1,4,1,4,0,ES1,4,2,3
+2122,2022-01-22,Villarreal,Mallorca,3610299,La Cerámica,6,1,6,0,ES1,6,1,2,7,1,7,0,CDR,14,1,2
+2122,2022-01-22,Sevilla,Celta,3610297,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2122,2022-01-22,Ath Madrid,Valencia,3610291,Riyadh Air Metropolitano,3,1,3,0,CDR,13,1,3,3,1,3,0,ES1,3,2,3
+2122,2022-01-23,Granada,Osasuna,3610292,Nuevo Los Cármenes,3,1,3,0,ES1,3,1,1,4,1,4,0,ES1,4,1,2
+2122,2022-01-23,Real Madrid,Elche,3610295,Santiago Bernabéu,3,1,3,0,CDR,15,2,3,3,1,3,0,CDR,7,2,3
+2122,2022-01-23,Sociedad,Getafe,3610296,Reale Arena,4,1,4,0,CDR,15,1,1,3,1,3,0,ES1,3,1,2
+2122,2022-01-23,Vallecano,Ath Bilbao,3610298,Estadio de Vallecas,8,1,8,0,CDR,14,0,2,3,1,3,0,CDR,14,2,4
+2122,2022-01-23,Alaves,Barcelona,3610290,Mendizorroza,5,1,5,0,ES1,5,1,2,3,1,3,0,CDR,15,1,2
+2122,2022-02-04,Getafe,Levante,3610325,Coliseum,12,1,12,0,ES1,12,0,1,13,1,13,0,ES1,13,0,1
+2122,2022-02-05,Elche,Alaves,3610329,Manuel Martínez Valero,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2122,2022-02-05,Mallorca,Cadiz,3610324,Mallorca Son Moix,3,1,3,0,CDR,14,1,2,3,1,3,0,CDR,14,1,2
+2122,2022-02-05,Celta,Vallecano,3610323,Abanca Balaídos,14,1,14,0,ES1,14,0,1,3,1,3,0,CDR,13,1,2
+2122,2022-02-05,Osasuna,Sevilla,3610326,El Sadar,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2122,2022-02-06,Valencia,Sociedad,3610328,Mestalla,4,1,4,0,CDR,15,1,1,3,1,3,0,CDR,14,1,2
+2122,2022-02-06,Barcelona,Ath Madrid,3610321,Spotify Camp Nou,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2122,2022-02-06,Betis,Villarreal,3610322,Benito Villamarín,3,1,3,0,CDR,16,1,1,15,1,15,0,ES1,15,0,0
+2122,2022-02-06,Real Madrid,Granada,3610327,Santiago Bernabéu,3,1,3,0,CDR,14,1,2,14,1,14,0,ES1,14,0,1
+2122,2022-02-07,Ath Bilbao,Espanol,3610320,San Mamés,4,1,4,0,CDR,15,1,1,17,1,17,0,ES1,17,0,0
+2122,2022-02-11,Sevilla,Elche,3610347,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2122,2022-02-12,Cadiz,Celta,3610343,Nuevo Mirandilla,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2122,2022-02-12,Villarreal,Real Madrid,3610349,La Cerámica,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,2
+2122,2022-02-12,Vallecano,Osasuna,3610348,Estadio de Vallecas,3,1,3,0,CDR,7,2,3,7,1,7,0,ES1,7,1,1
+2122,2022-02-12,Ath Madrid,Getafe,3610341,Riyadh Air Metropolitano,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,1
+2122,2022-02-13,Alaves,Valencia,3610340,Mendizorroza,8,1,8,0,ES1,8,0,1,3,1,3,0,CDR,7,2,3
+2122,2022-02-13,Levante,Betis,3610345,Ciutat de València,9,1,9,0,ES1,9,0,1,4,1,4,0,CDR,7,2,3
+2122,2022-02-13,Sociedad,Granada,3610346,Reale Arena,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2122,2022-02-13,Espanol,Barcelona,3610344,RCDE Stadium,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2122,2022-02-14,Mallorca,Ath Bilbao,3610342,Mallorca Son Moix,9,1,9,0,ES1,9,0,2,4,1,4,0,CDR,7,2,3
+2122,2022-02-16,Ath Madrid,Levante,3610271,Riyadh Air Metropolitano,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-02-18,Elche,Vallecano,3610369,Manuel Martínez Valero,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,3
+2122,2022-02-19,Granada,Villarreal,3610364,Nuevo Los Cármenes,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2122,2022-02-19,Osasuna,Ath Madrid,3610366,El Sadar,7,1,7,0,ES1,7,1,2,3,1,3,0,ES1,3,2,3
+2122,2022-02-19,Cadiz,Getafe,3610363,Nuevo Mirandilla,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2122,2022-02-19,Real Madrid,Alaves,3610367,Santiago Bernabéu,4,1,4,0,CL,7,2,3,6,1,6,0,ES1,6,1,2
+2122,2022-02-20,Espanol,Sevilla,3610365,RCDE Stadium,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,9,1,2
+2122,2022-02-20,Valencia,Barcelona,3610368,Mestalla,7,1,7,0,ES1,7,1,3,3,1,3,0,EL,7,2,3
+2122,2022-02-20,Betis,Mallorca,3610361,Benito Villamarín,3,1,3,0,EL,7,2,4,6,1,6,0,ES1,6,1,1
+2122,2022-02-20,Ath Bilbao,Sociedad,3610360,San Mamés,6,1,6,0,ES1,6,1,3,3,1,3,0,EL,7,2,3
+2122,2022-02-21,Celta,Levante,3610362,Abanca Balaídos,9,1,9,0,ES1,9,0,1,5,1,5,0,ES1,5,1,2
+2122,2022-02-25,Levante,Elche,3610375,Ciutat de València,4,1,4,0,ES1,4,1,3,7,1,7,0,ES1,7,1,2
+2122,2022-02-26,Mallorca,Valencia,3610372,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2122,2022-02-26,Getafe,Alaves,3610373,Coliseum,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2122,2022-02-26,Vallecano,Real Madrid,3610378,Estadio de Vallecas,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,3
+2122,2022-02-26,Ath Madrid,Celta,3610370,Riyadh Air Metropolitano,3,1,3,0,CL,7,2,4,5,1,5,0,ES1,5,1,2
+2122,2022-02-27,Villarreal,Espanol,3610379,La Cerámica,5,1,5,0,CL,8,1,2,7,1,7,0,ES1,7,1,2
+2122,2022-02-27,Sevilla,Betis,3610377,Ramón Sánchez-Pizjuán,3,1,3,0,EL,7,2,3,3,1,3,0,EL,7,2,4
+2122,2022-02-27,Sociedad,Osasuna,3610376,Reale Arena,3,1,3,0,EL,7,2,4,8,1,8,0,ES1,8,0,1
+2122,2022-02-27,Barcelona,Ath Bilbao,3610371,Spotify Camp Nou,3,1,3,0,EL,7,2,4,7,1,7,0,ES1,7,1,2
+2122,2022-02-28,Granada,Cadiz,3610374,Nuevo Los Cármenes,9,1,9,0,ES1,9,0,1,9,1,9,0,ES1,9,0,1
+2122,2022-03-02,Mallorca,Sociedad,3610275,Mallorca Son Moix,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,4
+2122,2022-03-04,Alaves,Sevilla,3610400,Mendizorroza,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,3
+2122,2022-03-05,Osasuna,Villarreal,3610406,El Sadar,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,3
+2122,2022-03-05,Espanol,Getafe,3610405,RCDE Stadium,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2122,2022-03-05,Valencia,Granada,3610408,Mestalla,3,1,3,0,CDR,7,2,3,5,1,5,0,ES1,5,1,2
+2122,2022-03-05,Real Madrid,Sociedad,3610407,Santiago Bernabéu,7,1,7,0,ES1,7,1,2,3,1,3,0,ES1,3,2,4
+2122,2022-03-06,Cadiz,Vallecano,3610404,Nuevo Mirandilla,6,1,6,0,ES1,6,1,1,3,1,3,0,CDR,8,1,2
+2122,2022-03-06,Elche,Barcelona,3610409,Manuel Martínez Valero,9,1,9,0,ES1,9,0,1,7,1,7,0,ES1,7,1,3
+2122,2022-03-06,Celta,Mallorca,3610403,Abanca Balaídos,8,1,8,0,ES1,8,0,2,4,1,4,0,ES1,4,1,3
+2122,2022-03-06,Betis,Ath Madrid,3610402,Benito Villamarín,3,1,3,0,CDR,7,2,4,8,1,8,0,ES1,8,0,2
+2122,2022-03-07,Ath Bilbao,Levante,3610401,San Mamés,5,1,5,0,CDR,8,1,2,10,1,10,0,ES1,10,0,2
+2122,2022-03-11,Ath Madrid,Cadiz,3610430,Riyadh Air Metropolitano,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,2
+2122,2022-03-12,Levante,Espanol,3610436,Ciutat de València,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,2
+2122,2022-03-12,Granada,Elche,3610435,Nuevo Los Cármenes,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,1
+2122,2022-03-12,Villarreal,Celta,3610439,La Cerámica,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2122,2022-03-12,Getafe,Valencia,3610434,Coliseum,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,3
+2122,2022-03-13,Vallecano,Sevilla,3610438,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,9,1,3
+2122,2022-03-13,Betis,Ath Bilbao,3610432,Benito Villamarín,4,1,4,0,EL,7,2,4,6,1,6,0,ES1,6,1,3
+2122,2022-03-13,Sociedad,Alaves,3610437,Reale Arena,8,1,8,0,ES1,8,0,3,9,1,9,0,ES1,9,0,1
+2122,2022-03-13,Barcelona,Osasuna,3610431,Spotify Camp Nou,3,1,3,0,EL,7,2,3,8,1,8,0,ES1,8,0,2
+2122,2022-03-14,Mallorca,Real Madrid,3610433,Mallorca Son Moix,8,1,8,0,ES1,8,0,2,5,1,5,0,CL,9,1,2
+2122,2022-03-18,Ath Bilbao,Getafe,3610559,San Mamés,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2122,2022-03-19,Alaves,Granada,3610558,Mendizorroza,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,2
+2122,2022-03-19,Elche,Valencia,3610567,Manuel Martínez Valero,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2122,2022-03-19,Osasuna,Levante,3610563,El Sadar,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2122,2022-03-19,Vallecano,Ath Madrid,3610566,Estadio de Vallecas,6,1,6,0,ES1,6,1,2,4,1,4,0,CL,8,1,3
+2122,2022-03-20,Espanol,Mallorca,3610562,RCDE Stadium,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,2
+2122,2022-03-20,Cadiz,Villarreal,3610561,Nuevo Mirandilla,9,1,9,0,ES1,9,0,2,4,1,4,0,CL,8,1,2
+2122,2022-03-20,Celta,Betis,3610560,Abanca Balaídos,8,1,8,0,ES1,8,0,2,3,1,3,0,EL,7,2,4
+2122,2022-03-20,Sevilla,Sociedad,3610565,Ramón Sánchez-Pizjuán,3,1,3,0,EL,7,2,3,7,1,7,0,ES1,7,1,1
+2122,2022-03-20,Real Madrid,Barcelona,3610564,Santiago Bernabéu,6,1,6,0,ES1,6,1,2,3,1,3,0,EL,7,2,4
+2122,2022-04-02,Getafe,Mallorca,3610573,Coliseum,15,1,15,0,ES1,15,0,0,13,1,13,0,ES1,13,0,1
+2122,2022-04-02,Levante,Villarreal,3610575,Ciutat de València,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2122,2022-04-02,Celta,Real Madrid,3610572,Abanca Balaídos,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2122,2022-04-02,Ath Madrid,Alaves,3610569,Riyadh Air Metropolitano,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2122,2022-04-03,Ath Bilbao,Elche,3610568,San Mamés,16,1,16,0,ES1,16,0,0,15,1,15,0,ES1,15,0,0
+2122,2022-04-03,Betis,Osasuna,3610571,Benito Villamarín,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2122,2022-04-03,Granada,Vallecano,3610574,Nuevo Los Cármenes,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2122,2022-04-03,Valencia,Cadiz,3610577,Mestalla,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2122,2022-04-03,Barcelona,Sevilla,3610570,Spotify Camp Nou,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2122,2022-04-04,Sociedad,Espanol,3610576,Reale Arena,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2122,2022-04-08,Sevilla,Granada,3611445,Ramón Sánchez-Pizjuán,5,1,5,0,ES1,5,1,1,5,1,5,0,ES1,5,1,1
+2122,2022-04-09,Cadiz,Betis,3611440,Nuevo Mirandilla,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2122,2022-04-09,Mallorca,Ath Madrid,3611439,Mallorca Son Moix,7,1,7,0,ES1,7,1,1,4,1,4,0,CL,7,2,2
+2122,2022-04-09,Villarreal,Ath Bilbao,3611447,La Cerámica,3,1,3,0,CL,7,2,2,6,1,6,0,ES1,6,1,1
+2122,2022-04-09,Real Madrid,Getafe,3611444,Santiago Bernabéu,3,1,3,0,CL,7,2,2,7,1,7,0,ES1,7,1,1
+2122,2022-04-10,Osasuna,Alaves,3611443,El Sadar,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2122,2022-04-10,Espanol,Celta,3611441,RCDE Stadium,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,1
+2122,2022-04-10,Elche,Sociedad,3611448,Manuel Martínez Valero,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2122,2022-04-10,Levante,Barcelona,3611442,Ciutat de València,8,1,8,0,ES1,8,0,1,3,1,3,0,EL,7,2,2
+2122,2022-04-11,Vallecano,Valencia,3611446,Estadio de Vallecas,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,1
+2122,2022-04-15,Sociedad,Betis,3611455,Reale Arena,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2122,2022-04-16,Elche,Mallorca,3611458,Manuel Martínez Valero,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2122,2022-04-16,Alaves,Vallecano,3611449,Mendizorroza,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2122,2022-04-16,Valencia,Osasuna,3611457,Mestalla,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2122,2022-04-16,Getafe,Villarreal,3611453,Coliseum,7,1,7,0,ES1,7,1,2,4,1,4,0,CL,7,2,4
+2122,2022-04-17,Granada,Levante,3611454,Nuevo Los Cármenes,9,1,9,0,ES1,9,0,2,7,1,7,0,ES1,7,1,1
+2122,2022-04-17,Ath Madrid,Espanol,3611451,Riyadh Air Metropolitano,4,1,4,0,CL,8,1,3,7,1,7,0,ES1,7,1,2
+2122,2022-04-17,Ath Bilbao,Celta,3611450,San Mamés,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,1
+2122,2022-04-17,Sevilla,Real Madrid,3611456,Ramón Sánchez-Pizjuán,9,1,9,0,ES1,9,0,2,5,1,5,0,CL,8,1,3
+2122,2022-04-18,Barcelona,Cadiz,3611452,Spotify Camp Nou,4,1,4,0,EL,8,1,3,9,1,9,0,ES1,9,0,1
+2122,2022-04-19,Mallorca,Alaves,3611462,Mallorca Son Moix,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-04-19,Betis,Elche,3611460,Benito Villamarín,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-04-19,Villarreal,Valencia,3611468,La Cerámica,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,1,2
+2122,2022-04-20,Ath Madrid,Granada,3611459,Riyadh Air Metropolitano,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2122,2022-04-20,Celta,Getafe,3611461,Abanca Balaídos,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2122,2022-04-20,Osasuna,Real Madrid,3611466,El Sadar,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,4
+2122,2022-04-21,Espanol,Vallecano,3611464,RCDE Stadium,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2122,2022-04-21,Levante,Sevilla,3611465,Ciutat de València,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2122,2022-04-21,Cadiz,Ath Bilbao,3611463,Nuevo Mirandilla,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2122,2022-04-21,Sociedad,Barcelona,3611467,Reale Arena,6,1,6,0,ES1,6,1,2,3,1,3,0,ES1,3,2,4
+2122,2022-04-24,Barcelona,Vallecano,3610272,Spotify Camp Nou,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,1,3
+2122,2022-04-29,Sevilla,Cadiz,3611475,Ramón Sánchez-Pizjuán,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,2
+2122,2022-04-30,Alaves,Villarreal,3611469,Mendizorroza,11,1,11,0,ES1,11,0,2,3,1,3,0,CL,11,1,3
+2122,2022-04-30,Real Madrid,Espanol,3611474,Santiago Bernabéu,4,1,4,0,CL,10,1,3,9,1,9,0,ES1,9,0,2
+2122,2022-04-30,Valencia,Levante,3611476,Mestalla,7,1,7,0,CDR,11,1,3,9,1,9,0,ES1,9,0,2
+2122,2022-04-30,Ath Bilbao,Ath Madrid,3611470,San Mamés,9,1,9,0,ES1,9,0,2,10,1,10,0,ES1,10,0,2
+2122,2022-05-01,Elche,Osasuna,3611478,Manuel Martínez Valero,12,1,12,0,ES1,12,0,1,11,1,11,0,ES1,11,0,1
+2122,2022-05-01,Granada,Celta,3611473,Nuevo Los Cármenes,11,1,11,0,ES1,11,0,2,11,1,11,0,ES1,11,0,2
+2122,2022-05-01,Vallecano,Sociedad,3611477,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,10,1,10,0,ES1,10,0,1
+2122,2022-05-01,Barcelona,Mallorca,3611471,Spotify Camp Nou,7,1,7,0,ES1,7,1,3,12,1,12,0,ES1,12,0,1
+2122,2022-05-02,Getafe,Betis,3611472,Coliseum,12,1,12,0,ES1,12,0,1,9,1,9,0,CDR,13,0,2
+2122,2022-05-06,Levante,Sociedad,3611487,Ciutat de València,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2122,2022-05-07,Mallorca,Granada,3611483,Mallorca Son Moix,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2122,2022-05-07,Ath Bilbao,Valencia,3611479,San Mamés,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2122,2022-05-07,Cadiz,Elche,3611485,Nuevo Mirandilla,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,1
+2122,2022-05-07,Celta,Alaves,3611482,Abanca Balaídos,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2122,2022-05-07,Betis,Barcelona,3611481,Benito Villamarín,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2122,2022-05-08,Getafe,Vallecano,3611484,Coliseum,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,2
+2122,2022-05-08,Villarreal,Sevilla,3611488,La Cerámica,5,1,5,0,CL,8,1,3,9,1,9,0,ES1,9,0,1
+2122,2022-05-08,Espanol,Osasuna,3611486,RCDE Stadium,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2122,2022-05-08,Ath Madrid,Real Madrid,3611480,Riyadh Air Metropolitano,8,1,8,0,ES1,8,0,1,4,1,4,0,CL,8,1,3
+2122,2022-05-10,Valencia,Betis,3611496,Mestalla,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-05-10,Granada,Ath Bilbao,3611491,Nuevo Los Cármenes,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-05-10,Barcelona,Celta,3611490,Spotify Camp Nou,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-05-11,Alaves,Espanol,3611489,Mendizorroza,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-05-11,Osasuna,Getafe,3611492,El Sadar,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-05-11,Sevilla,Mallorca,3611495,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2122,2022-05-11,Elche,Ath Madrid,3611498,Manuel Martínez Valero,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2122,2022-05-12,Sociedad,Cadiz,3611494,Reale Arena,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2122,2022-05-12,Vallecano,Villarreal,3611497,Estadio de Vallecas,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,3
+2122,2022-05-12,Real Madrid,Levante,3611493,Santiago Bernabéu,4,1,4,0,ES1,4,1,3,6,1,6,0,ES1,6,1,2
+2122,2022-05-14,Espanol,Valencia,3611506,RCDE Stadium,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,3
+2122,2022-05-15,Ath Bilbao,Osasuna,3611499,San Mamés,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,3
+2122,2022-05-15,Ath Madrid,Sevilla,3611500,Riyadh Air Metropolitano,4,1,4,0,ES1,4,2,2,4,1,4,0,ES1,4,2,2
+2122,2022-05-15,Betis,Granada,3611501,Benito Villamarín,5,1,5,0,ES1,5,1,3,5,1,5,0,ES1,5,1,3
+2122,2022-05-15,Cadiz,Real Madrid,3611505,Nuevo Mirandilla,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,3
+2122,2022-05-15,Celta,Elche,3611502,Abanca Balaídos,5,1,5,0,ES1,5,1,3,4,1,4,0,ES1,4,1,3
+2122,2022-05-15,Getafe,Barcelona,3611504,Coliseum,4,1,4,0,ES1,4,2,3,5,1,5,0,ES1,5,1,3
+2122,2022-05-15,Levante,Alaves,3611507,Ciutat de València,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2122,2022-05-15,Mallorca,Vallecano,3611503,Mallorca Son Moix,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,2,3
+2122,2022-05-15,Villarreal,Sociedad,3611508,La Cerámica,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,3
+2122,2022-05-20,Real Madrid,Betis,3611513,Santiago Bernabéu,5,1,5,0,ES1,5,1,3,5,1,5,0,ES1,5,1,3
+2122,2022-05-20,Vallecano,Levante,3611517,Estadio de Vallecas,5,1,5,0,ES1,5,1,3,5,1,5,0,ES1,5,1,3
+2122,2022-05-21,Valencia,Celta,3611516,Mestalla,7,1,7,0,ES1,7,1,3,6,1,6,0,ES1,6,1,3
+2122,2022-05-22,Elche,Getafe,3611518,Manuel Martínez Valero,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,3
+2122,2022-05-22,Alaves,Cadiz,3611509,Mendizorroza,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2122,2022-05-22,Granada,Espanol,3611511,Nuevo Los Cármenes,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,3
+2122,2022-05-22,Osasuna,Mallorca,3611512,El Sadar,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,2
+2122,2022-05-22,Barcelona,Villarreal,3611510,Spotify Camp Nou,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,3
+2122,2022-05-22,Sevilla,Ath Bilbao,3611515,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,2
+2122,2022-05-22,Sociedad,Ath Madrid,3611514,Reale Arena,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,3
+2223,2022-08-12,Osasuna,Sevilla,3844093,El Sadar,82,0,,0,ES1,82,0,0,82,0,,0,ES1,82,0,0
+2223,2022-08-13,Celta,Espanol,3844091,Abanca Balaídos,84,0,,0,ES1,84,0,0,83,0,,0,ES1,83,0,0
+2223,2022-08-13,Valladolid,Villarreal,3844096,José Zorrilla,220,0,,0,CDR,448,0,0,83,0,,0,ES1,83,0,0
+2223,2022-08-13,Barcelona,Vallecano,3844089,Spotify Camp Nou,83,0,,0,ES1,83,0,0,85,0,,0,ES1,85,0,0
+2223,2022-08-14,Cadiz,Sociedad,3844092,Nuevo Mirandilla,84,0,,0,ES1,84,0,0,84,0,,0,ES1,84,0,0
+2223,2022-08-14,Valencia,Girona,3844097,Mestalla,85,0,,0,ES1,85,0,0,211,0,,0,CDR,1184,0,0
+2223,2022-08-14,Almeria,Real Madrid,3844094,Power Horse Stadium,220,0,,0,CDR,2640,0,0,4,1,4,0,USC,86,1,1
+2223,2022-08-15,Ath Bilbao,Mallorca,3844088,San Mamés,85,0,,0,ES1,85,0,0,85,0,,0,ES1,85,0,0
+2223,2022-08-15,Getafe,Ath Madrid,3844095,Coliseum,85,0,,0,ES1,85,0,0,85,0,,0,ES1,85,0,0
+2223,2022-08-15,Betis,Elche,3844090,Benito Villamarín,87,0,,0,ES1,87,0,0,85,0,,0,ES1,85,0,0
+2223,2022-08-19,Espanol,Vallecano,3844596,RCDE Stadium,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2223,2022-08-19,Sevilla,Valladolid,3844597,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2223,2022-08-20,Osasuna,Cadiz,3844601,El Sadar,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,1
+2223,2022-08-20,Mallorca,Betis,3844599,Mallorca Son Moix,5,1,5,0,ES1,5,1,1,5,1,5,0,ES1,5,1,1
+2223,2022-08-20,Celta,Real Madrid,3844595,Abanca Balaídos,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,2
+2223,2022-08-21,Ath Bilbao,Valencia,3844593,San Mamés,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2223,2022-08-21,Ath Madrid,Villarreal,3844594,Riyadh Air Metropolitano,6,1,6,0,ES1,6,1,1,3,1,3,0,ECLQ,8,1,2
+2223,2022-08-21,Sociedad,Barcelona,3844598,Reale Arena,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2223,2022-08-22,Elche,Almeria,3844602,Manuel Martínez Valero,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2223,2022-08-22,Girona,Getafe,3844600,Montilivi,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2223,2022-08-26,Girona,Celta,3885842,Montilivi,4,1,4,0,ES1,4,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-08-26,Betis,Osasuna,3885843,Benito Villamarín,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-08-27,Elche,Sociedad,3885844,Manuel Martínez Valero,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-08-27,Vallecano,Mallorca,3885845,Estadio de Vallecas,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,2
+2223,2022-08-27,Almeria,Sevilla,3885846,Power Horse Stadium,5,1,5,0,ES1,5,1,2,8,1,8,0,ES1,8,0,1
+2223,2022-08-28,Getafe,Villarreal,3885847,Coliseum,6,1,6,0,ES1,6,1,2,3,1,3,0,ECLQ,7,2,3
+2223,2022-08-28,Barcelona,Valladolid,3885848,Spotify Camp Nou,7,1,7,0,ES1,7,1,1,9,1,9,0,ES1,9,0,1
+2223,2022-08-28,Espanol,Real Madrid,3885849,RCDE Stadium,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,2
+2223,2022-08-29,Cadiz,Ath Bilbao,3885850,Nuevo Mirandilla,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,2
+2223,2022-08-29,Valencia,Ath Madrid,3885851,Mestalla,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,2
+2223,2022-09-02,Celta,Cadiz,3885853,Abanca Balaídos,7,1,7,0,ES1,7,1,2,4,1,4,0,ES1,4,1,2
+2223,2022-09-03,Mallorca,Girona,3885854,Mallorca Son Moix,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2223,2022-09-03,Real Madrid,Betis,3885855,Santiago Bernabéu,6,1,6,0,ES1,6,1,2,8,1,8,0,ES1,8,0,2
+2223,2022-09-03,Sociedad,Ath Madrid,3885856,Reale Arena,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2223,2022-09-03,Sevilla,Barcelona,3885857,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,2
+2223,2022-09-04,Osasuna,Vallecano,3885858,El Sadar,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2223,2022-09-04,Ath Bilbao,Espanol,3885859,San Mamés,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,1
+2223,2022-09-04,Villarreal,Elche,3885860,Ciutat de València,7,1,7,0,ES1,7,1,3,8,1,8,0,ES1,8,0,2
+2223,2022-09-04,Valencia,Getafe,3885861,Mestalla,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2223,2022-09-05,Valladolid,Almeria,3885862,José Zorrilla,8,1,8,0,ES1,8,0,1,9,1,9,0,ES1,9,0,2
+2223,2022-09-09,Girona,Valladolid,3886294,Montilivi,6,1,6,0,ES1,6,1,2,4,1,4,0,ES1,4,1,2
+2223,2022-09-10,Vallecano,Valencia,3886295,Estadio de Vallecas,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-09-10,Espanol,Sevilla,3886296,RCDE Stadium,6,1,6,0,ES1,6,1,2,4,1,4,0,CL,7,2,3
+2223,2022-09-10,Cadiz,Barcelona,3886297,Nuevo Mirandilla,8,1,8,0,ES1,8,0,2,3,1,3,0,CL,7,2,3
+2223,2022-09-10,Ath Madrid,Celta,3886301,Riyadh Air Metropolitano,3,1,3,0,CL,7,2,3,8,1,8,0,ES1,8,0,1
+2223,2022-09-11,Real Madrid,Mallorca,3886298,Santiago Bernabéu,5,1,5,0,CL,8,1,3,8,1,8,0,ES1,8,0,1
+2223,2022-09-11,Elche,Ath Bilbao,3886299,Manuel Martínez Valero,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2223,2022-09-11,Getafe,Sociedad,3921205,Coliseum,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,8,1,2
+2223,2022-09-11,Betis,Villarreal,3886302,Benito Villamarín,3,1,3,0,EL,8,1,2,3,1,3,0,UCOL,7,2,3
+2223,2022-09-12,Almeria,Osasuna,3886303,Power Horse Stadium,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2223,2022-09-16,Valladolid,Cadiz,3858324,José Zorrilla,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-09-17,Mallorca,Almeria,3858327,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2223,2022-09-17,Barcelona,Elche,3858321,Spotify Camp Nou,4,1,4,0,CL,7,2,4,6,1,6,0,ES1,6,1,2
+2223,2022-09-17,Valencia,Celta,3858323,Mestalla,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2223,2022-09-17,Ath Bilbao,Vallecano,3858319,San Mamés,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2223,2022-09-18,Osasuna,Getafe,3858328,El Sadar,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2223,2022-09-18,Villarreal,Sevilla,3858326,Ciutat de València,3,1,3,0,UCOL,7,2,4,4,1,4,0,CL,8,1,3
+2223,2022-09-18,Betis,Girona,3858322,Benito Villamarín,3,1,3,0,EL,7,2,3,9,1,9,0,ES1,9,0,1
+2223,2022-09-18,Sociedad,Espanol,3858325,Reale Arena,3,1,3,0,EL,7,2,3,8,1,8,0,ES1,8,0,2
+2223,2022-09-18,Ath Madrid,Real Madrid,3858320,Riyadh Air Metropolitano,5,1,5,0,CL,8,1,3,4,1,4,0,CL,7,2,3
+2223,2022-09-30,Ath Bilbao,Almeria,3886293,San Mamés,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2223,2022-10-01,Cadiz,Villarreal,3886285,Nuevo Mirandilla,15,1,15,0,ES1,15,0,0,13,1,13,0,ES1,13,0,1
+2223,2022-10-01,Getafe,Valladolid,3886284,Coliseum,13,1,13,0,ES1,13,0,1,15,1,15,0,ES1,15,0,0
+2223,2022-10-01,Sevilla,Ath Madrid,3886288,Ramón Sánchez-Pizjuán,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2223,2022-10-01,Mallorca,Barcelona,3886289,Mallorca Son Moix,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2223,2022-10-02,Espanol,Valencia,3886286,RCDE Stadium,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2223,2022-10-02,Celta,Betis,3886290,Abanca Balaídos,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2223,2022-10-02,Girona,Sociedad,3886287,Montilivi,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2223,2022-10-02,Real Madrid,Osasuna,3886292,Santiago Bernabéu,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2223,2022-10-03,Vallecano,Elche,3886291,Estadio de Vallecas,16,1,16,0,ES1,16,0,0,16,1,16,0,ES1,16,0,0
+2223,2022-10-07,Osasuna,Valencia,3886309,El Sadar,5,1,5,0,ES1,5,1,1,5,1,5,0,ES1,5,1,1
+2223,2022-10-08,Almeria,Vallecano,3886311,Power Horse Stadium,8,1,8,0,ES1,8,0,1,5,1,5,0,ES1,5,1,1
+2223,2022-10-08,Ath Madrid,Girona,3886304,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,2,6,1,6,0,ES1,6,1,1
+2223,2022-10-08,Sevilla,Ath Bilbao,3886312,Ramón Sánchez-Pizjuán,3,1,3,0,CL,7,2,2,8,1,8,0,ES1,8,0,1
+2223,2022-10-08,Getafe,Real Madrid,3886307,Coliseum,7,1,7,0,ES1,7,1,1,3,1,3,0,CL,6,2,2
+2223,2022-10-09,Valladolid,Betis,3886313,José Zorrilla,8,1,8,0,ES1,8,0,1,3,1,3,0,EL,7,2,2
+2223,2022-10-09,Cadiz,Espanol,3886308,Nuevo Mirandilla,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2223,2022-10-09,Sociedad,Villarreal,3886310,Reale Arena,3,1,3,0,EL,7,2,2,3,1,3,0,UCOL,8,1,2
+2223,2022-10-09,Barcelona,Celta,3886305,Spotify Camp Nou,5,1,5,0,CL,8,1,2,7,1,7,0,ES1,7,1,1
+2223,2022-10-10,Elche,Mallorca,3886306,Manuel Martínez Valero,7,1,7,0,ES1,7,1,1,9,1,9,0,ES1,9,0,1
+2223,2022-10-14,Vallecano,Getafe,3886325,Estadio de Vallecas,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-10-15,Girona,Cadiz,3886326,Montilivi,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-10-15,Valencia,Elche,3886324,Mestalla,8,1,8,0,ES1,8,0,2,5,1,5,0,ES1,5,1,2
+2223,2022-10-15,Mallorca,Sevilla,3886321,Mallorca Son Moix,5,1,5,0,ES1,5,1,2,4,1,4,0,CL,7,2,4
+2223,2022-10-15,Ath Bilbao,Ath Madrid,3886319,San Mamés,7,1,7,0,ES1,7,1,1,3,1,3,0,CL,7,2,4
+2223,2022-10-16,Celta,Sociedad,3886320,Abanca Balaídos,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,7,2,4
+2223,2022-10-16,Real Madrid,Barcelona,3886323,Santiago Bernabéu,5,1,5,0,CL,8,1,4,4,1,4,0,CL,7,2,3
+2223,2022-10-16,Espanol,Valladolid,3886322,RCDE Stadium,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2223,2022-10-16,Betis,Almeria,3886328,Benito Villamarín,3,1,3,0,EL,7,2,4,8,1,8,0,ES1,8,0,1
+2223,2022-10-17,Villarreal,Osasuna,3886327,Ciutat de València,4,1,4,0,UCOL,8,1,3,10,1,10,0,ES1,10,0,1
+2223,2022-10-18,Sevilla,Valencia,3886332,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,1,2
+2223,2022-10-18,Getafe,Ath Bilbao,3886334,Coliseum,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2223,2022-10-18,Ath Madrid,Vallecano,3886329,Riyadh Air Metropolitano,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,2
+2223,2022-10-19,Cadiz,Betis,3886335,Nuevo Mirandilla,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,4
+2223,2022-10-19,Valladolid,Celta,3886336,José Zorrilla,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2223,2022-10-19,Sociedad,Mallorca,3886337,Reale Arena,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,2
+2223,2022-10-19,Elche,Real Madrid,3886331,Manuel Martínez Valero,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,4
+2223,2022-10-20,Almeria,Girona,3886333,Power Horse Stadium,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2223,2022-10-20,Osasuna,Espanol,3886338,El Sadar,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2223,2022-10-20,Barcelona,Villarreal,3886330,Spotify Camp Nou,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,2,4
+2223,2022-10-22,Vallecano,Cadiz,3886367,Estadio de Vallecas,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,2,3
+2223,2022-10-22,Valladolid,Sociedad,3886368,José Zorrilla,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,4
+2223,2022-10-22,Valencia,Mallorca,3886366,Mestalla,4,1,4,0,ES1,4,2,2,3,1,3,0,ES1,3,2,3
+2223,2022-10-22,Real Madrid,Sevilla,3886361,Santiago Bernabéu,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,2,4
+2223,2022-10-23,Espanol,Elche,3886365,RCDE Stadium,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,3
+2223,2022-10-23,Betis,Ath Madrid,3886364,Benito Villamarín,4,1,4,0,ES1,4,2,4,5,1,5,0,ES1,5,1,3
+2223,2022-10-23,Girona,Osasuna,3886362,Montilivi,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,2
+2223,2022-10-23,Villarreal,Almeria,3886369,Ciutat de València,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,2,2
+2223,2022-10-23,Barcelona,Ath Bilbao,3886363,Spotify Camp Nou,3,1,3,0,ES1,3,2,4,5,1,5,0,ES1,5,1,2
+2223,2022-10-24,Celta,Getafe,3886360,Abanca Balaídos,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-10-28,Mallorca,Espanol,3886391,Mallorca Son Moix,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,3
+2223,2022-10-29,Almeria,Celta,3886387,Power Horse Stadium,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,3
+2223,2022-10-29,Cadiz,Ath Madrid,3886388,Nuevo Mirandilla,7,1,7,0,ES1,7,1,3,3,1,3,0,CL,6,2,4
+2223,2022-10-29,Sevilla,Vallecano,3886392,Ramón Sánchez-Pizjuán,4,1,4,0,CL,7,2,4,7,1,7,0,ES1,7,1,2
+2223,2022-10-29,Valencia,Barcelona,3886389,Mestalla,7,1,7,0,ES1,7,1,3,3,1,3,0,CL,6,2,4
+2223,2022-10-30,Osasuna,Valladolid,3886386,El Sadar,7,1,7,0,ES1,7,1,3,8,1,8,0,ES1,8,0,3
+2223,2022-10-30,Real Madrid,Girona,3886393,Santiago Bernabéu,5,1,5,0,CL,8,1,4,7,1,7,0,ES1,7,1,2
+2223,2022-10-30,Ath Bilbao,Villarreal,3886384,San Mamés,7,1,7,0,ES1,7,1,2,3,1,3,0,UCOL,7,2,4
+2223,2022-10-30,Sociedad,Betis,3886390,Reale Arena,3,1,3,0,EL,8,1,4,3,1,3,0,EL,7,2,4
+2223,2022-10-31,Elche,Getafe,3886385,Manuel Martínez Valero,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,2
+2223,2022-11-04,Girona,Ath Bilbao,3886413,Montilivi,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,2
+2223,2022-11-05,Getafe,Cadiz,3886416,Coliseum,5,1,5,0,ES1,5,1,2,7,1,7,0,ES1,7,1,2
+2223,2022-11-05,Valladolid,Elche,3886414,José Zorrilla,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2223,2022-11-05,Celta,Osasuna,3886410,Abanca Balaídos,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2022-11-05,Barcelona,Almeria,3886417,Spotify Camp Nou,4,1,4,0,CL,7,2,4,7,1,7,0,ES1,7,1,2
+2223,2022-11-06,Ath Madrid,Espanol,3886408,Riyadh Air Metropolitano,5,1,5,0,CL,8,1,4,9,1,9,0,ES1,9,0,2
+2223,2022-11-06,Sociedad,Valencia,3886411,Reale Arena,3,1,3,0,EL,7,2,3,8,1,8,0,ES1,8,0,1
+2223,2022-11-06,Villarreal,Mallorca,3886415,La Cerámica,3,1,3,0,UCOL,7,2,4,9,1,9,0,ES1,9,0,1
+2223,2022-11-06,Betis,Sevilla,3886409,Benito Villamarín,3,1,3,0,EL,7,2,4,4,1,4,0,CL,8,1,3
+2223,2022-11-07,Vallecano,Real Madrid,3886412,Estadio de Vallecas,9,1,9,0,ES1,9,0,1,5,1,5,0,CL,8,1,3
+2223,2022-11-08,Elche,Girona,3886447,Manuel Martínez Valero,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2223,2022-11-08,Ath Bilbao,Valladolid,3886446,San Mamés,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2223,2022-11-08,Osasuna,Barcelona,3886451,El Sadar,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,4
+2223,2022-11-09,Almeria,Getafe,3886449,Power Horse Stadium,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2223,2022-11-09,Sevilla,Sociedad,3886455,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,4
+2223,2022-11-09,Espanol,Villarreal,3886448,RCDE Stadium,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,4
+2223,2022-11-09,Mallorca,Ath Madrid,3886450,Mallorca Son Moix,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,4
+2223,2022-11-10,Vallecano,Celta,3886453,Estadio de Vallecas,3,1,3,0,ES1,3,1,2,5,1,5,0,ES1,5,1,2
+2223,2022-11-10,Valencia,Betis,3886452,Mestalla,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,2,4
+2223,2022-11-10,Real Madrid,Cadiz,3886454,Santiago Bernabéu,3,1,3,0,ES1,3,1,3,5,1,5,0,ES1,5,1,2
+2223,2022-12-29,Girona,Vallecano,3886467,Montilivi,7,1,7,0,CDR,51,1,1,8,1,8,0,CDR,49,0,1
+2223,2022-12-29,Betis,Ath Bilbao,3886468,Benito Villamarín,49,0,,0,ES1,49,0,0,9,1,9,0,CDR,51,0,1
+2223,2022-12-30,Getafe,Mallorca,3886466,Coliseum,10,1,10,0,CDR,51,0,1,10,1,10,0,CDR,51,0,1
+2223,2022-12-30,Cadiz,Almeria,3886472,Nuevo Mirandilla,47,0,,0,CDR,50,0,0,47,0,,0,CDR,51,0,0
+2223,2022-12-30,Celta,Sevilla,3886465,Abanca Balaídos,8,1,8,0,CDR,50,0,1,9,1,9,0,CDR,51,0,1
+2223,2022-12-30,Valladolid,Real Madrid,3886470,José Zorrilla,9,1,9,0,CDR,52,0,1,50,0,,0,ES1,50,0,0
+2223,2022-12-31,Barcelona,Espanol,3886464,Spotify Camp Nou,53,0,,0,ES1,53,0,0,11,1,11,0,CDR,52,0,1
+2223,2022-12-31,Sociedad,Osasuna,3886469,Reale Arena,10,1,10,0,CDR,52,0,1,10,1,10,0,CDR,53,0,1
+2223,2022-12-31,Villarreal,Valencia,3886471,La Cerámica,11,1,11,0,CDR,52,0,1,51,0,,0,ES1,51,0,0
+2223,2023-01-06,Elche,Celta,3886486,Manuel Martínez Valero,3,1,3,0,CDR,7,2,2,3,1,3,0,CDR,7,2,2
+2223,2023-01-06,Valencia,Cadiz,3886488,Mestalla,3,1,3,0,CDR,6,2,2,7,1,7,0,ES1,7,1,1
+2223,2023-01-07,Villarreal,Real Madrid,3886489,La Cerámica,4,1,4,0,CDR,7,2,2,4,1,4,0,CDR,8,1,2
+2223,2023-01-07,Mallorca,Valladolid,3886482,Mallorca Son Moix,3,1,3,0,CDR,8,1,2,3,1,3,0,CDR,8,1,2
+2223,2023-01-07,Espanol,Girona,3886483,RCDE Stadium,4,1,4,0,CDR,7,2,2,9,1,9,0,ES1,9,0,1
+2223,2023-01-08,Almeria,Sociedad,3886484,Power Horse Stadium,9,1,9,0,ES1,9,0,1,4,1,4,0,CDR,8,1,2
+2223,2023-01-08,Vallecano,Betis,3886485,Estadio de Vallecas,5,1,5,0,CDR,10,1,2,3,1,3,0,CDR,10,1,2
+2223,2023-01-08,Sevilla,Getafe,3886487,Ramón Sánchez-Pizjuán,4,1,4,0,CDR,9,1,2,5,1,5,0,CDR,9,1,2
+2223,2023-01-08,Ath Madrid,Barcelona,3886481,Riyadh Air Metropolitano,4,1,4,0,CDR,9,1,2,4,1,4,0,CDR,8,1,2
+2223,2023-01-09,Ath Bilbao,Osasuna,3886480,San Mamés,4,1,4,0,CDR,11,1,2,4,1,4,0,CDR,9,1,2
+2223,2023-01-13,Celta,Villarreal,3886490,Abanca Balaídos,7,1,7,0,ES1,7,1,3,6,1,6,0,ES1,6,1,3
+2223,2023-01-14,Valladolid,Vallecano,3886499,José Zorrilla,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-01-14,Girona,Sevilla,3886494,Montilivi,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,2
+2223,2023-01-14,Osasuna,Mallorca,3886497,El Sadar,5,1,5,0,ES1,5,1,3,7,1,7,0,ES1,7,1,2
+2223,2023-01-14,Sociedad,Ath Bilbao,3886495,Reale Arena,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,2
+2223,2023-01-15,Getafe,Espanol,3886498,Coliseum,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2223,2023-01-15,Almeria,Ath Madrid,3886493,Power Horse Stadium,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2223,2023-01-16,Cadiz,Elche,3886491,Nuevo Mirandilla,10,1,10,0,ES1,10,0,1,10,1,10,0,ES1,10,0,2
+2223,2023-01-20,Mallorca,Celta,3886506,Mallorca Son Moix,3,1,3,0,CDR,6,2,3,7,1,7,0,ES1,7,1,2
+2223,2023-01-21,Vallecano,Sociedad,3886504,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,4,1,4,0,CDR,7,2,3
+2223,2023-01-21,Espanol,Betis,3886505,RCDE Stadium,3,1,3,0,CDR,6,2,3,3,1,3,0,CDR,13,1,3
+2223,2023-01-21,Ath Madrid,Valladolid,3886501,Riyadh Air Metropolitano,3,1,3,0,CDR,6,2,3,7,1,7,0,ES1,7,1,2
+2223,2023-01-21,Sevilla,Cadiz,3886507,Ramón Sánchez-Pizjuán,4,1,4,0,CDR,7,2,3,5,1,5,0,ES1,5,1,1
+2223,2023-01-22,Villarreal,Girona,3886509,La Cerámica,3,1,3,0,CDR,9,1,2,8,1,8,0,ES1,8,0,1
+2223,2023-01-22,Elche,Osasuna,3886503,Manuel Martínez Valero,6,1,6,0,ES1,6,1,1,4,1,4,0,CDR,8,1,3
+2223,2023-01-22,Barcelona,Getafe,3886502,Spotify Camp Nou,3,1,3,0,CDR,14,2,4,7,1,7,0,ES1,7,1,2
+2223,2023-01-22,Ath Bilbao,Real Madrid,3886500,San Mamés,4,1,4,0,CDR,8,1,3,3,1,3,0,CDR,15,2,3
+2223,2023-01-23,Valencia,Almeria,3886508,Mestalla,5,1,5,0,CDR,17,1,2,8,1,8,0,ES1,8,0,1
+2223,2023-01-27,Almeria,Espanol,3886512,Power Horse Stadium,4,1,4,0,ES1,4,1,2,6,1,6,0,ES1,6,1,3
+2223,2023-01-28,Cadiz,Mallorca,3886510,Nuevo Mirandilla,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,3
+2223,2023-01-28,Girona,Barcelona,3886515,Montilivi,6,1,6,0,ES1,6,1,2,3,1,3,0,CDR,6,2,4
+2223,2023-01-28,Sevilla,Elche,3886517,Ramón Sánchez-Pizjuán,3,1,3,0,CDR,7,2,4,6,1,6,0,ES1,6,1,2
+2223,2023-01-28,Getafe,Betis,3886516,Coliseum,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-01-29,Valladolid,Valencia,3886518,José Zorrilla,8,1,8,0,ES1,8,0,1,3,1,3,0,CDR,6,2,3
+2223,2023-01-29,Osasuna,Ath Madrid,3886514,El Sadar,4,1,4,0,CDR,7,2,3,3,1,3,0,CDR,8,1,4
+2223,2023-01-29,Celta,Ath Bilbao,3886513,Abanca Balaídos,9,1,9,0,ES1,9,0,1,3,1,3,0,CDR,7,2,3
+2223,2023-01-29,Real Madrid,Sociedad,3886511,Santiago Bernabéu,3,1,3,0,CDR,7,2,4,4,1,4,0,CDR,8,1,3
+2223,2023-01-30,Villarreal,Vallecano,3886519,La Cerámica,8,1,8,0,ES1,8,0,2,9,1,9,0,ES1,9,0,1
+2223,2023-02-01,Betis,Barcelona,3886496,Benito Villamarín,4,1,4,0,ES1,4,1,3,4,1,4,0,ES1,4,2,4
+2223,2023-02-02,Real Madrid,Valencia,3886492,Santiago Bernabéu,4,1,4,0,ES1,4,2,4,4,1,4,0,ES1,4,2,3
+2223,2023-02-03,Ath Bilbao,Cadiz,3886520,San Mamés,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,2
+2223,2023-02-04,Espanol,Osasuna,3886526,RCDE Stadium,8,1,8,0,ES1,8,0,2,6,1,6,0,ES1,6,1,3
+2223,2023-02-04,Elche,Villarreal,3886524,Manuel Martínez Valero,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2223,2023-02-04,Ath Madrid,Getafe,3886521,Riyadh Air Metropolitano,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,2
+2223,2023-02-04,Betis,Celta,3886523,Benito Villamarín,3,1,3,0,ES1,3,2,3,6,1,6,0,ES1,6,1,1
+2223,2023-02-05,Mallorca,Real Madrid,3886525,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,3,1,3,0,ES1,3,2,4
+2223,2023-02-05,Girona,Valencia,3886528,Montilivi,8,1,8,0,ES1,8,0,2,3,1,3,0,ES1,3,2,4
+2223,2023-02-05,Sociedad,Valladolid,3886527,Reale Arena,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2223,2023-02-05,Barcelona,Sevilla,3886522,Spotify Camp Nou,4,1,4,0,ES1,4,1,4,8,1,8,0,ES1,8,0,2
+2223,2023-02-06,Vallecano,Almeria,3886529,Estadio de Vallecas,7,1,7,0,ES1,7,1,1,10,1,10,0,ES1,10,0,2
+2223,2023-02-10,Cadiz,Girona,3886531,Nuevo Mirandilla,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2223,2023-02-11,Almeria,Betis,3886533,Power Horse Stadium,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,3
+2223,2023-02-11,Sevilla,Mallorca,3886538,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-02-11,Valencia,Ath Bilbao,3886534,Mestalla,6,1,6,0,ES1,6,1,3,8,1,8,0,ES1,8,0,2
+2223,2023-02-12,Getafe,Vallecano,3886530,Coliseum,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,2
+2223,2023-02-12,Celta,Ath Madrid,3886535,Abanca Balaídos,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,2
+2223,2023-02-12,Valladolid,Osasuna,3886539,José Zorrilla,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2223,2023-02-12,Villarreal,Barcelona,3886536,La Cerámica,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,2
+2223,2023-02-13,Espanol,Sociedad,3886532,RCDE Stadium,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2223,2023-02-15,Real Madrid,Elche,3886537,Santiago Bernabéu,4,1,4,0,KLUB,10,2,4,11,1,11,0,ES1,11,0,1
+2223,2023-02-17,Girona,Almeria,3886558,Montilivi,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-02-18,Sociedad,Celta,3886557,Reale Arena,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-02-18,Betis,Valladolid,3886550,Benito Villamarín,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-02-18,Mallorca,Villarreal,3886552,Mallorca Son Moix,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-02-18,Osasuna,Real Madrid,3886554,El Sadar,6,1,6,0,ES1,6,1,2,3,1,3,0,ES1,3,2,4
+2223,2023-02-19,Elche,Espanol,3886551,Manuel Martínez Valero,4,1,4,0,ES1,4,1,1,6,1,6,0,ES1,6,1,1
+2223,2023-02-19,Vallecano,Sevilla,3886555,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,8,1,3
+2223,2023-02-19,Ath Madrid,Ath Bilbao,3886556,Riyadh Air Metropolitano,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2223,2023-02-19,Barcelona,Cadiz,3886549,Spotify Camp Nou,3,1,3,0,EL,7,2,3,9,1,9,0,ES1,9,0,1
+2223,2023-02-20,Getafe,Valencia,3886553,Coliseum,8,1,8,0,ES1,8,0,1,9,1,9,0,ES1,9,0,1
+2223,2023-02-24,Elche,Betis,3886565,Manuel Martínez Valero,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-02-25,Espanol,Mallorca,3886562,RCDE Stadium,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-02-25,Cadiz,Vallecano,3886561,Nuevo Mirandilla,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,2
+2223,2023-02-25,Real Madrid,Ath Madrid,3886564,Santiago Bernabéu,4,1,4,0,CL,7,2,4,6,1,6,0,ES1,6,1,2
+2223,2023-02-25,Valencia,Sociedad,3886568,Mestalla,5,1,5,0,ES1,5,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-02-26,Ath Bilbao,Girona,3886559,San Mamés,7,1,7,0,ES1,7,1,1,9,1,9,0,ES1,9,0,1
+2223,2023-02-26,Celta,Valladolid,3886560,Abanca Balaídos,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,2
+2223,2023-02-26,Almeria,Barcelona,3886563,Power Horse Stadium,9,1,9,0,ES1,9,0,1,3,1,3,0,EL,7,2,4
+2223,2023-02-26,Sevilla,Osasuna,3886567,Ramón Sánchez-Pizjuán,3,1,3,0,EL,7,2,3,8,1,8,0,ES1,8,0,2
+2223,2023-02-27,Villarreal,Getafe,3886566,La Cerámica,9,1,9,0,ES1,9,0,1,7,1,7,0,ES1,7,1,1
+2223,2023-03-03,Sociedad,Cadiz,3886577,Reale Arena,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-03-04,Getafe,Girona,3886572,Coliseum,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,1
+2223,2023-03-04,Almeria,Villarreal,3886573,Power Horse Stadium,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,2
+2223,2023-03-04,Mallorca,Elche,3886576,Mallorca Son Moix,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2223,2023-03-04,Ath Madrid,Sevilla,3886569,Riyadh Air Metropolitano,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,3
+2223,2023-03-05,Valladolid,Espanol,3886578,José Zorrilla,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,2
+2223,2023-03-05,Barcelona,Valencia,3886570,Spotify Camp Nou,3,1,3,0,CDR,7,2,4,8,1,8,0,ES1,8,0,2
+2223,2023-03-05,Vallecano,Ath Bilbao,3886574,Estadio de Vallecas,8,1,8,0,ES1,8,0,2,4,1,4,0,CDR,7,2,3
+2223,2023-03-05,Betis,Real Madrid,3886571,Benito Villamarín,9,1,9,0,ES1,9,0,1,3,1,3,0,CDR,8,1,3
+2223,2023-03-06,Osasuna,Celta,3886575,El Sadar,5,1,5,0,CDR,8,1,2,8,1,8,0,ES1,8,0,1
+2223,2023-03-10,Cadiz,Getafe,3886584,Nuevo Mirandilla,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-03-11,Real Madrid,Espanol,3886587,Santiago Bernabéu,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,2
+2223,2023-03-11,Elche,Valladolid,3886582,Manuel Martínez Valero,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,2
+2223,2023-03-11,Celta,Vallecano,3886581,Abanca Balaídos,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-03-11,Valencia,Osasuna,3886588,Mestalla,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,3
+2223,2023-03-12,Mallorca,Sociedad,3886583,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,3,1,3,0,EL,9,1,2
+2223,2023-03-12,Sevilla,Almeria,3886589,Ramón Sánchez-Pizjuán,3,1,3,0,EL,8,1,3,8,1,8,0,ES1,8,0,2
+2223,2023-03-12,Villarreal,Betis,3886586,La Cerámica,3,1,3,0,UCOL,8,1,3,3,1,3,0,EL,7,2,2
+2223,2023-03-12,Ath Bilbao,Barcelona,3886580,San Mamés,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,3
+2223,2023-03-13,Girona,Ath Madrid,3886585,Montilivi,9,1,9,0,ES1,9,0,1,9,1,9,0,ES1,9,0,1
+2223,2023-03-17,Valladolid,Ath Bilbao,3886596,José Zorrilla,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2223,2023-03-18,Almeria,Cadiz,3886595,Power Horse Stadium,6,1,6,0,ES1,6,1,2,8,1,8,0,ES1,8,0,1
+2223,2023-03-18,Vallecano,Girona,3886599,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2223,2023-03-18,Espanol,Celta,3886597,RCDE Stadium,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-03-18,Ath Madrid,Valencia,3886590,Riyadh Air Metropolitano,5,1,5,0,ES1,5,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-03-19,Betis,Mallorca,3886592,Benito Villamarín,3,1,3,0,EL,7,2,4,7,1,7,0,ES1,7,1,1
+2223,2023-03-19,Osasuna,Villarreal,3886594,El Sadar,8,1,8,0,ES1,8,0,2,3,1,3,0,UCOL,7,2,3
+2223,2023-03-19,Sociedad,Elche,3886598,Reale Arena,3,1,3,0,EL,7,2,3,8,1,8,0,ES1,8,0,1
+2223,2023-03-19,Getafe,Sevilla,3886593,Coliseum,9,1,9,0,ES1,9,0,1,3,1,3,0,EL,7,2,3
+2223,2023-03-19,Barcelona,Real Madrid,3886591,Spotify Camp Nou,7,1,7,0,ES1,7,1,2,4,1,4,0,CL,8,1,3
+2223,2023-03-31,Mallorca,Osasuna,3886602,Mallorca Son Moix,12,1,12,0,ES1,12,0,1,12,1,12,0,ES1,12,0,1
+2223,2023-04-01,Girona,Espanol,3886606,Montilivi,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2223,2023-04-01,Ath Bilbao,Getafe,3886600,San Mamés,15,1,15,0,ES1,15,0,0,13,1,13,0,ES1,13,0,1
+2223,2023-04-01,Cadiz,Sevilla,3886603,Nuevo Mirandilla,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2223,2023-04-01,Elche,Barcelona,3886605,Manuel Martínez Valero,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2223,2023-04-02,Celta,Almeria,3886609,Abanca Balaídos,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2223,2023-04-02,Real Madrid,Valladolid,3886604,Santiago Bernabéu,14,1,14,0,ES1,14,0,1,16,1,16,0,ES1,16,0,0
+2223,2023-04-02,Villarreal,Sociedad,3886607,La Cerámica,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2223,2023-04-02,Ath Madrid,Betis,3886601,Riyadh Air Metropolitano,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2223,2023-04-03,Valencia,Vallecano,3886608,Mestalla,16,1,16,0,ES1,16,0,0,16,1,16,0,ES1,16,0,0
+2223,2023-04-07,Sevilla,Celta,3886616,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2223,2023-04-08,Osasuna,Elche,3886617,El Sadar,4,1,4,0,CDR,8,1,2,7,1,7,0,ES1,7,1,1
+2223,2023-04-08,Espanol,Ath Bilbao,3886614,RCDE Stadium,7,1,7,0,ES1,7,1,1,4,1,4,0,CDR,7,2,2
+2223,2023-04-08,Sociedad,Getafe,3886619,Reale Arena,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2223,2023-04-08,Real Madrid,Villarreal,3886612,Santiago Bernabéu,3,1,3,0,CDR,6,2,2,6,1,6,0,ES1,6,1,1
+2223,2023-04-09,Valladolid,Mallorca,3886618,José Zorrilla,7,1,7,0,ES1,7,1,1,9,1,9,0,ES1,9,0,1
+2223,2023-04-09,Betis,Cadiz,3886611,Benito Villamarín,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2223,2023-04-09,Almeria,Valencia,3886613,Power Horse Stadium,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2223,2023-04-09,Vallecano,Ath Madrid,3886615,Estadio de Vallecas,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2223,2023-04-10,Barcelona,Girona,3886610,Spotify Camp Nou,5,1,5,0,CDR,9,1,2,9,1,9,0,ES1,9,0,1
+2223,2023-04-14,Vallecano,Osasuna,3886627,Estadio de Vallecas,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,3
+2223,2023-04-15,Villarreal,Valladolid,3886624,La Cerámica,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-04-15,Ath Bilbao,Sociedad,3886620,San Mamés,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,2
+2223,2023-04-15,Betis,Espanol,3886621,Benito Villamarín,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-04-15,Cadiz,Real Madrid,3886623,Nuevo Mirandilla,6,1,6,0,ES1,6,1,2,3,1,3,0,CL,7,2,4
+2223,2023-04-16,Girona,Elche,3886626,Montilivi,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,1
+2223,2023-04-16,Getafe,Barcelona,3886625,Coliseum,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,2
+2223,2023-04-16,Ath Madrid,Almeria,3886629,Riyadh Air Metropolitano,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-04-16,Valencia,Sevilla,3886628,Mestalla,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,9,1,2
+2223,2023-04-17,Celta,Mallorca,3886622,Abanca Balaídos,10,1,10,0,ES1,10,0,1,8,1,8,0,ES1,8,0,1
+2223,2023-04-21,Espanol,Cadiz,3886637,RCDE Stadium,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-04-22,Osasuna,Betis,3886634,El Sadar,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,2
+2223,2023-04-22,Almeria,Ath Bilbao,3886632,Power Horse Stadium,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-04-22,Sociedad,Vallecano,3886638,Reale Arena,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2223,2023-04-22,Valladolid,Girona,3886639,José Zorrilla,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-04-22,Real Madrid,Celta,3886635,Santiago Bernabéu,4,1,4,0,CL,7,2,4,5,1,5,0,ES1,5,1,1
+2223,2023-04-23,Elche,Valencia,3886630,Manuel Martínez Valero,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2223,2023-04-23,Barcelona,Ath Madrid,3886633,Spotify Camp Nou,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-04-23,Mallorca,Getafe,3886636,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,1
+2223,2023-04-23,Sevilla,Villarreal,3886631,Ramón Sánchez-Pizjuán,3,1,3,0,EL,7,2,3,8,1,8,0,ES1,8,0,1
+2223,2023-04-25,Cadiz,Osasuna,3886644,Nuevo Mirandilla,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-04-25,Girona,Real Madrid,3886646,Montilivi,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,4
+2223,2023-04-25,Betis,Sociedad,3886642,Benito Villamarín,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-04-26,Ath Madrid,Mallorca,3886641,Riyadh Air Metropolitano,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-04-26,Getafe,Almeria,3886649,Coliseum,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2223,2023-04-26,Celta,Elche,3886643,Abanca Balaídos,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-04-26,Vallecano,Barcelona,3886647,Estadio de Vallecas,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-04-27,Valencia,Valladolid,3886645,Mestalla,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2223,2023-04-27,Villarreal,Espanol,3886648,La Cerámica,4,1,4,0,ES1,4,1,2,6,1,6,0,ES1,6,1,2
+2223,2023-04-27,Ath Bilbao,Sevilla,3886640,San Mamés,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,4
+2223,2023-04-28,Osasuna,Sociedad,3886654,El Sadar,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2223,2023-04-29,Elche,Vallecano,3886651,Manuel Martínez Valero,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,2
+2223,2023-04-29,Real Madrid,Almeria,3886658,Santiago Bernabéu,4,1,4,0,ES1,4,2,4,3,1,3,0,ES1,3,2,3
+2223,2023-04-29,Barcelona,Betis,3886650,Spotify Camp Nou,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,3
+2223,2023-04-30,Cadiz,Valencia,3886652,Nuevo Mirandilla,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,2,3
+2223,2023-04-30,Villarreal,Celta,3886657,La Cerámica,3,1,3,0,ES1,3,2,2,4,1,4,0,ES1,4,1,3
+2223,2023-04-30,Espanol,Getafe,3886653,RCDE Stadium,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,2,3
+2223,2023-04-30,Valladolid,Ath Madrid,3886656,José Zorrilla,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,2,3
+2223,2023-05-01,Mallorca,Ath Bilbao,3886655,Mallorca Son Moix,5,1,5,0,ES1,5,1,3,4,1,4,0,ES1,4,1,2
+2223,2023-05-01,Sevilla,Girona,3886659,Ramón Sánchez-Pizjuán,4,1,4,0,ES1,4,1,3,6,1,6,0,ES1,6,1,2
+2223,2023-05-02,Almeria,Elche,3886665,Power Horse Stadium,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2223,2023-05-02,Barcelona,Osasuna,3886662,Spotify Camp Nou,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,3
+2223,2023-05-02,Sociedad,Real Madrid,3886669,Reale Arena,4,1,4,0,ES1,4,2,3,3,1,3,0,ES1,3,2,4
+2223,2023-05-03,Valencia,Villarreal,3886663,Mestalla,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2223,2023-05-03,Ath Madrid,Cadiz,3886661,Riyadh Air Metropolitano,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,3
+2223,2023-05-03,Getafe,Celta,3886667,Coliseum,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2223,2023-05-04,Girona,Mallorca,3886666,Montilivi,3,1,3,0,ES1,3,1,3,3,1,3,0,ES1,3,1,3
+2223,2023-05-04,Sevilla,Espanol,3886668,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,2,3
+2223,2023-05-04,Ath Bilbao,Betis,3886660,San Mamés,3,1,3,0,ES1,3,2,3,5,1,5,0,ES1,5,1,3
+2223,2023-05-04,Vallecano,Valladolid,3886664,Estadio de Vallecas,5,1,5,0,ES1,5,1,3,4,1,4,0,ES1,4,2,3
+2223,2023-05-12,Mallorca,Cadiz,3886676,Mallorca Son Moix,8,1,8,0,ES1,8,0,2,9,1,9,0,ES1,9,0,2
+2223,2023-05-13,Sociedad,Girona,3886679,Reale Arena,11,1,11,0,ES1,11,0,1,9,1,9,0,ES1,9,0,2
+2223,2023-05-13,Osasuna,Almeria,3886678,El Sadar,7,1,7,0,CDR,11,1,2,11,1,11,0,ES1,11,0,2
+2223,2023-05-13,Villarreal,Ath Bilbao,3886672,La Cerámica,10,1,10,0,ES1,10,0,2,9,1,9,0,ES1,9,0,2
+2223,2023-05-13,Real Madrid,Getafe,3886675,Santiago Bernabéu,4,1,4,0,CL,11,2,4,10,1,10,0,ES1,10,0,2
+2223,2023-05-14,Celta,Valencia,3886671,Abanca Balaídos,11,1,11,0,ES1,11,0,2,11,1,11,0,ES1,11,0,2
+2223,2023-05-14,Elche,Ath Madrid,3886673,Manuel Martínez Valero,12,1,12,0,ES1,12,0,1,11,1,11,0,ES1,11,0,2
+2223,2023-05-14,Valladolid,Sevilla,3886677,José Zorrilla,10,1,10,0,ES1,10,0,2,3,1,3,0,EL,10,1,3
+2223,2023-05-14,Espanol,Barcelona,3886674,RCDE Stadium,10,1,10,0,ES1,10,0,2,12,1,12,0,ES1,12,0,1
+2223,2023-05-15,Betis,Vallecano,3886670,Benito Villamarín,11,1,11,0,ES1,11,0,1,11,1,11,0,ES1,11,0,1
+2223,2023-05-19,Cadiz,Valladolid,3886683,Nuevo Mirandilla,7,1,7,0,ES1,7,1,1,5,1,5,0,ES1,5,1,1
+2223,2023-05-20,Girona,Villarreal,3886685,Montilivi,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2223,2023-05-20,Ath Bilbao,Celta,3886680,San Mamés,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2223,2023-05-20,Almeria,Mallorca,3886684,Power Horse Stadium,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2223,2023-05-20,Getafe,Elche,3886687,Coliseum,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2223,2023-05-20,Barcelona,Sociedad,3886682,Spotify Camp Nou,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2223,2023-05-21,Vallecano,Espanol,3886688,Estadio de Vallecas,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2223,2023-05-21,Ath Madrid,Osasuna,3886681,Riyadh Air Metropolitano,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2223,2023-05-21,Valencia,Real Madrid,3886689,Mestalla,7,1,7,0,ES1,7,1,1,4,1,4,0,CL,8,1,3
+2223,2023-05-21,Sevilla,Betis,3886686,Ramón Sánchez-Pizjuán,3,1,3,0,EL,7,2,3,6,1,6,0,ES1,6,1,1
+2223,2023-05-23,Celta,Girona,3886691,Abanca Balaídos,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-05-23,Sociedad,Almeria,3886699,Reale Arena,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-05-23,Valladolid,Barcelona,3886696,José Zorrilla,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-05-24,Elche,Sevilla,3886692,Manuel Martínez Valero,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,4
+2223,2023-05-24,Real Madrid,Vallecano,3886698,Santiago Bernabéu,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2223,2023-05-24,Villarreal,Cadiz,3886697,La Cerámica,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2223,2023-05-24,Betis,Getafe,3886690,Benito Villamarín,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2223,2023-05-24,Espanol,Ath Madrid,3886695,RCDE Stadium,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2223,2023-05-25,Mallorca,Valencia,3886693,Mallorca Son Moix,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,2
+2223,2023-05-25,Osasuna,Ath Bilbao,3886694,El Sadar,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2223,2023-05-27,Sevilla,Real Madrid,3886709,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,2,4
+2223,2023-05-28,Almeria,Valladolid,3886706,Power Horse Stadium,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,3
+2223,2023-05-28,Ath Bilbao,Elche,3886700,San Mamés,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,3
+2223,2023-05-28,Ath Madrid,Sociedad,3886701,Riyadh Air Metropolitano,4,1,4,0,ES1,4,2,3,5,1,5,0,ES1,5,1,2
+2223,2023-05-28,Barcelona,Mallorca,3886702,Spotify Camp Nou,5,1,5,0,ES1,5,1,3,3,1,3,0,ES1,3,1,2
+2223,2023-05-28,Cadiz,Celta,3886704,Nuevo Mirandilla,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,3
+2223,2023-05-28,Getafe,Osasuna,3886703,Coliseum,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,2
+2223,2023-05-28,Girona,Betis,3886707,Montilivi,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,3
+2223,2023-05-28,Valencia,Espanol,3886708,Mestalla,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,3
+2223,2023-05-28,Vallecano,Villarreal,3886705,Estadio de Vallecas,4,1,4,0,ES1,4,2,3,4,1,4,0,ES1,4,1,2
+2223,2023-06-04,Mallorca,Vallecano,3844550,Mallorca Son Moix,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,3
+2223,2023-06-04,Osasuna,Girona,3844557,El Sadar,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,2
+2223,2023-06-04,Real Madrid,Ath Bilbao,3844552,Santiago Bernabéu,8,1,8,0,ES1,8,0,3,7,1,7,0,ES1,7,1,2
+2223,2023-06-04,Sociedad,Sevilla,3844551,Reale Arena,7,1,7,0,ES1,7,1,2,4,1,4,0,EL,8,1,4
+2223,2023-06-04,Villarreal,Ath Madrid,3844558,La Cerámica,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,3
+2223,2023-06-04,Betis,Valencia,3844549,Benito Villamarín,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,3
+2223,2023-06-04,Celta,Barcelona,3844553,Abanca Balaídos,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-06-04,Elche,Cadiz,3844555,Manuel Martínez Valero,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2223,2023-06-04,Espanol,Almeria,3844556,RCDE Stadium,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,2
+2223,2023-06-04,Valladolid,Getafe,3844554,José Zorrilla,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2324,2023-08-11,Almeria,Vallecano,4112805,Power Horse Stadium,68,0,,0,ES1,68,0,0,68,0,,0,ES1,68,0,0
+2324,2023-08-11,Sevilla,Valencia,4112809,Ramón Sánchez-Pizjuán,68,0,,0,ES1,68,0,0,68,0,,0,ES1,68,0,0
+2324,2023-08-12,Sociedad,Girona,4112813,Reale Arena,69,0,,0,ES1,69,0,0,69,0,,0,ES1,69,0,0
+2324,2023-08-12,Las Palmas,Mallorca,4112810,Estadio de Gran Canaria,233,0,,0,CDR,1911,0,0,69,0,,0,ES1,69,0,0
+2324,2023-08-12,Ath Bilbao,Real Madrid,4112806,San Mamés,69,0,,0,ES1,69,0,0,69,0,,0,ES1,69,0,0
+2324,2023-08-13,Celta,Osasuna,4112808,Abanca Balaídos,70,0,,0,ES1,70,0,0,70,0,,0,ES1,70,0,0
+2324,2023-08-13,Villarreal,Betis,4112812,La Cerámica,70,0,,0,ES1,70,0,0,70,0,,0,ES1,70,0,0
+2324,2023-08-13,Getafe,Barcelona,4112811,Coliseum,70,0,,0,ES1,70,0,0,70,0,,0,ES1,70,0,0
+2324,2023-08-14,Cadiz,Alaves,4112814,Nuevo Mirandilla,71,0,,0,ES1,71,0,0,209,0,,0,CDR,449,0,0
+2324,2023-08-14,Ath Madrid,Granada,4112807,Civitas Metropolitano,71,0,,0,ES1,71,0,0,235,0,,0,CDR,449,0,0
+2324,2023-08-18,Mallorca,Villarreal,4113141,Mallorca Son Moix,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2324,2023-08-18,Valencia,Las Palmas,4113164,Mestalla,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-08-19,Sociedad,Celta,4113156,Reale Arena,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-08-19,Almeria,Real Madrid,4113127,Power Horse Stadium,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2324,2023-08-19,Osasuna,Ath Bilbao,4113154,El Sadar,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2324,2023-08-20,Girona,Getafe,4113160,Montilivi,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2324,2023-08-20,Barcelona,Cadiz,4113131,Olímpic Lluís Companys,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-08-20,Betis,Ath Madrid,4113155,Benito Villamarín,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-08-21,Alaves,Sevilla,4113150,Mendizorroza,7,1,7,0,ES1,7,1,1,5,1,5,0,USC,10,1,2
+2324,2023-08-21,Granada,Vallecano,4113146,Nuevo Los Cármenes,7,1,7,0,ES1,7,1,1,10,1,10,0,ES1,10,0,1
+2324,2023-08-25,Las Palmas,Sociedad,4113084,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2324,2023-08-25,Celta,Real Madrid,4113082,Abanca Balaídos,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2324,2023-08-26,Cadiz,Almeria,4113087,Nuevo Mirandilla,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,1
+2324,2023-08-26,Granada,Mallorca,4113083,Nuevo Los Cármenes,5,1,5,0,ES1,5,1,2,8,1,8,0,ES1,8,0,2
+2324,2023-08-26,Sevilla,Girona,4113093,Ramón Sánchez-Pizjuán,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2324,2023-08-27,Villarreal,Barcelona,4113091,La Cerámica,9,1,9,0,ES1,9,0,2,7,1,7,0,ES1,7,1,2
+2324,2023-08-27,Valencia,Osasuna,4113095,Mestalla,9,1,9,0,ES1,9,0,1,3,1,3,0,ECLQ,8,1,3
+2324,2023-08-27,Ath Bilbao,Betis,4113080,San Mamés,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,2
+2324,2023-08-28,Getafe,Alaves,4113099,Coliseum,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,2
+2324,2023-08-28,Vallecano,Ath Madrid,4113090,Campo de Fútbol de Vallecas,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,2
+2324,2023-09-01,Cadiz,Villarreal,4113048,Nuevo Mirandilla,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2324,2023-09-01,Almeria,Celta,4113045,Power Horse Stadium,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2324,2023-09-02,Sociedad,Granada,4113054,Reale Arena,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,2
+2324,2023-09-02,Real Madrid,Getafe,4113053,Santiago Bernabéu,8,1,8,0,ES1,8,0,2,5,1,5,0,ES1,5,1,2
+2324,2023-09-02,Alaves,Valencia,4113050,Mendizorroza,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,1
+2324,2023-09-02,Betis,Vallecano,4113047,Benito Villamarín,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2324,2023-09-03,Girona,Las Palmas,4113049,Montilivi,8,1,8,0,ES1,8,0,2,9,1,9,0,ES1,9,0,1
+2324,2023-09-03,Mallorca,Ath Bilbao,4113051,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2324,2023-09-03,Osasuna,Barcelona,4113052,El Sadar,3,1,3,0,ECLQ,7,2,3,7,1,7,0,ES1,7,1,2
+2324,2023-09-15,Vallecano,Alaves,4113174,Campo de Fútbol de Vallecas,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2324,2023-09-16,Ath Bilbao,Cadiz,4113103,San Mamés,13,1,13,0,ES1,13,0,1,15,1,15,0,ES1,15,0,0
+2324,2023-09-16,Valencia,Ath Madrid,4113170,Mestalla,14,1,14,0,ES1,14,0,1,19,1,19,0,ES1,19,0,0
+2324,2023-09-16,Celta,Mallorca,4113108,Abanca Balaídos,15,1,15,0,ES1,15,0,0,13,1,13,0,ES1,13,0,1
+2324,2023-09-16,Barcelona,Betis,4113106,Olímpic Lluís Companys,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2324,2023-09-17,Getafe,Osasuna,4113158,Coliseum,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2324,2023-09-17,Villarreal,Almeria,4113165,La Cerámica,16,1,16,0,ES1,16,0,0,16,1,16,0,ES1,16,0,0
+2324,2023-09-17,Sevilla,Las Palmas,4113173,Ramón Sánchez-Pizjuán,22,1,22,0,ES1,22,0,0,14,1,14,0,ES1,14,0,1
+2324,2023-09-17,Real Madrid,Sociedad,4113161,Santiago Bernabéu,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2324,2023-09-18,Granada,Girona,4113172,Nuevo Los Cármenes,16,1,16,0,ES1,16,0,0,15,1,15,0,ES1,15,0,0
+2324,2023-09-22,Alaves,Ath Bilbao,4113159,Mendizorroza,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-09-23,Girona,Mallorca,4113133,Montilivi,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,1
+2324,2023-09-23,Osasuna,Sevilla,4113138,El Sadar,6,1,6,0,ES1,6,1,1,3,1,3,0,CL,6,2,2
+2324,2023-09-23,Barcelona,Celta,4113122,Olímpic Lluís Companys,4,1,4,0,CL,7,2,2,7,1,7,0,ES1,7,1,1
+2324,2023-09-23,Almeria,Valencia,4113112,Power Horse Stadium,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2324,2023-09-24,Sociedad,Getafe,4113163,Reale Arena,4,1,4,0,CL,7,2,2,7,1,7,0,ES1,7,1,1
+2324,2023-09-24,Vallecano,Villarreal,4113142,Campo de Fútbol de Vallecas,9,1,9,0,ES1,9,0,1,3,1,3,0,EL,7,2,2
+2324,2023-09-24,Betis,Cadiz,4113126,Benito Villamarín,3,1,3,0,EL,8,1,2,8,1,8,0,ES1,8,0,1
+2324,2023-09-24,Las Palmas,Granada,4113167,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-09-24,Ath Madrid,Real Madrid,4113117,Civitas Metropolitano,5,1,5,0,CL,8,1,2,4,1,4,0,CL,7,2,2
+2324,2023-09-26,Sevilla,Almeria,4113067,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2324,2023-09-26,Mallorca,Barcelona,4113069,Mallorca Son Moix,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,3
+2324,2023-09-27,Ath Bilbao,Getafe,4113065,San Mamés,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,1,2
+2324,2023-09-27,Real Madrid,Las Palmas,4113073,Santiago Bernabéu,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2324,2023-09-27,Villarreal,Girona,4113071,La Cerámica,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,2
+2324,2023-09-27,Cadiz,Vallecano,4113066,Nuevo Mirandilla,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2324,2023-09-27,Valencia,Sociedad,4113072,Mestalla,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,3
+2324,2023-09-28,Celta,Alaves,4113074,Abanca Balaídos,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2324,2023-09-28,Granada,Betis,4113070,Nuevo Los Cármenes,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,2,3
+2324,2023-09-28,Osasuna,Ath Madrid,4113068,El Sadar,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,3
+2324,2023-09-29,Barcelona,Sevilla,4112970,Olímpic Lluís Companys,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,2,4
+2324,2023-09-30,Getafe,Villarreal,4112967,Coliseum,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,4
+2324,2023-09-30,Vallecano,Mallorca,4112966,Campo de Fútbol de Vallecas,3,1,3,0,ES1,3,2,2,4,1,4,0,ES1,4,2,3
+2324,2023-09-30,Girona,Real Madrid,4112972,Montilivi,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,4
+2324,2023-09-30,Sociedad,Ath Bilbao,4112974,Reale Arena,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,1,3
+2324,2023-10-01,Almeria,Granada,4112968,Power Horse Stadium,5,1,5,0,ES1,5,1,3,3,1,3,0,ES1,3,2,3
+2324,2023-10-01,Alaves,Osasuna,4112973,Mendizorroza,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,3
+2324,2023-10-01,Ath Madrid,Cadiz,4112969,Civitas Metropolitano,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,2
+2324,2023-10-01,Betis,Valencia,4112971,Benito Villamarín,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,2
+2324,2023-10-02,Las Palmas,Celta,4112965,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,2
+2324,2023-10-06,Ath Bilbao,Almeria,4113060,San Mamés,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,3
+2324,2023-10-07,Cadiz,Girona,4113056,Nuevo Mirandilla,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,3
+2324,2023-10-07,Real Madrid,Osasuna,4113062,Santiago Bernabéu,4,1,4,0,CL,7,2,4,6,1,6,0,ES1,6,1,3
+2324,2023-10-07,Mallorca,Valencia,4113058,Mallorca Son Moix,7,1,7,0,ES1,7,1,3,6,1,6,0,ES1,6,1,3
+2324,2023-10-07,Sevilla,Vallecano,4113063,Ramón Sánchez-Pizjuán,4,1,4,0,CL,8,1,4,7,1,7,0,ES1,7,1,3
+2324,2023-10-08,Villarreal,Las Palmas,4113064,La Cerámica,3,1,3,0,EL,8,1,4,6,1,6,0,ES1,6,1,3
+2324,2023-10-08,Ath Madrid,Sociedad,4113055,Civitas Metropolitano,4,1,4,0,CL,7,2,4,5,1,5,0,CL,8,1,4
+2324,2023-10-08,Alaves,Betis,4113059,Mendizorroza,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,7,2,4
+2324,2023-10-08,Celta,Getafe,4113057,Abanca Balaídos,6,1,6,0,ES1,6,1,2,8,1,8,0,ES1,8,0,3
+2324,2023-10-08,Granada,Barcelona,4113061,Nuevo Los Cármenes,7,1,7,0,ES1,7,1,3,4,1,4,0,CL,9,1,3
+2324,2023-10-20,Osasuna,Granada,4113147,El Sadar,13,1,13,0,ES1,13,0,1,12,1,12,0,ES1,12,0,1
+2324,2023-10-21,Sociedad,Mallorca,4113137,Reale Arena,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2324,2023-10-21,Getafe,Betis,4113129,Coliseum,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2324,2023-10-21,Sevilla,Real Madrid,4113143,Ramón Sánchez-Pizjuán,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2324,2023-10-21,Celta,Ath Madrid,4113125,Abanca Balaídos,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2324,2023-10-22,Las Palmas,Vallecano,4113109,Estadio de Gran Canaria,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2324,2023-10-22,Girona,Almeria,4113113,Montilivi,15,1,15,0,ES1,15,0,0,16,1,16,0,ES1,16,0,0
+2324,2023-10-22,Villarreal,Alaves,4113151,La Cerámica,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2324,2023-10-22,Barcelona,Ath Bilbao,4113120,Olímpic Lluís Companys,14,1,14,0,ES1,14,0,1,16,1,16,0,ES1,16,0,0
+2324,2023-10-23,Valencia,Cadiz,4113134,Mestalla,16,1,16,0,ES1,16,0,0,16,1,16,0,ES1,16,0,0
+2324,2023-10-27,Girona,Celta,4113145,Montilivi,5,1,5,0,ES1,5,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-10-28,Almeria,Las Palmas,4113114,Power Horse Stadium,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-10-28,Barcelona,Real Madrid,4113124,Olímpic Lluís Companys,3,1,3,0,CL,6,2,2,4,1,4,0,CL,7,2,2
+2324,2023-10-28,Mallorca,Getafe,4113149,Mallorca Son Moix,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2324,2023-10-28,Cadiz,Sevilla,4113132,Nuevo Mirandilla,5,1,5,0,ES1,5,1,1,4,1,4,0,CL,7,2,2
+2324,2023-10-29,Betis,Osasuna,4113128,Benito Villamarín,3,1,3,0,EL,8,1,2,9,1,9,0,ES1,9,0,1
+2324,2023-10-29,Vallecano,Sociedad,4113136,Campo de Fútbol de Vallecas,7,1,7,0,ES1,7,1,1,5,1,5,0,CL,8,1,2
+2324,2023-10-29,Ath Bilbao,Valencia,4113119,San Mamés,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-10-29,Ath Madrid,Alaves,4113153,Civitas Metropolitano,4,1,4,0,CL,8,1,2,7,1,7,0,ES1,7,1,1
+2324,2023-10-30,Granada,Villarreal,4113140,Nuevo Los Cármenes,10,1,10,0,ES1,10,0,1,8,1,8,0,ES1,8,0,1
+2324,2023-11-03,Las Palmas,Ath Madrid,4113115,Estadio de Gran Canaria,3,1,3,0,CDR,6,2,3,5,1,5,0,ES1,5,1,3
+2324,2023-11-04,Osasuna,Girona,4113157,El Sadar,6,1,6,0,ES1,6,1,1,3,1,3,0,CDR,8,1,3
+2324,2023-11-04,Betis,Mallorca,4113101,Benito Villamarín,3,1,3,0,CDR,6,2,4,3,1,3,0,CDR,7,2,3
+2324,2023-11-04,Celta,Sevilla,4113104,Abanca Balaídos,3,1,3,0,CDR,8,1,3,3,1,3,0,CDR,7,2,4
+2324,2023-11-04,Sociedad,Barcelona,4113118,Reale Arena,3,1,3,0,CDR,6,2,4,7,1,7,0,ES1,7,1,3
+2324,2023-11-05,Alaves,Almeria,4113107,Mendizorroza,3,1,3,0,CDR,7,2,3,5,1,5,0,CDR,8,1,3
+2324,2023-11-05,Valencia,Granada,4113168,Mestalla,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,6,2,2
+2324,2023-11-05,Villarreal,Ath Bilbao,4113111,La Cerámica,3,1,3,0,CDR,6,2,3,4,1,4,0,CDR,7,2,3
+2324,2023-11-05,Real Madrid,Vallecano,4113162,Santiago Bernabéu,8,1,8,0,ES1,8,0,2,4,1,4,0,CDR,7,2,3
+2324,2023-11-06,Getafe,Cadiz,4113123,Coliseum,5,1,5,0,CDR,9,1,2,5,1,5,0,CDR,9,1,3
+2324,2023-11-10,Ath Bilbao,Celta,4113088,San Mamés,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,3
+2324,2023-11-11,Vallecano,Girona,4113105,Campo de Fútbol de Vallecas,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,2
+2324,2023-11-11,Almeria,Sociedad,4113086,Power Horse Stadium,6,1,6,0,ES1,6,1,3,3,1,3,0,CL,7,2,4
+2324,2023-11-11,Granada,Getafe,4113102,Nuevo Los Cármenes,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,3
+2324,2023-11-11,Osasuna,Las Palmas,4113110,El Sadar,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,3
+2324,2023-11-11,Real Madrid,Valencia,4113096,Santiago Bernabéu,3,1,3,0,CL,6,2,3,6,1,6,0,ES1,6,1,3
+2324,2023-11-12,Barcelona,Alaves,4113116,Olímpic Lluís Companys,5,1,5,0,CL,8,1,2,7,1,7,0,ES1,7,1,3
+2324,2023-11-12,Sevilla,Betis,4113098,Ramón Sánchez-Pizjuán,4,1,4,0,CL,8,1,3,3,1,3,0,EL,8,1,4
+2324,2023-11-12,Ath Madrid,Villarreal,4113092,Civitas Metropolitano,5,1,5,0,CL,9,1,3,3,1,3,0,EL,7,2,4
+2324,2023-11-24,Alaves,Granada,4113079,Mendizorroza,12,1,12,0,ES1,12,0,1,13,1,13,0,ES1,13,0,1
+2324,2023-11-25,Vallecano,Barcelona,4113089,Campo de Fútbol de Vallecas,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2324,2023-11-25,Valencia,Celta,4113094,Mestalla,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2324,2023-11-25,Getafe,Almeria,4113081,Coliseum,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2324,2023-11-25,Ath Madrid,Mallorca,4113075,Civitas Metropolitano,13,1,13,0,ES1,13,0,1,21,1,21,0,ES1,21,0,0
+2324,2023-11-26,Villarreal,Osasuna,4113097,La Cerámica,4,1,4,0,CDR,14,1,2,15,1,15,0,ES1,15,0,0
+2324,2023-11-26,Sociedad,Sevilla,4113078,Reale Arena,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2324,2023-11-26,Cadiz,Real Madrid,4113077,Nuevo Mirandilla,20,1,20,0,ES1,20,0,0,15,1,15,0,ES1,15,0,0
+2324,2023-11-26,Betis,Las Palmas,4113076,Benito Villamarín,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2324,2023-11-27,Girona,Ath Bilbao,4113085,Montilivi,16,1,16,0,ES1,16,0,0,17,1,17,0,ES1,17,0,0
+2324,2023-11-29,Mallorca,Cadiz,4113100,Mallorca Son Moix,4,1,4,0,ES1,4,1,1,3,1,3,0,ES1,3,1,1
+2324,2023-12-01,Las Palmas,Getafe,4113166,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,1,6,1,6,0,ES1,6,1,1
+2324,2023-12-02,Girona,Valencia,4113135,Montilivi,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,1
+2324,2023-12-02,Ath Bilbao,Vallecano,4113130,San Mamés,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,1
+2324,2023-12-02,Real Madrid,Granada,4113169,Santiago Bernabéu,3,1,3,0,CL,6,2,2,8,1,8,0,ES1,8,0,1
+2324,2023-12-02,Osasuna,Sociedad,4113139,El Sadar,6,1,6,0,ES1,6,1,1,3,1,3,0,CL,6,2,2
+2324,2023-12-03,Mallorca,Alaves,4113171,Mallorca Son Moix,4,1,4,0,ES1,4,1,2,9,1,9,0,ES1,9,0,1
+2324,2023-12-03,Almeria,Betis,4113121,Power Horse Stadium,8,1,8,0,ES1,8,0,1,3,1,3,0,EL,7,2,2
+2324,2023-12-03,Sevilla,Villarreal,4113144,Ramón Sánchez-Pizjuán,4,1,4,0,CL,7,2,2,3,1,3,0,EL,7,2,3
+2324,2023-12-03,Barcelona,Ath Madrid,4113148,Olímpic Lluís Companys,5,1,5,0,CL,8,1,2,5,1,5,0,CL,8,1,2
+2324,2023-12-04,Celta,Cadiz,4113152,Abanca Balaídos,9,1,9,0,ES1,9,0,1,5,1,5,0,ES1,5,1,2
+2324,2023-12-08,Getafe,Valencia,4112878,Coliseum,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,6,2,3
+2324,2023-12-09,Alaves,Las Palmas,4112880,Mendizorroza,3,1,3,0,CDR,6,2,2,3,1,3,0,CDR,8,1,3
+2324,2023-12-09,Betis,Real Madrid,4112876,Benito Villamarín,3,1,3,0,CDR,6,2,4,7,1,7,0,ES1,7,1,3
+2324,2023-12-09,Villarreal,Sociedad,4112884,La Cerámica,3,1,3,0,EL,6,2,4,3,1,3,0,CDR,7,2,4
+2324,2023-12-09,Mallorca,Sevilla,4112879,Mallorca Son Moix,3,1,3,0,CDR,6,2,4,3,1,3,0,CDR,6,2,4
+2324,2023-12-10,Ath Madrid,Almeria,4112881,Civitas Metropolitano,7,1,7,0,ES1,7,1,2,4,1,4,0,CDR,7,2,2
+2324,2023-12-10,Cadiz,Osasuna,4112877,Nuevo Mirandilla,3,1,3,0,CDR,6,2,4,8,1,8,0,ES1,8,0,2
+2324,2023-12-10,Barcelona,Girona,4112875,Olímpic Lluís Companys,7,1,7,0,ES1,7,1,2,3,1,3,0,CDR,8,1,3
+2324,2023-12-11,Vallecano,Celta,4112883,Campo de Fútbol de Vallecas,5,1,5,0,CDR,9,1,2,4,1,4,0,CDR,7,2,2
+2324,2023-12-15,Osasuna,Vallecano,4112848,El Sadar,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,3
+2324,2023-12-16,Celta,Granada,4112847,Abanca Balaídos,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,2
+2324,2023-12-16,Ath Bilbao,Ath Madrid,4112846,San Mamés,6,1,6,0,ES1,6,1,3,3,1,3,0,CL,6,2,3
+2324,2023-12-16,Sevilla,Getafe,4112853,Ramón Sánchez-Pizjuán,4,1,4,0,CL,7,2,4,8,1,8,0,ES1,8,0,2
+2324,2023-12-16,Valencia,Barcelona,4112850,Mestalla,8,1,8,0,ES1,8,0,3,3,1,3,0,CL,6,2,3
+2324,2023-12-17,Almeria,Mallorca,4112845,Power Horse Stadium,7,1,7,0,ES1,7,1,3,8,1,8,0,ES1,8,0,3
+2324,2023-12-17,Sociedad,Betis,4112851,Reale Arena,5,1,5,0,CL,8,1,3,3,1,3,0,EL,8,1,4
+2324,2023-12-17,Las Palmas,Cadiz,4112852,Estadio de Gran Canaria,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,3
+2324,2023-12-17,Real Madrid,Villarreal,4112849,Santiago Bernabéu,5,1,5,0,CL,8,1,2,3,1,3,0,EL,8,1,4
+2324,2023-12-18,Girona,Alaves,4112854,Montilivi,8,1,8,0,ES1,8,0,2,9,1,9,0,ES1,9,0,2
+2324,2023-12-19,Vallecano,Valencia,4112870,Campo de Fútbol de Vallecas,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,1,3
+2324,2023-12-19,Ath Madrid,Getafe,4112866,Civitas Metropolitano,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,3
+2324,2023-12-19,Granada,Sevilla,4112871,Nuevo Los Cármenes,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,4
+2324,2023-12-20,Barcelona,Almeria,4112873,Olímpic Lluís Companys,4,1,4,0,ES1,4,2,3,3,1,3,0,ES1,3,1,3
+2324,2023-12-20,Ath Bilbao,Las Palmas,4112865,San Mamés,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,1,3
+2324,2023-12-20,Villarreal,Celta,4112874,La Cerámica,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,3
+2324,2023-12-21,Betis,Girona,4112867,Benito Villamarín,4,1,4,0,ES1,4,2,3,3,1,3,0,ES1,3,1,3
+2324,2023-12-21,Cadiz,Sociedad,4112868,Nuevo Mirandilla,4,1,4,0,ES1,4,1,3,4,1,4,0,ES1,4,1,3
+2324,2023-12-21,Alaves,Real Madrid,4112872,Mendizorroza,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,3
+2324,2023-12-21,Mallorca,Osasuna,4112869,Mallorca Son Moix,4,1,4,0,ES1,4,1,2,6,1,6,0,ES1,6,1,2
+2324,2023-12-23,Ath Madrid,Sevilla,4113046,Civitas Metropolitano,4,1,4,0,ES1,4,2,4,4,1,4,0,ES1,4,2,4
+2324,2024-01-02,Getafe,Vallecano,4112855,Civitas Metropolitano,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2324,2024-01-02,Sociedad,Alaves,4112864,Reale Arena,12,1,12,0,ES1,12,0,1,12,1,12,0,ES1,12,0,1
+2324,2024-01-02,Valencia,Villarreal,4112856,Mestalla,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2324,2024-01-03,Granada,Cadiz,4112862,Nuevo Los Cármenes,15,1,15,0,ES1,15,0,0,13,1,13,0,ES1,13,0,1
+2324,2024-01-03,Celta,Betis,4112861,Abanca Balaídos,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2324,2024-01-03,Real Madrid,Mallorca,4112863,Santiago Bernabéu,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2324,2024-01-03,Girona,Ath Madrid,4112859,Montilivi,13,1,13,0,ES1,13,0,1,11,1,11,0,ES1,11,0,1
+2324,2024-01-04,Osasuna,Almeria,4112857,El Sadar,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2324,2024-01-04,Sevilla,Ath Bilbao,4112858,Ramón Sánchez-Pizjuán,12,1,12,0,ES1,12,0,1,15,1,15,0,ES1,15,0,0
+2324,2024-01-04,Las Palmas,Barcelona,4112860,Estadio de Gran Canaria,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2324,2024-01-12,Sevilla,Alaves,4112824,Ramón Sánchez-Pizjuán,5,1,5,0,CDR,8,1,2,6,1,6,0,CDR,10,1,2
+2324,2024-01-13,Las Palmas,Villarreal,4112822,Estadio de Gran Canaria,6,1,6,0,CDR,9,1,2,5,1,5,0,CDR,11,1,2
+2324,2024-01-13,Mallorca,Celta,4112823,Mallorca Son Moix,6,1,6,0,CDR,10,1,2,6,1,6,0,CDR,10,1,2
+2324,2024-01-13,Ath Bilbao,Sociedad,4112816,San Mamés,6,1,6,0,CDR,9,1,2,6,1,6,0,CDR,11,1,2
+2324,2024-01-13,Betis,Granada,4112819,Benito Villamarín,7,1,7,0,CDR,10,1,2,10,1,10,0,ES1,10,0,1
+2324,2024-01-14,Almeria,Girona,4112815,Power Horse Stadium,10,1,10,0,ES1,10,0,1,8,1,8,0,CDR,11,0,2
+2324,2024-01-14,Cadiz,Valencia,4112820,Nuevo Mirandilla,11,1,11,0,ES1,11,0,1,7,1,7,0,CDR,12,1,2
+2324,2024-01-19,Alaves,Cadiz,4112827,Mendizorroza,3,1,3,0,CDR,7,2,3,5,1,5,0,ES1,5,1,1
+2324,2024-01-20,Vallecano,Las Palmas,4112834,Campo de Fútbol de Vallecas,3,1,3,0,CDR,18,1,2,7,1,7,0,ES1,7,1,2
+2324,2024-01-20,Villarreal,Mallorca,4112833,La Cerámica,7,1,7,0,ES1,7,1,2,4,1,4,0,CDR,7,2,3
+2324,2024-01-20,Valencia,Ath Bilbao,4112829,Mestalla,3,1,3,0,CDR,6,2,3,4,1,4,0,CDR,7,2,3
+2324,2024-01-20,Celta,Sociedad,4112825,Abanca Balaídos,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,7,2,3
+2324,2024-01-21,Osasuna,Getafe,4112832,El Sadar,4,1,4,0,CDR,17,1,3,5,1,5,0,CDR,19,1,1
+2324,2024-01-21,Real Madrid,Almeria,4112828,Santiago Bernabéu,3,1,3,0,CDR,18,2,3,7,1,7,0,ES1,7,1,1
+2324,2024-01-21,Betis,Barcelona,4112831,Benito Villamarín,8,1,8,0,ES1,8,0,1,3,1,3,0,CDR,17,2,4
+2324,2024-01-21,Girona,Sevilla,4112826,Montilivi,4,1,4,0,CDR,7,2,2,5,1,5,0,CDR,9,1,3
+2324,2024-01-22,Granada,Ath Madrid,4112830,Nuevo Los Cármenes,9,1,9,0,ES1,9,0,1,4,1,4,0,CDR,19,1,2
+2324,2024-01-26,Almeria,Alaves,4112841,Power Horse Stadium,5,1,5,0,ES1,5,1,2,7,1,7,0,ES1,7,1,3
+2324,2024-01-27,Sociedad,Vallecano,4112840,Reale Arena,4,1,4,0,CDR,7,2,4,7,1,7,0,ES1,7,1,2
+2324,2024-01-27,Las Palmas,Real Madrid,4112836,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,3
+2324,2024-01-27,Barcelona,Villarreal,4112843,Olímpic Lluís Companys,3,1,3,0,CDR,6,2,4,7,1,7,0,ES1,7,1,2
+2324,2024-01-27,Mallorca,Betis,4112838,Mallorca Son Moix,3,1,3,0,CDR,7,2,4,6,1,6,0,ES1,6,1,2
+2324,2024-01-28,Celta,Girona,4112844,Abanca Balaídos,5,1,5,0,CDR,8,1,3,4,1,4,0,CDR,7,2,4
+2324,2024-01-28,Cadiz,Ath Bilbao,4112837,Nuevo Mirandilla,9,1,9,0,ES1,9,0,2,4,1,4,0,CDR,8,1,3
+2324,2024-01-28,Sevilla,Osasuna,4112839,Ramón Sánchez-Pizjuán,3,1,3,0,CDR,7,2,3,7,1,7,0,ES1,7,1,2
+2324,2024-01-28,Ath Madrid,Valencia,4112842,Civitas Metropolitano,3,1,3,0,CDR,6,2,3,8,1,8,0,ES1,8,0,3
+2324,2024-01-29,Getafe,Granada,4112835,Coliseum,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,1
+2324,2024-01-31,Barcelona,Osasuna,4112818,Olímpic Lluís Companys,4,1,4,0,ES1,4,2,4,3,1,3,0,ES1,3,1,3
+2324,2024-01-31,Ath Madrid,Vallecano,4112817,Civitas Metropolitano,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,3
+2324,2024-02-01,Getafe,Real Madrid,4112821,Coliseum,3,1,3,0,ES1,3,1,2,5,1,5,0,ES1,5,1,3
+2324,2024-02-02,Ath Bilbao,Mallorca,4113035,San Mamés,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,3
+2324,2024-02-03,Valencia,Almeria,4113041,Mestalla,6,1,6,0,ES1,6,1,2,8,1,8,0,ES1,8,0,2
+2324,2024-02-03,Granada,Las Palmas,4113039,Nuevo Los Cármenes,5,1,5,0,ES1,5,1,2,7,1,7,0,ES1,7,1,2
+2324,2024-02-03,Alaves,Barcelona,4113040,Mendizorroza,8,1,8,0,ES1,8,0,1,3,1,3,0,ES1,3,2,4
+2324,2024-02-03,Girona,Sociedad,4113037,Montilivi,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,3
+2324,2024-02-04,Villarreal,Cadiz,4113043,La Cerámica,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2324,2024-02-04,Osasuna,Celta,4113044,El Sadar,4,1,4,0,ES1,4,2,3,7,1,7,0,ES1,7,1,2
+2324,2024-02-04,Betis,Getafe,4113036,Benito Villamarín,8,1,8,0,ES1,8,0,2,3,1,3,0,ES1,3,2,3
+2324,2024-02-04,Real Madrid,Ath Madrid,4113042,Santiago Bernabéu,3,1,3,0,ES1,3,1,3,4,1,4,0,ES1,4,2,4
+2324,2024-02-05,Vallecano,Sevilla,4113038,Campo de Fútbol de Vallecas,5,1,5,0,ES1,5,1,2,8,1,8,0,ES1,8,0,2
+2324,2024-02-09,Cadiz,Betis,4112891,Nuevo Mirandilla,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,2
+2324,2024-02-10,Alaves,Villarreal,4112889,Mendizorroza,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,2
+2324,2024-02-10,Sociedad,Osasuna,4112894,Reale Arena,4,1,4,0,CDR,7,2,3,6,1,6,0,ES1,6,1,3
+2324,2024-02-10,Real Madrid,Girona,4112893,Santiago Bernabéu,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,2
+2324,2024-02-10,Las Palmas,Valencia,4112888,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2324,2024-02-11,Getafe,Celta,4112892,Coliseum,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,2
+2324,2024-02-11,Mallorca,Vallecano,4112887,Mallorca Son Moix,5,1,5,0,CDR,9,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-02-11,Sevilla,Ath Madrid,4112890,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,2,4,1,4,0,CDR,7,2,4
+2324,2024-02-11,Barcelona,Granada,4112886,Olímpic Lluís Companys,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,2
+2324,2024-02-12,Almeria,Ath Bilbao,4112885,Power Horse Stadium,9,1,9,0,ES1,9,0,1,5,1,5,0,CDR,10,1,2
+2324,2024-02-16,Villarreal,Getafe,4113182,La Cerámica,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2324,2024-02-17,Ath Madrid,Las Palmas,4113176,Civitas Metropolitano,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,2
+2324,2024-02-17,Osasuna,Cadiz,4113181,El Sadar,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2324,2024-02-17,Celta,Barcelona,4113180,Abanca Balaídos,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-02-17,Valencia,Sevilla,4113183,Mestalla,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-02-18,Vallecano,Real Madrid,4113178,Campo de Fútbol de Vallecas,7,1,7,0,ES1,7,1,2,5,1,5,0,CL,8,1,3
+2324,2024-02-18,Granada,Almeria,4113179,Nuevo Los Cármenes,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2024-02-18,Mallorca,Sociedad,4113177,Mallorca Son Moix,7,1,7,0,ES1,7,1,2,4,1,4,0,CL,8,1,3
+2324,2024-02-18,Betis,Alaves,4113184,Benito Villamarín,3,1,3,0,UCOL,9,1,3,8,1,8,0,ES1,8,0,1
+2324,2024-02-19,Ath Bilbao,Girona,4113175,San Mamés,7,1,7,0,ES1,7,1,2,9,1,9,0,ES1,9,0,1
+2324,2024-02-23,Sociedad,Villarreal,4113030,Reale Arena,5,1,5,0,ES1,5,1,3,7,1,7,0,ES1,7,1,2
+2324,2024-02-24,Barcelona,Getafe,4113026,Olímpic Lluís Companys,3,1,3,0,CL,7,2,3,8,1,8,0,ES1,8,0,2
+2324,2024-02-24,Alaves,Mallorca,4113033,Mendizorroza,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-02-24,Almeria,Ath Madrid,4113025,Power Horse Stadium,6,1,6,0,ES1,6,1,2,4,1,4,0,CL,7,2,3
+2324,2024-02-25,Cadiz,Celta,4113027,Nuevo Mirandilla,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,2
+2324,2024-02-25,Betis,Ath Bilbao,4113034,Benito Villamarín,3,1,3,0,UCOL,7,2,3,6,1,6,0,ES1,6,1,2
+2324,2024-02-25,Las Palmas,Osasuna,4113032,Estadio de Gran Canaria,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,1
+2324,2024-02-25,Real Madrid,Sevilla,4113029,Santiago Bernabéu,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2324,2024-02-26,Girona,Vallecano,4113028,Montilivi,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2324,2024-03-01,Celta,Almeria,4113008,Abanca Balaídos,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-03-02,Sevilla,Sociedad,4113012,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,2,4,1,4,0,CDR,8,1,3
+2324,2024-03-02,Vallecano,Cadiz,4113009,Campo de Fútbol de Vallecas,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-03-02,Getafe,Las Palmas,4113007,Coliseum,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,2
+2324,2024-03-02,Valencia,Real Madrid,4113011,Mestalla,14,1,14,0,ES1,14,0,1,6,1,6,0,ES1,6,1,2
+2324,2024-03-03,Villarreal,Granada,4113013,La Cerámica,9,1,9,0,ES1,9,0,1,14,1,14,0,ES1,14,0,1
+2324,2024-03-03,Ath Madrid,Betis,4113006,Civitas Metropolitano,3,1,3,0,CDR,8,1,3,7,1,7,0,ES1,7,1,3
+2324,2024-03-03,Mallorca,Girona,4113010,Mallorca Son Moix,5,1,5,0,CDR,8,1,3,6,1,6,0,ES1,6,1,2
+2324,2024-03-03,Ath Bilbao,Barcelona,4113005,San Mamés,3,1,3,0,CDR,7,2,3,8,1,8,0,ES1,8,0,2
+2324,2024-03-04,Osasuna,Alaves,4113014,El Sadar,8,1,8,0,ES1,8,0,1,9,1,9,0,ES1,9,0,1
+2324,2024-03-08,Barcelona,Mallorca,4112996,Olímpic Lluís Companys,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,3
+2324,2024-03-09,Valencia,Getafe,4113004,Mestalla,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2324,2024-03-09,Cadiz,Ath Madrid,4113002,Nuevo Mirandilla,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,3
+2324,2024-03-09,Granada,Sociedad,4112999,Nuevo Los Cármenes,6,1,6,0,ES1,6,1,1,4,1,4,0,CL,7,2,3
+2324,2024-03-09,Girona,Osasuna,4112998,Montilivi,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2324,2024-03-10,Alaves,Vallecano,4113000,Mendizorroza,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,2
+2324,2024-03-10,Las Palmas,Ath Bilbao,4113001,Estadio de Gran Canaria,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,3
+2324,2024-03-10,Real Madrid,Celta,4113003,Santiago Bernabéu,4,1,4,0,CL,8,1,3,9,1,9,0,ES1,9,0,2
+2324,2024-03-10,Betis,Villarreal,4112997,Benito Villamarín,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,7,2,2
+2324,2024-03-11,Almeria,Sevilla,4112995,Power Horse Stadium,10,1,10,0,ES1,10,0,1,9,1,9,0,ES1,9,0,1
+2324,2024-03-15,Sociedad,Cadiz,4112990,Reale Arena,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,2
+2324,2024-03-16,Mallorca,Granada,4112993,Mallorca Son Moix,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,2
+2324,2024-03-16,Osasuna,Real Madrid,4112987,El Sadar,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,3
+2324,2024-03-16,Getafe,Girona,4112986,Coliseum,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2324,2024-03-16,Ath Bilbao,Alaves,4112994,San Mamés,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-03-17,Sevilla,Celta,4112991,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2324,2024-03-17,Las Palmas,Almeria,4112988,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2324,2024-03-17,Villarreal,Valencia,4112992,La Cerámica,3,1,3,0,EL,7,2,4,8,1,8,0,ES1,8,0,1
+2324,2024-03-17,Vallecano,Betis,4112989,Campo de Fútbol de Vallecas,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2324,2024-03-17,Ath Madrid,Barcelona,4112985,Civitas Metropolitano,4,1,4,0,CL,8,1,3,5,1,5,0,CL,9,1,3
+2324,2024-03-29,Cadiz,Granada,4112977,Nuevo Mirandilla,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2324,2024-03-30,Getafe,Sevilla,4112979,Coliseum,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2324,2024-03-30,Almeria,Osasuna,4112975,Power Horse Stadium,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2324,2024-03-30,Valencia,Mallorca,4112984,Mestalla,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2324,2024-03-30,Barcelona,Las Palmas,4112976,Olímpic Lluís Companys,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2324,2024-03-31,Celta,Vallecano,4112978,Abanca Balaídos,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2324,2024-03-31,Girona,Betis,4112983,Montilivi,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2324,2024-03-31,Alaves,Sociedad,4112980,Mendizorroza,15,1,15,0,ES1,15,0,0,16,1,16,0,ES1,16,0,0
+2324,2024-03-31,Real Madrid,Ath Bilbao,4112981,Santiago Bernabéu,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2324,2024-04-01,Villarreal,Ath Madrid,4112982,La Cerámica,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2324,2024-04-04,Granada,Valencia,4113031,Nuevo Los Cármenes,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2324,2024-04-12,Betis,Celta,4113017,Benito Villamarín,12,1,12,0,ES1,12,0,1,12,1,12,0,ES1,12,0,1
+2324,2024-04-13,Ath Madrid,Girona,4113016,Civitas Metropolitano,3,1,3,0,CL,12,1,2,13,1,13,0,ES1,13,0,1
+2324,2024-04-13,Vallecano,Getafe,4113023,Campo de Fútbol de Vallecas,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2324,2024-04-13,Mallorca,Real Madrid,4113018,Mallorca Son Moix,7,1,7,0,CDR,14,1,2,4,1,4,0,CL,13,1,2
+2324,2024-04-13,Cadiz,Barcelona,4113022,Nuevo Mirandilla,15,1,15,0,ES1,15,0,0,3,1,3,0,CL,14,1,2
+2324,2024-04-14,Las Palmas,Sevilla,4113020,Estadio de Gran Canaria,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2324,2024-04-14,Granada,Alaves,4113024,Nuevo Los Cármenes,10,1,10,0,ES1,10,0,1,14,1,14,0,ES1,14,0,1
+2324,2024-04-14,Ath Bilbao,Villarreal,4113015,San Mamés,8,1,8,0,CDR,14,0,2,13,1,13,0,ES1,13,0,1
+2324,2024-04-14,Sociedad,Almeria,4113021,Reale Arena,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2324,2024-04-15,Osasuna,Valencia,4113019,El Sadar,16,1,16,0,ES1,16,0,0,11,1,11,0,ES1,11,0,1
+2324,2024-04-19,Ath Bilbao,Granada,4112926,San Mamés,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,1
+2324,2024-04-20,Celta,Las Palmas,4112927,Abanca Balaídos,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,1
+2324,2024-04-20,Vallecano,Osasuna,4112934,Campo de Fútbol de Vallecas,7,1,7,0,ES1,7,1,1,5,1,5,0,ES1,5,1,1
+2324,2024-04-20,Valencia,Betis,4112931,Mestalla,5,1,5,0,ES1,5,1,1,8,1,8,0,ES1,8,0,1
+2324,2024-04-20,Girona,Cadiz,4112932,Montilivi,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2324,2024-04-21,Getafe,Sociedad,4112928,Coliseum,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2324,2024-04-21,Almeria,Villarreal,4112925,Power Horse Stadium,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2324,2024-04-21,Alaves,Ath Madrid,4112929,Mendizorroza,7,1,7,0,ES1,7,1,1,5,1,5,0,CL,8,1,3
+2324,2024-04-21,Real Madrid,Barcelona,4112930,Santiago Bernabéu,4,1,4,0,CL,8,1,3,5,1,5,0,CL,8,1,3
+2324,2024-04-22,Sevilla,Mallorca,4112933,Ramón Sánchez-Pizjuán,8,1,8,0,ES1,8,0,1,9,1,9,0,ES1,9,0,1
+2324,2024-04-26,Sociedad,Real Madrid,4112944,Reale Arena,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,3
+2324,2024-04-27,Las Palmas,Girona,4112942,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2324,2024-04-27,Almeria,Getafe,4112935,Power Horse Stadium,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-04-27,Alaves,Celta,4112940,Mendizorroza,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,1
+2324,2024-04-27,Ath Madrid,Ath Bilbao,4112941,Civitas Metropolitano,6,1,6,0,ES1,6,1,3,8,1,8,0,ES1,8,0,2
+2324,2024-04-28,Cadiz,Mallorca,4112938,Nuevo Mirandilla,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,1
+2324,2024-04-28,Granada,Osasuna,4112939,Nuevo Los Cármenes,9,1,9,0,ES1,9,0,2,8,1,8,0,ES1,8,0,2
+2324,2024-04-28,Villarreal,Vallecano,4112943,La Cerámica,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,1
+2324,2024-04-28,Betis,Sevilla,4112937,Benito Villamarín,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,2
+2324,2024-04-29,Barcelona,Valencia,4112936,Olímpic Lluís Companys,8,1,8,0,ES1,8,0,2,9,1,9,0,ES1,9,0,2
+2324,2024-05-03,Getafe,Ath Bilbao,4112947,Coliseum,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-05-04,Sociedad,Las Palmas,4112953,Reale Arena,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,2
+2324,2024-05-04,Real Madrid,Cadiz,4112951,Santiago Bernabéu,4,1,4,0,CL,8,1,3,6,1,6,0,ES1,6,1,2
+2324,2024-05-04,Girona,Barcelona,4112949,Montilivi,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2324,2024-05-04,Mallorca,Ath Madrid,4112948,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2324,2024-05-05,Osasuna,Betis,4112950,El Sadar,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2324,2024-05-05,Celta,Villarreal,4112945,Abanca Balaídos,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,2
+2324,2024-05-05,Valencia,Alaves,4112954,Mestalla,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,2
+2324,2024-05-05,Sevilla,Granada,4112952,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2324,2024-05-05,Vallecano,Almeria,4112946,Campo de Fútbol de Vallecas,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,2
+2324,2024-05-10,Alaves,Girona,4112960,Mendizorroza,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-05-11,Mallorca,Las Palmas,4112964,Mallorca Son Moix,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2324,2024-05-11,Villarreal,Sevilla,4112963,La Cerámica,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2324,2024-05-11,Granada,Real Madrid,4112959,Nuevo Los Cármenes,6,1,6,0,ES1,6,1,2,3,1,3,0,CL,7,2,3
+2324,2024-05-11,Ath Bilbao,Osasuna,4112955,San Mamés,8,1,8,0,ES1,8,0,2,6,1,6,0,ES1,6,1,2
+2324,2024-05-12,Cadiz,Getafe,4112958,Nuevo Mirandilla,8,1,8,0,ES1,8,0,2,9,1,9,0,ES1,9,0,1
+2324,2024-05-12,Ath Madrid,Celta,4112956,Civitas Metropolitano,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2324,2024-05-12,Valencia,Vallecano,4112962,Mestalla,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2324,2024-05-12,Betis,Almeria,4112961,Benito Villamarín,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2324,2024-05-13,Barcelona,Sociedad,4112957,Olímpic Lluís Companys,9,1,9,0,ES1,9,0,2,9,1,9,0,ES1,9,0,1
+2324,2024-05-14,Osasuna,Mallorca,4112922,El Sadar,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2324,2024-05-14,Real Madrid,Alaves,4112924,Santiago Bernabéu,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,2
+2324,2024-05-14,Girona,Villarreal,4112916,Montilivi,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2324,2024-05-15,Sevilla,Cadiz,4112921,Ramón Sánchez-Pizjuán,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2324,2024-05-15,Vallecano,Granada,4112923,Campo de Fútbol de Vallecas,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2324,2024-05-15,Celta,Ath Bilbao,4112918,Abanca Balaídos,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2324,2024-05-15,Getafe,Ath Madrid,4112919,Coliseum,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2324,2024-05-16,Las Palmas,Betis,4112920,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,2
+2324,2024-05-16,Almeria,Barcelona,4112915,Power Horse Stadium,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2324,2024-05-16,Sociedad,Valencia,4112917,Reale Arena,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2324,2024-05-18,Alaves,Getafe,4112910,Mendizorroza,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,2,2
+2324,2024-05-19,Ath Bilbao,Sevilla,4112905,San Mamés,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,3
+2324,2024-05-19,Ath Madrid,Osasuna,4112906,Civitas Metropolitano,4,1,4,0,ES1,4,2,2,5,1,5,0,ES1,5,1,3
+2324,2024-05-19,Barcelona,Vallecano,4112907,Olímpic Lluís Companys,3,1,3,0,ES1,3,2,2,4,1,4,0,ES1,4,2,3
+2324,2024-05-19,Betis,Sociedad,4112908,Benito Villamarín,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,2
+2324,2024-05-19,Cadiz,Las Palmas,4112909,Nuevo Mirandilla,4,1,4,0,ES1,4,2,2,3,1,3,0,ES1,3,1,2
+2324,2024-05-19,Granada,Celta,4112912,Nuevo Los Cármenes,4,1,4,0,ES1,4,1,3,4,1,4,0,ES1,4,2,3
+2324,2024-05-19,Mallorca,Almeria,4112911,Mallorca Son Moix,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,2,3
+2324,2024-05-19,Valencia,Girona,4112913,Mestalla,3,1,3,0,ES1,3,2,3,5,1,5,0,ES1,5,1,2
+2324,2024-05-19,Villarreal,Real Madrid,4112914,La Cerámica,5,1,5,0,ES1,5,1,3,5,1,5,0,ES1,5,1,3
+2324,2024-05-24,Girona,Granada,4112898,Montilivi,5,1,5,0,ES1,5,1,3,5,1,5,0,ES1,5,1,3
+2324,2024-05-25,Osasuna,Villarreal,4112899,El Sadar,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2324,2024-05-25,Sociedad,Ath Madrid,4112901,Reale Arena,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2324,2024-05-25,Almeria,Cadiz,4112895,Power Horse Stadium,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2324,2024-05-25,Vallecano,Ath Bilbao,4112900,Campo de Fútbol de Vallecas,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2324,2024-05-25,Real Madrid,Betis,4112903,Santiago Bernabéu,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2324,2024-05-26,Getafe,Mallorca,4112897,Coliseum,8,1,8,0,ES1,8,0,3,7,1,7,0,ES1,7,1,2
+2324,2024-05-26,Celta,Valencia,4112896,Abanca Balaídos,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,3
+2324,2024-05-26,Las Palmas,Alaves,4112904,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2324,2024-05-26,Sevilla,Barcelona,4112902,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,3
+2425,2024-08-15,Ath Bilbao,Getafe,4361545,San Mamés,82,0,,0,ES1,82,0,0,81,0,,0,ES1,81,0,0
+2425,2024-08-15,Betis,Girona,4361546,Benito Villamarín,82,0,,0,ES1,82,0,0,83,0,,0,ES1,83,0,0
+2425,2024-08-16,Celta,Alaves,4361552,Abanca Balaídos,82,0,,0,ES1,82,0,0,82,0,,0,ES1,82,0,0
+2425,2024-08-16,Las Palmas,Sevilla,4361548,Estadio de Gran Canaria,82,0,,0,ES1,82,0,0,82,0,,0,ES1,82,0,0
+2425,2024-08-17,Osasuna,Leganes,4361553,El Sadar,84,0,,0,ES1,84,0,0,254,0,,0,CDR,1490,0,0
+2425,2024-08-17,Valencia,Barcelona,4361550,Mestalla,83,0,,0,ES1,83,0,0,83,0,,0,ES1,83,0,0
+2425,2024-08-18,Sociedad,Vallecano,4361551,Reale Arena,85,0,,0,ES1,85,0,0,85,0,,0,ES1,85,0,0
+2425,2024-08-18,Mallorca,Real Madrid,4361547,Mallorca Son Moix,84,0,,0,ES1,84,0,0,4,1,4,0,USC,85,1,1
+2425,2024-08-19,Valladolid,Espanol,4364902,José Zorrilla,258,0,,0,CDR,442,0,0,226,0,,0,CDR,442,0,0
+2425,2024-08-19,Villarreal,Ath Madrid,4361549,La Cerámica,86,0,,0,ES1,86,0,0,86,0,,0,ES1,86,0,0
+2425,2024-08-23,Celta,Valencia,4361555,Abanca Balaídos,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2425,2024-08-23,Sevilla,Villarreal,4361558,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,1,4,1,4,0,ES1,4,1,1
+2425,2024-08-24,Osasuna,Mallorca,4361562,El Sadar,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2425,2024-08-24,Barcelona,Ath Bilbao,4361561,Olímpic Lluís Companys,7,1,7,0,ES1,7,1,1,9,1,9,0,ES1,9,0,1
+2425,2024-08-24,Espanol,Sociedad,4364903,RCDE Stadium,5,1,5,0,ES1,5,1,1,6,1,6,0,ES1,6,1,1
+2425,2024-08-24,Getafe,Vallecano,4361556,Coliseum,9,1,9,0,ES1,9,0,1,6,1,6,0,ES1,6,1,1
+2425,2024-08-25,Real Madrid,Valladolid,4361557,Santiago Bernabéu,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,1
+2425,2024-08-25,Leganes,Las Palmas,4361560,Ontime Butarque,8,1,8,0,ES1,8,0,1,9,1,9,0,ES1,9,0,1
+2425,2024-08-25,Alaves,Betis,4361559,Mendizorroza,9,1,9,0,ES1,9,0,1,3,1,3,0,ECLQ,10,1,2
+2425,2024-08-25,Ath Madrid,Girona,4361554,Riyadh Air Metropolitano,6,1,6,0,ES1,6,1,1,10,1,10,0,ES1,10,0,1
+2425,2024-08-26,Villarreal,Celta,4361569,La Cerámica,3,1,3,0,ES1,3,2,2,3,1,3,0,ES1,3,1,2
+2425,2024-08-27,Mallorca,Sevilla,4361566,Mallorca Son Moix,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2425,2024-08-27,Vallecano,Barcelona,4361568,Estadio de Vallecas,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2425,2024-08-28,Ath Bilbao,Valencia,4361563,San Mamés,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2425,2024-08-28,Valladolid,Leganes,4361571,José Zorrilla,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2425,2024-08-28,Ath Madrid,Espanol,4364904,Riyadh Air Metropolitano,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2425,2024-08-28,Sociedad,Alaves,4361570,Reale Arena,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2425,2024-08-29,Girona,Osasuna,4361565,Montilivi,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2425,2024-08-29,Las Palmas,Real Madrid,4361567,Estadio de Gran Canaria,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2425,2024-08-31,Barcelona,Valladolid,4364906,Olímpic Lluís Companys,4,1,4,0,ES1,4,2,3,3,1,3,0,ES1,3,2,3
+2425,2024-08-31,Ath Bilbao,Ath Madrid,4364905,San Mamés,3,1,3,0,ES1,3,2,2,3,1,3,0,ES1,3,2,3
+2425,2024-08-31,Espanol,Vallecano,4364911,RCDE Stadium,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,3
+2425,2024-08-31,Leganes,Mallorca,4364910,Ontime Butarque,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,3
+2425,2024-08-31,Valencia,Villarreal,4364908,Mestalla,3,1,3,0,ES1,3,1,3,5,1,5,0,ES1,5,1,3
+2425,2024-09-01,Alaves,Las Palmas,4364909,Mendizorroza,4,1,4,0,ES1,4,2,2,3,1,3,0,ES1,3,2,2
+2425,2024-09-01,Osasuna,Celta,4364913,El Sadar,3,1,3,0,ES1,3,1,2,6,1,6,0,ES1,6,1,2
+2425,2024-09-01,Sevilla,Girona,4364914,Ramón Sánchez-Pizjuán,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,2,2
+2425,2024-09-01,Getafe,Sociedad,4364907,Coliseum,8,1,8,0,ES1,8,0,1,4,1,4,0,ES1,4,1,3
+2425,2024-09-01,Real Madrid,Betis,4364912,Santiago Bernabéu,3,1,3,0,ES1,3,2,3,3,1,3,0,ECLQ,7,2,3
+2425,2024-09-13,Betis,Leganes,4405320,Benito Villamarín,12,1,12,0,ES1,12,0,1,13,1,13,0,ES1,13,0,1
+2425,2024-09-14,Mallorca,Villarreal,4405322,Mallorca Son Moix,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2425,2024-09-14,Espanol,Alaves,4405328,RCDE Stadium,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2425,2024-09-14,Sevilla,Getafe,4405325,Ramón Sánchez-Pizjuán,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2425,2024-09-14,Sociedad,Real Madrid,4405327,Reale Arena,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2425,2024-09-15,Celta,Valladolid,4405321,Abanca Balaídos,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2425,2024-09-15,Girona,Barcelona,4405324,Montilivi,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2425,2024-09-15,Las Palmas,Ath Bilbao,4405323,Estadio de Gran Canaria,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2425,2024-09-15,Ath Madrid,Valencia,4405319,Riyadh Air Metropolitano,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2425,2024-09-16,Vallecano,Osasuna,4405326,Estadio de Vallecas,16,1,16,0,ES1,16,0,0,15,1,15,0,ES1,15,0,0
+2425,2024-09-17,Mallorca,Sociedad,4405341,Mallorca Son Moix,3,1,3,0,ES1,3,1,1,3,1,3,0,ES1,3,1,1
+2425,2024-09-18,Betis,Getafe,4361564,Benito Villamarín,5,1,5,0,ES1,5,1,1,4,1,4,0,ES1,4,1,1
+2425,2024-09-19,Leganes,Ath Bilbao,4405344,Ontime Butarque,6,1,6,0,ES1,6,1,1,4,1,4,0,ES1,4,1,1
+2425,2024-09-20,Alaves,Sevilla,4405332,Mendizorroza,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2425,2024-09-21,Valladolid,Sociedad,4405336,José Zorrilla,6,1,6,0,ES1,6,1,1,4,1,4,0,ES1,4,2,2
+2425,2024-09-21,Osasuna,Las Palmas,4405337,El Sadar,5,1,5,0,ES1,5,1,1,6,1,6,0,ES1,6,1,1
+2425,2024-09-21,Valencia,Girona,4405335,Mestalla,6,1,6,0,ES1,6,1,1,3,1,3,0,CL,6,2,2
+2425,2024-09-21,Real Madrid,Espanol,4405338,Santiago Bernabéu,4,1,4,0,CL,7,2,2,7,1,7,0,ES1,7,1,1
+2425,2024-09-22,Getafe,Leganes,4405331,Coliseum,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2425,2024-09-22,Ath Bilbao,Celta,4405329,San Mamés,3,1,3,0,ES1,3,2,2,7,1,7,0,ES1,7,1,1
+2425,2024-09-22,Villarreal,Barcelona,4405334,La Cerámica,8,1,8,0,ES1,8,0,1,3,1,3,0,CL,7,2,2
+2425,2024-09-22,Vallecano,Ath Madrid,4405333,Estadio de Vallecas,6,1,6,0,ES1,6,1,1,3,1,3,0,CL,7,2,2
+2425,2024-09-23,Betis,Mallorca,4405330,Benito Villamarín,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2425,2024-09-24,Sevilla,Valladolid,4405342,Ramón Sánchez-Pizjuán,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2425,2024-09-24,Valencia,Osasuna,4405347,Mestalla,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2425,2024-09-24,Real Madrid,Alaves,4405348,Santiago Bernabéu,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,2
+2425,2024-09-25,Girona,Vallecano,4405340,Montilivi,4,1,4,0,ES1,4,2,3,3,1,3,0,ES1,3,1,2
+2425,2024-09-25,Barcelona,Getafe,4405339,Olímpic Lluís Companys,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2425,2024-09-26,Espanol,Villarreal,4405343,RCDE Stadium,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,2
+2425,2024-09-26,Las Palmas,Betis,4405346,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,1,3
+2425,2024-09-26,Celta,Ath Madrid,4405345,Abanca Balaídos,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,2,3
+2425,2024-09-27,Valladolid,Mallorca,4405354,José Zorrilla,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,3
+2425,2024-09-28,Getafe,Alaves,4405356,Coliseum,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,3
+2425,2024-09-28,Vallecano,Leganes,4405357,Estadio de Vallecas,3,1,3,0,ES1,3,2,3,6,1,6,0,ES1,6,1,2
+2425,2024-09-28,Sociedad,Valencia,4405352,Reale Arena,3,1,3,0,EL,7,2,4,4,1,4,0,ES1,4,2,3
+2425,2024-09-28,Osasuna,Barcelona,4405353,El Sadar,4,1,4,0,ES1,4,2,3,3,1,3,0,ES1,3,2,4
+2425,2024-09-29,Celta,Girona,4405351,Abanca Balaídos,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,4
+2425,2024-09-29,Ath Bilbao,Sevilla,4405349,San Mamés,3,1,3,0,EL,7,2,4,5,1,5,0,ES1,5,1,2
+2425,2024-09-29,Betis,Espanol,4405358,Benito Villamarín,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2425,2024-09-29,Ath Madrid,Real Madrid,4405350,Riyadh Air Metropolitano,3,1,3,0,ES1,3,2,4,5,1,5,0,ES1,5,1,3
+2425,2024-09-30,Villarreal,Las Palmas,4405355,La Cerámica,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2425,2024-10-04,Leganes,Valencia,4405362,Ontime Butarque,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,3
+2425,2024-10-05,Espanol,Mallorca,4405363,RCDE Stadium,6,1,6,0,ES1,6,1,3,8,1,8,0,ES1,8,0,2
+2425,2024-10-05,Getafe,Osasuna,4405359,Coliseum,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,3
+2425,2024-10-05,Las Palmas,Celta,4405367,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,3
+2425,2024-10-05,Valladolid,Vallecano,4405368,José Zorrilla,8,1,8,0,ES1,8,0,3,7,1,7,0,ES1,7,1,3
+2425,2024-10-05,Real Madrid,Villarreal,4405360,Santiago Bernabéu,3,1,3,0,CL,6,2,4,5,1,5,0,ES1,5,1,3
+2425,2024-10-06,Girona,Ath Bilbao,4405364,Montilivi,4,1,4,0,CL,7,2,3,3,1,3,0,EL,7,2,4
+2425,2024-10-06,Alaves,Barcelona,4405361,Mendizorroza,8,1,8,0,ES1,8,0,2,5,1,5,0,CL,8,1,4
+2425,2024-10-06,Sevilla,Betis,4405366,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,2,3,1,3,0,UCOL,7,2,4
+2425,2024-10-06,Sociedad,Ath Madrid,4405365,Reale Arena,3,1,3,0,EL,8,1,3,4,1,4,0,CL,7,2,4
+2425,2024-10-18,Alaves,Valladolid,4405374,Mendizorroza,12,1,12,0,ES1,12,0,1,13,1,13,0,ES1,13,0,1
+2425,2024-10-19,Ath Bilbao,Espanol,4405378,San Mamés,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2425,2024-10-19,Osasuna,Betis,4405375,El Sadar,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2425,2024-10-19,Girona,Sociedad,4405372,Montilivi,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2425,2024-10-19,Celta,Real Madrid,4405371,Abanca Balaídos,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2425,2024-10-20,Mallorca,Vallecano,4405373,Mallorca Son Moix,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2425,2024-10-20,Ath Madrid,Leganes,4405369,Riyadh Air Metropolitano,14,1,14,0,ES1,14,0,1,16,1,16,0,ES1,16,0,0
+2425,2024-10-20,Villarreal,Getafe,4405376,La Cerámica,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2425,2024-10-20,Barcelona,Sevilla,4405370,Olímpic Lluís Companys,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2425,2024-10-21,Valencia,Las Palmas,4405377,Mestalla,17,1,17,0,ES1,17,0,0,16,1,16,0,ES1,16,0,0
+2425,2024-10-25,Espanol,Sevilla,4407515,RCDE Stadium,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2425,2024-10-26,Valladolid,Villarreal,4407522,José Zorrilla,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,1
+2425,2024-10-26,Vallecano,Alaves,4407523,Estadio de Vallecas,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,1
+2425,2024-10-26,Las Palmas,Girona,4407520,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,1,4,1,4,0,CL,7,2,2
+2425,2024-10-26,Real Madrid,Barcelona,4407518,Santiago Bernabéu,4,1,4,0,CL,7,2,2,3,1,3,0,CL,6,2,2
+2425,2024-10-27,Leganes,Celta,4407519,Ontime Butarque,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2425,2024-10-27,Getafe,Valencia,4407514,Coliseum,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2425,2024-10-27,Betis,Ath Madrid,4407517,Benito Villamarín,3,1,3,0,UCOL,8,1,2,4,1,4,0,CL,7,2,2
+2425,2024-10-27,Sociedad,Osasuna,4407521,Reale Arena,3,1,3,0,EL,8,1,2,8,1,8,0,ES1,8,0,1
+2425,2024-10-28,Mallorca,Ath Bilbao,4407516,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,4,1,4,0,EL,9,1,2
+2425,2024-11-01,Alaves,Mallorca,4407699,Mendizorroza,3,1,3,0,CDR,6,2,3,4,1,4,0,ES1,4,1,2
+2425,2024-11-02,Osasuna,Valladolid,4407698,El Sadar,6,1,6,0,ES1,6,1,2,4,1,4,0,CDR,7,2,2
+2425,2024-11-02,Girona,Leganes,4407697,Montilivi,3,1,3,0,CDR,7,2,4,3,1,3,0,CDR,6,2,3
+2425,2024-11-03,Ath Madrid,Las Palmas,4407695,Riyadh Air Metropolitano,3,1,3,0,CDR,7,2,4,3,1,3,0,CDR,8,1,3
+2425,2024-11-03,Barcelona,Espanol,4407703,Olímpic Lluís Companys,8,1,8,0,ES1,8,0,3,3,1,3,0,CDR,9,1,2
+2425,2024-11-03,Sevilla,Sociedad,4407702,Ramón Sánchez-Pizjuán,4,1,4,0,CDR,9,1,3,7,1,7,0,ES1,7,1,2
+2425,2024-11-03,Ath Bilbao,Betis,4407694,San Mamés,6,1,6,0,ES1,6,1,2,3,1,3,0,CDR,7,2,3
+2425,2024-11-04,Celta,Getafe,4407696,Abanca Balaídos,5,1,5,0,CDR,8,1,2,8,1,8,0,ES1,8,0,1
+2425,2024-11-08,Vallecano,Las Palmas,4407672,Estadio de Vallecas,10,1,10,0,CDR,13,0,2,5,1,5,0,ES1,5,1,3
+2425,2024-11-09,Real Madrid,Osasuna,4407671,Santiago Bernabéu,4,1,4,0,CL,14,1,2,4,1,4,0,CDR,7,2,3
+2425,2024-11-09,Villarreal,Alaves,4407673,La Cerámica,11,1,11,0,CDR,14,0,2,8,1,8,0,ES1,8,0,3
+2425,2024-11-09,Leganes,Sevilla,4407666,Ontime Butarque,7,1,7,0,ES1,7,1,3,6,1,6,0,ES1,6,1,2
+2425,2024-11-10,Betis,Celta,4407664,Benito Villamarín,3,1,3,0,UCOL,7,2,4,6,1,6,0,ES1,6,1,3
+2425,2024-11-10,Mallorca,Ath Madrid,4407669,Mallorca Son Moix,9,1,9,0,ES1,9,0,2,4,1,4,0,CL,7,2,4
+2425,2024-11-10,Getafe,Girona,4407665,Coliseum,6,1,6,0,ES1,6,1,2,5,1,5,0,CL,8,1,3
+2425,2024-11-10,Valladolid,Ath Bilbao,4407668,José Zorrilla,8,1,8,0,ES1,8,0,2,3,1,3,0,EL,7,2,3
+2425,2024-11-10,Sociedad,Barcelona,4407670,Reale Arena,3,1,3,0,EL,7,2,3,4,1,4,0,CL,7,2,2
+2425,2024-11-22,Getafe,Valladolid,4407645,Coliseum,12,1,12,0,ES1,12,0,1,12,1,12,0,ES1,12,0,1
+2425,2024-11-23,Valencia,Betis,4407650,Mestalla,27,1,27,0,ES1,27,0,0,13,1,13,0,ES1,13,0,1
+2425,2024-11-23,Ath Madrid,Alaves,4407652,Riyadh Air Metropolitano,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2425,2024-11-23,Girona,Espanol,4407653,Montilivi,13,1,13,0,ES1,13,0,1,20,1,20,0,ES1,20,0,0
+2425,2024-11-23,Las Palmas,Mallorca,4407647,Estadio de Gran Canaria,15,1,15,0,ES1,15,0,0,13,1,13,0,ES1,13,0,1
+2425,2024-11-23,Celta,Barcelona,4407649,Abanca Balaídos,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2425,2024-11-24,Osasuna,Villarreal,4407646,El Sadar,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2425,2024-11-24,Sevilla,Vallecano,4407651,Ramón Sánchez-Pizjuán,15,1,15,0,ES1,15,0,0,16,1,16,0,ES1,16,0,0
+2425,2024-11-24,Leganes,Real Madrid,4407648,Ontime Butarque,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2425,2024-11-24,Ath Bilbao,Sociedad,4407644,San Mamés,14,1,14,0,ES1,14,0,1,3,1,3,0,CDR,14,1,2
+2425,2024-11-29,Mallorca,Valencia,4407655,Mallorca Son Moix,6,1,6,0,ES1,6,1,1,3,1,3,0,CDR,6,2,2
+2425,2024-11-30,Barcelona,Las Palmas,4407654,Olímpic Lluís Companys,4,1,4,0,CL,7,2,2,7,1,7,0,ES1,7,1,1
+2425,2024-11-30,Alaves,Leganes,4407656,Mendizorroza,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2425,2024-11-30,Espanol,Celta,4407657,RCDE Stadium,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2425,2024-11-30,Valladolid,Ath Madrid,4407659,José Zorrilla,8,1,8,0,ES1,8,0,1,4,1,4,0,CL,7,2,2
+2425,2024-12-01,Villarreal,Girona,4407662,La Cerámica,7,1,7,0,ES1,7,1,1,4,1,4,0,CL,8,1,2
+2425,2024-12-01,Real Madrid,Getafe,4407661,Santiago Bernabéu,4,1,4,0,CL,7,2,2,5,1,5,0,CDR,9,1,2
+2425,2024-12-01,Vallecano,Ath Bilbao,4407658,Estadio de Vallecas,7,1,7,0,ES1,7,1,1,3,1,3,0,EL,7,2,2
+2425,2024-12-01,Sociedad,Betis,4407660,Reale Arena,3,1,3,0,EL,7,2,3,3,1,3,0,UCOL,8,1,2
+2425,2024-12-02,Sevilla,Osasuna,4407663,Ramón Sánchez-Pizjuán,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,1
+2425,2024-12-03,Mallorca,Barcelona,4407720,Mallorca Son Moix,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,3
+2425,2024-12-04,Ath Bilbao,Real Madrid,4407714,San Mamés,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2425,2024-12-06,Celta,Mallorca,4407686,Abanca Balaídos,3,1,3,0,CDR,6,2,3,3,1,3,0,ES1,3,2,3
+2425,2024-12-07,Las Palmas,Valladolid,4407688,Estadio de Gran Canaria,4,1,4,0,CDR,7,2,3,4,1,4,0,CDR,7,2,2
+2425,2024-12-07,Betis,Barcelona,4407690,Benito Villamarín,3,1,3,0,CDR,6,2,4,4,1,4,0,ES1,4,2,4
+2425,2024-12-07,Valencia,Vallecano,4407691,Mestalla,3,1,3,0,CDR,8,1,4,3,1,3,0,CDR,6,2,3
+2425,2024-12-07,Girona,Real Madrid,4407687,Montilivi,3,1,3,0,CDR,6,2,4,3,1,3,0,ES1,3,2,4
+2425,2024-12-08,Leganes,Sociedad,4407689,Ontime Butarque,4,1,4,0,CDR,8,1,3,3,1,3,0,CDR,7,2,4
+2425,2024-12-08,Ath Bilbao,Villarreal,4407684,San Mamés,4,1,4,0,ES1,4,2,4,4,1,4,0,CDR,7,2,3
+2425,2024-12-08,Osasuna,Alaves,4407692,El Sadar,3,1,3,0,CDR,6,2,3,3,1,3,0,CDR,8,1,2
+2425,2024-12-08,Ath Madrid,Sevilla,4407685,Riyadh Air Metropolitano,3,1,3,0,CDR,8,1,3,3,1,3,0,CDR,6,2,3
+2425,2024-12-09,Getafe,Espanol,4407693,Coliseum,4,1,4,0,CDR,8,1,3,6,1,6,0,CDR,9,1,2
+2425,2024-12-13,Valladolid,Valencia,4407712,José Zorrilla,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2425,2024-12-14,Espanol,Osasuna,4407708,RCDE Stadium,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,3
+2425,2024-12-14,Mallorca,Girona,4407711,Mallorca Son Moix,8,1,8,0,ES1,8,0,2,4,1,4,0,CL,7,2,4
+2425,2024-12-14,Sevilla,Celta,4407710,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,3,8,1,8,0,ES1,8,0,3
+2425,2024-12-14,Vallecano,Real Madrid,4407706,Estadio de Vallecas,7,1,7,0,ES1,7,1,3,4,1,4,0,CL,7,2,4
+2425,2024-12-15,Ath Madrid,Getafe,4407704,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,3,6,1,6,0,ES1,6,1,3
+2425,2024-12-15,Alaves,Ath Bilbao,4407707,Mendizorroza,7,1,7,0,ES1,7,1,2,4,1,4,0,EL,7,2,4
+2425,2024-12-15,Sociedad,Las Palmas,4407713,Reale Arena,3,1,3,0,EL,7,2,4,8,1,8,0,ES1,8,0,2
+2425,2024-12-15,Villarreal,Betis,4407709,La Cerámica,7,1,7,0,ES1,7,1,3,3,1,3,0,UCOL,8,1,4
+2425,2024-12-15,Barcelona,Leganes,4407705,Olímpic Lluís Companys,4,1,4,0,CL,8,1,3,7,1,7,0,ES1,7,1,2
+2425,2024-12-18,Espanol,Valencia,4407667,RCDE Stadium,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,3
+2425,2024-12-18,Villarreal,Vallecano,4407700,La Cerámica,3,1,3,0,ES1,3,1,3,4,1,4,0,ES1,4,1,3
+2425,2024-12-20,Girona,Valladolid,4407677,Montilivi,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,2
+2425,2024-12-21,Getafe,Mallorca,4407676,Coliseum,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,1
+2425,2024-12-21,Celta,Sociedad,4407675,Abanca Balaídos,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,3
+2425,2024-12-21,Osasuna,Ath Bilbao,4407680,El Sadar,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,3
+2425,2024-12-21,Barcelona,Ath Madrid,4407681,Olímpic Lluís Companys,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2425,2024-12-22,Valencia,Alaves,4407682,Mestalla,4,1,4,0,ES1,4,1,2,7,1,7,0,ES1,7,1,2
+2425,2024-12-22,Real Madrid,Sevilla,4407678,Santiago Bernabéu,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,2
+2425,2024-12-22,Las Palmas,Espanol,4407683,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,1,4,1,4,0,ES1,4,1,3
+2425,2024-12-22,Leganes,Villarreal,4407679,Ontime Butarque,7,1,7,0,ES1,7,1,2,4,1,4,0,ES1,4,2,3
+2425,2024-12-22,Betis,Vallecano,4407674,Benito Villamarín,3,1,3,0,UCOL,7,2,3,4,1,4,0,ES1,4,1,2
+2425,2025-01-03,Valencia,Real Madrid,4407701,Mestalla,12,1,12,0,ES1,12,0,1,12,1,12,0,ES1,12,0,1
+2425,2025-01-10,Vallecano,Celta,4407722,Estadio de Vallecas,7,1,7,0,CDR,19,1,1,5,1,5,0,CDR,20,1,1
+2425,2025-01-11,Alaves,Girona,4407718,Mendizorroza,20,1,20,0,ES1,20,0,0,22,1,22,0,ES1,22,0,0
+2425,2025-01-11,Valladolid,Betis,4407721,José Zorrilla,6,1,6,0,CDR,22,1,1,7,1,7,0,CDR,20,1,1
+2425,2025-01-11,Espanol,Leganes,4407719,RCDE Stadium,20,1,20,0,ES1,20,0,0,6,1,6,0,CDR,20,1,1
+2425,2025-01-11,Sevilla,Valencia,4407717,Ramón Sánchez-Pizjuán,7,1,7,0,CDR,20,1,1,4,1,4,0,CDR,8,1,2
+2425,2025-01-12,Las Palmas,Getafe,4407723,Estadio de Gran Canaria,7,1,7,0,CDR,21,1,1,9,1,9,0,CDR,22,0,1
+2425,2025-01-12,Ath Madrid,Osasuna,4407715,Riyadh Air Metropolitano,8,1,8,0,CDR,22,0,1,8,1,8,0,CDR,22,0,1
+2425,2025-01-13,Sociedad,Villarreal,4407716,Reale Arena,8,1,8,0,CDR,23,0,1,22,1,22,0,ES1,22,0,0
+2425,2025-01-17,Espanol,Valladolid,4407726,RCDE Stadium,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,2
+2425,2025-01-18,Girona,Sevilla,4407724,Montilivi,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2425,2025-01-18,Leganes,Ath Madrid,4407728,Ontime Butarque,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,6,2,3
+2425,2025-01-18,Betis,Alaves,4407733,Benito Villamarín,3,1,3,0,CDR,7,2,3,7,1,7,0,ES1,7,1,1
+2425,2025-01-18,Getafe,Barcelona,4407729,Coliseum,3,1,3,0,CDR,6,2,2,3,1,3,0,CDR,28,2,4
+2425,2025-01-19,Celta,Ath Bilbao,4407727,Abanca Balaídos,3,1,3,0,CDR,9,1,3,3,1,3,0,CDR,29,1,2
+2425,2025-01-19,Real Madrid,Las Palmas,4407732,Santiago Bernabéu,3,1,3,0,CDR,16,2,4,7,1,7,0,ES1,7,1,2
+2425,2025-01-19,Osasuna,Vallecano,4407725,El Sadar,3,1,3,0,CDR,7,2,2,3,1,3,0,CDR,9,1,2
+2425,2025-01-19,Valencia,Sociedad,4407731,Mestalla,5,1,5,0,CDR,8,1,3,3,1,3,0,CDR,6,2,3
+2425,2025-01-20,Villarreal,Mallorca,4407730,La Cerámica,7,1,7,0,ES1,7,1,1,11,1,11,0,SUC,30,0,1
+2425,2025-01-24,Las Palmas,Osasuna,4407747,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,3
+2425,2025-01-25,Mallorca,Betis,4407749,Mallorca Son Moix,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,3
+2425,2025-01-25,Ath Madrid,Villarreal,4407745,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,4,5,1,5,0,ES1,5,1,2
+2425,2025-01-25,Sevilla,Espanol,4407753,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2425,2025-01-25,Valladolid,Real Madrid,4407752,José Zorrilla,8,1,8,0,ES1,8,0,2,3,1,3,0,CL,6,2,4
+2425,2025-01-26,Vallecano,Girona,4407751,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,4,1,4,0,CL,8,1,2
+2425,2025-01-26,Sociedad,Getafe,4407750,Reale Arena,3,1,3,0,EL,7,2,4,8,1,8,0,ES1,8,0,3
+2425,2025-01-26,Ath Bilbao,Leganes,4407744,San Mamés,4,1,4,0,EL,7,2,3,8,1,8,0,ES1,8,0,2
+2425,2025-01-26,Barcelona,Valencia,4407746,Olímpic Lluís Companys,5,1,5,0,CL,8,1,4,7,1,7,0,ES1,7,1,2
+2425,2025-01-27,Alaves,Celta,4407748,Mendizorroza,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,2
+2425,2025-01-31,Leganes,Vallecano,4407779,Ontime Butarque,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,2
+2425,2025-02-01,Getafe,Sevilla,4407775,Coliseum,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2425,2025-02-01,Villarreal,Valladolid,4407778,La Cerámica,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2425,2025-02-01,Ath Madrid,Mallorca,4407774,Riyadh Air Metropolitano,3,1,3,0,CL,7,2,4,7,1,7,0,ES1,7,1,2
+2425,2025-02-01,Espanol,Real Madrid,4407780,RCDE Stadium,7,1,7,0,ES1,7,1,1,3,1,3,0,CL,7,2,4
+2425,2025-02-02,Barcelona,Alaves,4407783,Olímpic Lluís Companys,4,1,4,0,CL,7,2,3,6,1,6,0,ES1,6,1,1
+2425,2025-02-02,Valencia,Celta,4407782,Mestalla,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-02-02,Osasuna,Sociedad,4407777,El Sadar,9,1,9,0,ES1,9,0,2,3,1,3,0,EL,7,2,4
+2425,2025-02-02,Betis,Ath Bilbao,4407781,Benito Villamarín,8,1,8,0,ES1,8,0,1,3,1,3,0,EL,7,2,4
+2425,2025-02-03,Girona,Las Palmas,4407776,Montilivi,5,1,5,0,CL,8,1,3,10,1,10,0,ES1,10,0,1
+2425,2025-02-07,Vallecano,Valladolid,4407766,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-02-08,Celta,Betis,4407771,Abanca Balaídos,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-02-08,Ath Bilbao,Girona,4407764,San Mamés,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,3
+2425,2025-02-08,Las Palmas,Villarreal,4407767,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,2
+2425,2025-02-08,Real Madrid,Ath Madrid,4407769,Santiago Bernabéu,3,1,3,0,CDR,7,2,4,4,1,4,0,CDR,7,2,4
+2425,2025-02-09,Alaves,Getafe,4407768,Mendizorroza,7,1,7,0,ES1,7,1,2,5,1,5,0,CDR,8,1,3
+2425,2025-02-09,Valencia,Leganes,4407772,Mestalla,3,1,3,0,CDR,7,2,3,4,1,4,0,CDR,9,1,3
+2425,2025-02-09,Sociedad,Espanol,4407773,Reale Arena,3,1,3,0,CDR,7,2,4,8,1,8,0,ES1,8,0,1
+2425,2025-02-09,Sevilla,Barcelona,4407770,Ramón Sánchez-Pizjuán,8,1,8,0,ES1,8,0,1,3,1,3,0,CDR,7,2,4
+2425,2025-02-10,Mallorca,Osasuna,4407765,Mallorca Son Moix,9,1,9,0,ES1,9,0,1,4,1,4,0,CDR,8,1,2
+2425,2025-02-14,Girona,Getafe,4407759,Montilivi,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,3
+2425,2025-02-15,Leganes,Alaves,4407763,Ontime Butarque,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-02-15,Osasuna,Real Madrid,4407757,El Sadar,5,1,5,0,ES1,5,1,3,4,1,4,0,CL,7,2,4
+2425,2025-02-15,Ath Madrid,Celta,4407754,Riyadh Air Metropolitano,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,2
+2425,2025-02-15,Villarreal,Valencia,4407761,La Cerámica,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,3
+2425,2025-02-16,Espanol,Ath Bilbao,4407758,RCDE Stadium,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,2
+2425,2025-02-16,Valladolid,Sevilla,4407760,José Zorrilla,9,1,9,0,ES1,9,0,1,7,1,7,0,ES1,7,1,1
+2425,2025-02-16,Mallorca,Las Palmas,4407762,Mallorca Son Moix,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,2
+2425,2025-02-16,Betis,Sociedad,4407756,Benito Villamarín,3,1,3,0,UCOL,8,1,3,3,1,3,0,EL,7,2,4
+2425,2025-02-17,Barcelona,Vallecano,4407755,Olímpic Lluís Companys,8,1,8,0,ES1,8,0,2,10,1,10,0,ES1,10,0,1
+2425,2025-02-21,Celta,Osasuna,4407535,Abanca Balaídos,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-02-22,Alaves,Espanol,4407537,Mendizorroza,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-02-22,Vallecano,Villarreal,4407536,Estadio de Vallecas,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,2
+2425,2025-02-22,Valencia,Ath Madrid,4407538,Mestalla,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2425,2025-02-22,Las Palmas,Barcelona,4407539,Estadio de Gran Canaria,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2425,2025-02-23,Ath Bilbao,Valladolid,4407534,San Mamés,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2425,2025-02-23,Real Madrid,Girona,4407541,Santiago Bernabéu,4,1,4,0,CL,8,1,3,9,1,9,0,ES1,9,0,1
+2425,2025-02-23,Getafe,Betis,4407540,Coliseum,9,1,9,0,ES1,9,0,2,3,1,3,0,UCOL,7,2,3
+2425,2025-02-23,Sociedad,Leganes,4407543,Reale Arena,3,1,3,0,EL,7,2,4,8,1,8,0,ES1,8,0,2
+2425,2025-02-24,Sevilla,Mallorca,4407542,Ramón Sánchez-Pizjuán,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,2
+2425,2025-02-28,Valladolid,Las Palmas,4407741,José Zorrilla,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-03-01,Girona,Celta,4407739,Montilivi,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,2
+2425,2025-03-01,Vallecano,Sevilla,4407737,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2425,2025-03-01,Betis,Real Madrid,4407735,Benito Villamarín,6,1,6,0,ES1,6,1,3,3,1,3,0,CDR,6,2,4
+2425,2025-03-01,Ath Madrid,Ath Bilbao,4407738,Riyadh Air Metropolitano,4,1,4,0,CDR,7,2,3,6,1,6,0,ES1,6,1,2
+2425,2025-03-02,Leganes,Getafe,4407740,Ontime Butarque,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2425,2025-03-02,Barcelona,Sociedad,4407734,Olímpic Lluís Companys,5,1,5,0,CDR,8,1,3,4,1,4,0,CDR,7,2,4
+2425,2025-03-02,Mallorca,Alaves,4407742,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,8,1,8,0,ES1,8,0,1
+2425,2025-03-02,Osasuna,Valencia,4407736,El Sadar,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2425,2025-03-08,Celta,Leganes,4407787,Abanca Balaídos,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,2
+2425,2025-03-08,Alaves,Villarreal,4407790,Mendizorroza,6,1,6,0,ES1,6,1,2,14,1,14,0,ES1,14,0,1
+2425,2025-03-08,Valencia,Valladolid,4407789,Mestalla,6,1,6,0,ES1,6,1,2,8,1,8,0,ES1,8,0,2
+2425,2025-03-09,Getafe,Ath Madrid,4407792,Coliseum,7,1,7,0,ES1,7,1,2,5,1,5,0,CL,8,1,3
+2425,2025-03-09,Real Madrid,Vallecano,4407793,Santiago Bernabéu,5,1,5,0,CL,8,1,4,8,1,8,0,ES1,8,0,1
+2425,2025-03-09,Ath Bilbao,Mallorca,4407784,San Mamés,3,1,3,0,EL,8,1,3,7,1,7,0,ES1,7,1,2
+2425,2025-03-09,Betis,Las Palmas,4407786,Benito Villamarín,3,1,3,0,UCOL,8,1,3,9,1,9,0,ES1,9,0,1
+2425,2025-03-09,Sociedad,Sevilla,4407788,Reale Arena,3,1,3,0,EL,7,2,4,8,1,8,0,ES1,8,0,2
+2425,2025-03-10,Espanol,Girona,4407791,RCDE Stadium,16,1,16,0,ES1,16,0,0,9,1,9,0,ES1,9,0,1
+2425,2025-03-14,Las Palmas,Alaves,4407532,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-03-15,Valladolid,Celta,4407529,José Zorrilla,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2425,2025-03-15,Mallorca,Espanol,4407533,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,1
+2425,2025-03-15,Villarreal,Real Madrid,4407531,La Cerámica,7,1,7,0,ES1,7,1,1,3,1,3,0,CL,6,2,4
+2425,2025-03-15,Girona,Valencia,4407525,Montilivi,5,1,5,0,ES1,5,1,2,7,1,7,0,ES1,7,1,2
+2425,2025-03-16,Leganes,Betis,4407528,Ontime Butarque,8,1,8,0,ES1,8,0,2,3,1,3,0,UCOL,7,2,3
+2425,2025-03-16,Sevilla,Ath Bilbao,4407527,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,1,3,1,3,0,EL,7,2,3
+2425,2025-03-16,Osasuna,Getafe,4407530,El Sadar,14,1,14,0,ES1,14,0,1,7,1,7,0,ES1,7,1,2
+2425,2025-03-16,Vallecano,Sociedad,4407526,Estadio de Vallecas,7,1,7,0,ES1,7,1,1,3,1,3,0,EL,7,2,4
+2425,2025-03-16,Ath Madrid,Barcelona,4407524,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,3,5,1,5,0,CL,14,1,3
+2425,2025-03-27,Barcelona,Osasuna,4407785,Olímpic Lluís Companys,11,1,11,0,ES1,11,0,1,11,1,11,0,ES1,11,0,1
+2425,2025-03-29,Sociedad,Valladolid,4407559,Reale Arena,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2425,2025-03-29,Espanol,Ath Madrid,4407561,RCDE Stadium,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2425,2025-03-29,Alaves,Vallecano,4407560,Mendizorroza,15,1,15,0,ES1,15,0,0,13,1,13,0,ES1,13,0,1
+2425,2025-03-29,Real Madrid,Leganes,4407563,Santiago Bernabéu,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2425,2025-03-30,Getafe,Villarreal,4407558,Coliseum,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2425,2025-03-30,Barcelona,Girona,4407555,Olímpic Lluís Companys,3,1,3,0,ES1,3,1,2,15,1,15,0,ES1,15,0,0
+2425,2025-03-30,Ath Bilbao,Osasuna,4407554,San Mamés,14,1,14,0,ES1,14,0,1,3,1,3,0,ES1,3,1,2
+2425,2025-03-30,Valencia,Mallorca,4407562,Mestalla,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2425,2025-03-30,Betis,Sevilla,4407556,Benito Villamarín,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2425,2025-03-31,Celta,Las Palmas,4407557,Abanca Balaídos,16,1,16,0,ES1,16,0,0,17,1,17,0,ES1,17,0,0
+2425,2025-04-04,Vallecano,Espanol,4407553,Estadio de Vallecas,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2425,2025-04-05,Girona,Alaves,4407552,Montilivi,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2425,2025-04-05,Real Madrid,Valencia,4407545,Santiago Bernabéu,4,1,4,0,CDR,7,2,2,6,1,6,0,ES1,6,1,1
+2425,2025-04-05,Mallorca,Celta,4407550,Mallorca Son Moix,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2425,2025-04-05,Barcelona,Betis,4407544,Olímpic Lluís Companys,3,1,3,0,CDR,6,2,3,6,1,6,0,ES1,6,1,1
+2425,2025-04-06,Las Palmas,Sociedad,4407546,Estadio de Gran Canaria,6,1,6,0,ES1,6,1,1,5,1,5,0,CDR,8,1,2
+2425,2025-04-06,Sevilla,Ath Madrid,4407549,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,1,4,1,4,0,CDR,8,1,2
+2425,2025-04-06,Valladolid,Getafe,4407551,José Zorrilla,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2425,2025-04-06,Villarreal,Ath Bilbao,4407548,La Cerámica,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2425,2025-04-07,Leganes,Osasuna,4407547,Ontime Butarque,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,2
+2425,2025-04-11,Valencia,Sevilla,4407632,Mestalla,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2425,2025-04-12,Sociedad,Mallorca,4407631,Reale Arena,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,2
+2425,2025-04-12,Getafe,Las Palmas,4407627,Coliseum,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-04-12,Celta,Espanol,4407633,Abanca Balaídos,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2425,2025-04-12,Leganes,Barcelona,4407629,Ontime Butarque,5,1,5,0,ES1,5,1,2,3,1,3,0,CL,7,2,4
+2425,2025-04-13,Osasuna,Girona,4407630,El Sadar,6,1,6,0,ES1,6,1,2,8,1,8,0,ES1,8,0,2
+2425,2025-04-13,Alaves,Real Madrid,4407628,Mendizorroza,8,1,8,0,ES1,8,0,1,5,1,5,0,CL,8,1,3
+2425,2025-04-13,Betis,Villarreal,4407626,Benito Villamarín,3,1,3,0,UCOL,8,1,3,7,1,7,0,ES1,7,1,2
+2425,2025-04-13,Ath Bilbao,Vallecano,4407624,San Mamés,3,1,3,0,EL,7,2,3,9,1,9,0,ES1,9,0,1
+2425,2025-04-14,Ath Madrid,Valladolid,4407625,Riyadh Air Metropolitano,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,1
+2425,2025-04-18,Espanol,Getafe,4407636,RCDE Stadium,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2425,2025-04-19,Vallecano,Valencia,4407635,Estadio de Vallecas,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,2
+2425,2025-04-19,Barcelona,Celta,4407634,Olímpic Lluís Companys,4,1,4,0,CL,7,2,4,7,1,7,0,ES1,7,1,2
+2425,2025-04-19,Mallorca,Leganes,4407643,Mallorca Son Moix,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2425,2025-04-19,Las Palmas,Ath Madrid,4407638,Estadio de Gran Canaria,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2425,2025-04-20,Valladolid,Osasuna,4407640,José Zorrilla,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2425,2025-04-20,Villarreal,Sociedad,4407641,La Cerámica,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2425,2025-04-20,Sevilla,Alaves,4407642,Ramón Sánchez-Pizjuán,9,1,9,0,ES1,9,0,2,7,1,7,0,ES1,7,1,1
+2425,2025-04-20,Real Madrid,Ath Bilbao,4407637,Santiago Bernabéu,4,1,4,0,CL,7,2,3,3,1,3,0,EL,7,2,4
+2425,2025-04-21,Girona,Betis,4407639,Montilivi,8,1,8,0,ES1,8,0,1,4,1,4,0,UCOL,8,1,3
+2425,2025-04-22,Valencia,Espanol,4407623,Mestalla,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2425,2025-04-22,Barcelona,Mallorca,4407616,Olímpic Lluís Companys,3,1,3,0,ES1,3,2,4,3,1,3,0,ES1,3,1,2
+2425,2025-04-23,Ath Bilbao,Las Palmas,4407614,San Mamés,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,2
+2425,2025-04-23,Celta,Villarreal,4407618,Abanca Balaídos,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2425,2025-04-23,Alaves,Sociedad,4407621,Mendizorroza,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2425,2025-04-23,Getafe,Real Madrid,4407619,Coliseum,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,2,3
+2425,2025-04-24,Leganes,Girona,4407622,Ontime Butarque,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,1,2
+2425,2025-04-24,Osasuna,Sevilla,4407620,El Sadar,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2425,2025-04-24,Ath Madrid,Vallecano,4407615,Riyadh Air Metropolitano,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,2
+2425,2025-04-24,Betis,Valladolid,4407617,Benito Villamarín,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,2
+2425,2025-04-27,Villarreal,Espanol,4407743,La Cerámica,4,1,4,0,ES1,4,2,3,5,1,5,0,ES1,5,1,2
+2425,2025-05-02,Vallecano,Getafe,4407611,Estadio de Vallecas,8,1,8,0,ES1,8,0,2,9,1,9,0,ES1,9,0,2
+2425,2025-05-03,Alaves,Ath Madrid,4407606,Mendizorroza,10,1,10,0,ES1,10,0,2,9,1,9,0,ES1,9,0,2
+2425,2025-05-03,Villarreal,Osasuna,4407612,La Cerámica,6,1,6,0,ES1,6,1,3,9,1,9,0,ES1,9,0,2
+2425,2025-05-03,Las Palmas,Valencia,4407605,Estadio de Gran Canaria,10,1,10,0,ES1,10,0,2,11,1,11,0,ES1,11,0,2
+2425,2025-05-03,Valladolid,Barcelona,4407609,José Zorrilla,9,1,9,0,ES1,9,0,2,3,1,3,0,CL,11,2,4
+2425,2025-05-04,Real Madrid,Celta,4407610,Santiago Bernabéu,8,1,8,0,CDR,11,0,3,11,1,11,0,ES1,11,0,1
+2425,2025-05-04,Sevilla,Leganes,4407613,Ramón Sánchez-Pizjuán,10,1,10,0,ES1,10,0,2,10,1,10,0,ES1,10,0,1
+2425,2025-05-04,Espanol,Betis,4407607,RCDE Stadium,7,1,7,0,ES1,7,1,2,3,1,3,0,UCOL,10,1,3
+2425,2025-05-04,Sociedad,Ath Bilbao,4407608,Reale Arena,11,1,11,0,ES1,11,0,2,3,1,3,0,EL,11,1,3
+2425,2025-05-05,Girona,Mallorca,4407604,Montilivi,11,1,11,0,ES1,11,0,2,13,1,13,0,ES1,13,0,1
+2425,2025-05-09,Las Palmas,Vallecano,4407600,Estadio de Gran Canaria,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2425,2025-05-10,Valencia,Getafe,4407601,Mestalla,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2425,2025-05-10,Celta,Sevilla,4407597,Abanca Balaídos,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2425,2025-05-10,Girona,Villarreal,4407598,Montilivi,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,2
+2425,2025-05-10,Mallorca,Valladolid,4407599,Mallorca Son Moix,5,1,5,0,ES1,5,1,1,7,1,7,0,ES1,7,1,1
+2425,2025-05-10,Ath Madrid,Sociedad,4407594,Riyadh Air Metropolitano,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2425,2025-05-11,Leganes,Espanol,4407603,Ontime Butarque,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,2
+2425,2025-05-11,Barcelona,Real Madrid,4407595,Olímpic Lluís Companys,5,1,5,0,CL,8,1,3,7,1,7,0,ES1,7,1,1
+2425,2025-05-11,Ath Bilbao,Alaves,4407602,San Mamés,3,1,3,0,EL,7,2,3,8,1,8,0,ES1,8,0,1
+2425,2025-05-11,Betis,Osasuna,4407596,Benito Villamarín,3,1,3,0,UCOL,7,2,3,8,1,8,0,ES1,8,0,1
+2425,2025-05-13,Valladolid,Girona,4407580,José Zorrilla,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2425,2025-05-13,Sociedad,Celta,4407579,Reale Arena,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2425,2025-05-13,Sevilla,Las Palmas,4407582,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2425,2025-05-14,Alaves,Valencia,4407574,Mendizorroza,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2425,2025-05-14,Villarreal,Leganes,4407583,La Cerámica,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2425,2025-05-14,Real Madrid,Mallorca,4407581,Santiago Bernabéu,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2425,2025-05-15,Vallecano,Betis,4407578,Estadio de Vallecas,6,1,6,0,ES1,6,1,2,4,1,4,0,ES1,4,2,4
+2425,2025-05-15,Osasuna,Ath Madrid,4407577,El Sadar,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2425,2025-05-15,Espanol,Barcelona,4407575,RCDE Stadium,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,3
+2425,2025-05-15,Getafe,Ath Bilbao,4407576,Coliseum,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,4
+2425,2025-05-18,Ath Madrid,Betis,4407584,Riyadh Air Metropolitano,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,4
+2425,2025-05-18,Barcelona,Villarreal,4407585,Olímpic Lluís Companys,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,2
+2425,2025-05-18,Celta,Vallecano,4407586,Abanca Balaídos,5,1,5,0,ES1,5,1,3,3,1,3,0,ES1,3,1,2
+2425,2025-05-18,Las Palmas,Leganes,4407592,Estadio de Gran Canaria,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,3
+2425,2025-05-18,Mallorca,Getafe,4407588,Mallorca Son Moix,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,1,2
+2425,2025-05-18,Osasuna,Espanol,4407593,El Sadar,3,1,3,0,ES1,3,2,2,3,1,3,0,ES1,3,2,3
+2425,2025-05-18,Sevilla,Real Madrid,4407590,Ramón Sánchez-Pizjuán,5,1,5,0,ES1,5,1,3,4,1,4,0,ES1,4,2,3
+2425,2025-05-18,Sociedad,Girona,4407589,Reale Arena,5,1,5,0,ES1,5,1,3,5,1,5,0,ES1,5,1,3
+2425,2025-05-18,Valencia,Ath Bilbao,4407587,Mestalla,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,4
+2425,2025-05-18,Valladolid,Alaves,4407591,José Zorrilla,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,2
+2425,2025-05-23,Betis,Valencia,4407565,Benito Villamarín,5,1,5,0,ES1,5,1,3,5,1,5,0,ES1,5,1,3
+2425,2025-05-24,Real Madrid,Sociedad,4407566,Santiago Bernabéu,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2425,2025-05-24,Espanol,Las Palmas,4407569,RCDE Stadium,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,2
+2425,2025-05-24,Leganes,Valladolid,4407568,Ontime Butarque,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2425,2025-05-24,Alaves,Osasuna,4407567,Mendizorroza,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2425,2025-05-24,Getafe,Celta,4407571,Coliseum,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2425,2025-05-24,Vallecano,Mallorca,4407572,Estadio de Vallecas,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,3
+2425,2025-05-25,Girona,Ath Madrid,4407570,Montilivi,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2425,2025-05-25,Villarreal,Sevilla,4407573,La Cerámica,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2425,2025-05-25,Ath Bilbao,Barcelona,4407564,San Mamés,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,3
+2526,2025-08-15,Girona,Vallecano,4645606,Montilivi,82,0,,0,ES1,82,0,0,83,0,,0,ES1,83,0,0
+2526,2025-08-15,Villarreal,Oviedo,4645612,La Cerámica,82,0,,0,ES1,82,0,0,288,0,,0,CDR,,0,0
+2526,2025-08-16,Mallorca,Barcelona,4645608,Mallorca Son Moix,84,0,,0,ES1,84,0,0,83,0,,0,ES1,83,0,0
+2526,2025-08-16,Alaves,Levante,4645605,Mendizorroza,84,0,,0,ES1,84,0,0,270,0,,0,CDR,1184,0,0
+2526,2025-08-16,Valencia,Sociedad,4645611,Mestalla,85,0,,0,ES1,85,0,0,84,0,,0,ES1,84,0,0
+2526,2025-08-17,Celta,Getafe,4645614,Abanca Balaídos,85,0,,0,ES1,85,0,0,85,0,,0,ES1,85,0,0
+2526,2025-08-17,Ath Bilbao,Sevilla,4645613,San Mamés,84,0,,0,ES1,84,0,0,84,0,,0,ES1,84,0,0
+2526,2025-08-17,Espanol,Ath Madrid,4645607,RCDE Stadium,85,0,,0,ES1,85,0,0,55,0,,0,KLUB,84,0,0
+2526,2025-08-18,Elche,Betis,4645609,Manuel Martínez Valero,215,0,,0,CDR,806,0,0,82,0,,0,UCOL,87,0,0
+2526,2025-08-19,Real Madrid,Osasuna,4645610,Santiago Bernabéu,41,0,,0,KLUB,87,0,0,87,0,,0,ES1,87,0,0
+2526,2025-08-22,Betis,Alaves,4645521,La Cartuja,4,1,4,0,ES1,4,1,1,6,1,6,0,ES1,6,1,1
+2526,2025-08-23,Mallorca,Celta,4645523,Mallorca Son Moix,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2526,2025-08-23,Ath Madrid,Elche,4645518,Riyadh Air Metropolitano,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,1
+2526,2025-08-23,Levante,Barcelona,4645522,Ciutat de València,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2526,2025-08-24,Osasuna,Valencia,4645519,El Sadar,5,1,5,0,ES1,5,1,1,8,1,8,0,ES1,8,0,1
+2526,2025-08-24,Sociedad,Espanol,4645524,Anoeta,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2526,2025-08-24,Villarreal,Girona,4645516,La Cerámica,9,1,9,0,ES1,9,0,1,9,1,9,0,ES1,9,0,1
+2526,2025-08-24,Oviedo,Real Madrid,4645520,Carlos Tartiere,9,1,9,0,ES1,9,0,1,5,1,5,0,ES1,5,1,1
+2526,2025-08-25,Ath Bilbao,Vallecano,4645517,San Mamés,8,1,8,0,ES1,8,0,1,4,1,4,0,ECLQ,10,1,2
+2526,2025-08-25,Sevilla,Getafe,4645515,Ramón Sánchez-Pizjuán,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,1
+2526,2025-08-27,Celta,Betis,4645543,Abanca Balaídos,4,1,4,0,ES1,4,1,2,5,1,5,0,ES1,5,1,2
+2526,2025-08-29,Elche,Levante,4645529,Manuel Martínez Valero,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2526,2025-08-29,Valencia,Getafe,4645525,Mestalla,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,2
+2526,2025-08-30,Alaves,Ath Madrid,4645527,Mendizorroza,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,2
+2526,2025-08-30,Oviedo,Sociedad,4645532,Carlos Tartiere,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,2
+2526,2025-08-30,Girona,Sevilla,4645531,Montilivi,6,1,6,0,ES1,6,1,1,5,1,5,0,ES1,5,1,2
+2526,2025-08-30,Real Madrid,Mallorca,4645526,Santiago Bernabéu,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2025-08-31,Celta,Villarreal,4645528,Abanca Balaídos,4,1,4,0,ES1,4,1,3,7,1,7,0,ES1,7,1,1
+2526,2025-08-31,Betis,Ath Bilbao,4645533,La Cartuja,4,1,4,0,ES1,4,1,3,6,1,6,0,ES1,6,1,2
+2526,2025-08-31,Espanol,Osasuna,4645530,RCDE Stadium,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2526,2025-08-31,Vallecano,Barcelona,4645534,Estadio de Vallecas,3,1,3,0,ECLQ,6,2,3,8,1,8,0,ES1,8,0,1
+2526,2025-09-12,Sevilla,Elche,4645574,Ramón Sánchez-Pizjuán,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2526,2025-09-13,Getafe,Oviedo,4645570,Coliseum,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2526,2025-09-13,Sociedad,Real Madrid,4645565,Anoeta,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2526,2025-09-13,Ath Bilbao,Alaves,4645572,San Mamés,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2526,2025-09-13,Ath Madrid,Villarreal,4645566,Riyadh Air Metropolitano,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2526,2025-09-14,Celta,Girona,4645568,Abanca Balaídos,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2526,2025-09-14,Levante,Betis,4645573,Ciutat de València,16,1,16,0,ES1,16,0,0,14,1,14,0,ES1,14,0,1
+2526,2025-09-14,Osasuna,Vallecano,4645571,El Sadar,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2526,2025-09-14,Barcelona,Valencia,4645567,Johan Cruyff,14,1,14,0,ES1,14,0,1,16,1,16,0,ES1,16,0,0
+2526,2025-09-15,Espanol,Mallorca,4645569,RCDE Stadium,15,1,15,0,ES1,15,0,0,16,1,16,0,ES1,16,0,0
+2526,2025-09-19,Betis,Sociedad,4645487,La Cartuja,5,1,5,0,ES1,5,1,1,6,1,6,0,ES1,6,1,1
+2526,2025-09-20,Girona,Levante,4645489,Montilivi,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2526,2025-09-20,Real Madrid,Espanol,4645493,Santiago Bernabéu,4,1,4,0,CL,7,2,2,5,1,5,0,ES1,5,1,1
+2526,2025-09-20,Alaves,Sevilla,4645485,Mendizorroza,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2526,2025-09-20,Villarreal,Osasuna,4645494,La Cerámica,4,1,4,0,CL,7,2,2,6,1,6,0,ES1,6,1,1
+2526,2025-09-20,Valencia,Ath Bilbao,4645490,Mestalla,6,1,6,0,ES1,6,1,1,4,1,4,0,CL,7,2,2
+2526,2025-09-21,Vallecano,Celta,4645492,Estadio de Vallecas,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2526,2025-09-21,Mallorca,Ath Madrid,4645491,Mallorca Son Moix,6,1,6,0,ES1,6,1,1,4,1,4,0,CL,8,1,2
+2526,2025-09-21,Elche,Oviedo,4645488,Manuel Martínez Valero,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2526,2025-09-21,Barcelona,Getafe,4645486,Johan Cruyff,3,1,3,0,CL,7,2,2,8,1,8,0,ES1,8,0,1
+2526,2025-09-23,Ath Bilbao,Girona,4645536,San Mamés,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2526,2025-09-23,Espanol,Valencia,4645538,RCDE Stadium,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2526,2025-09-23,Levante,Real Madrid,4645539,Ciutat de València,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,3
+2526,2025-09-23,Sevilla,Villarreal,4645540,Ramón Sánchez-Pizjuán,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,2,3
+2526,2025-09-24,Getafe,Alaves,4645541,Coliseum,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2526,2025-09-24,Ath Madrid,Vallecano,4645537,Riyadh Air Metropolitano,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,1,2
+2526,2025-09-24,Sociedad,Mallorca,4645535,Anoeta,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,1,2
+2526,2025-09-25,Osasuna,Elche,4645544,El Sadar,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,2
+2526,2025-09-25,Oviedo,Barcelona,4645542,Carlos Tartiere,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,2,3
+2526,2025-09-26,Girona,Espanol,4645584,Montilivi,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2526,2025-09-27,Getafe,Levante,4645579,Coliseum,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,2,3
+2526,2025-09-27,Ath Madrid,Real Madrid,4645576,Riyadh Air Metropolitano,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,2,4
+2526,2025-09-27,Mallorca,Alaves,4645581,Mallorca Son Moix,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2526,2025-09-27,Villarreal,Ath Bilbao,4645582,La Cerámica,4,1,4,0,ES1,4,2,4,4,1,4,0,ES1,4,2,4
+2526,2025-09-28,Vallecano,Sevilla,4645580,Estadio de Vallecas,4,1,4,0,ES1,4,2,3,5,1,5,0,ES1,5,1,2
+2526,2025-09-28,Elche,Celta,4645583,Manuel Martínez Valero,3,1,3,0,ES1,3,2,2,3,1,3,0,EL,7,2,3
+2526,2025-09-28,Barcelona,Sociedad,4645577,Olímpic Lluís Companys,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,2
+2526,2025-09-28,Betis,Osasuna,4645578,La Cartuja,4,1,4,0,EL,9,1,3,3,1,3,0,ES1,3,1,3
+2526,2025-09-30,Valencia,Oviedo,4645575,Mestalla,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2526,2025-10-03,Osasuna,Getafe,4645512,El Sadar,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,3
+2526,2025-10-04,Oviedo,Levante,4645513,Carlos Tartiere,4,1,4,0,ES1,4,1,3,7,1,7,0,ES1,7,1,3
+2526,2025-10-04,Girona,Valencia,4645507,Montilivi,8,1,8,0,ES1,8,0,3,4,1,4,0,ES1,4,1,3
+2526,2025-10-04,Ath Bilbao,Mallorca,4645506,San Mamés,3,1,3,0,CL,7,2,4,7,1,7,0,ES1,7,1,3
+2526,2025-10-04,Real Madrid,Villarreal,4645508,Santiago Bernabéu,4,1,4,0,CL,7,2,4,3,1,3,0,CL,7,2,4
+2526,2025-10-05,Alaves,Elche,4645505,Mendizorroza,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,3
+2526,2025-10-05,Sevilla,Barcelona,4645510,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,2,4,1,4,0,CL,7,2,4
+2526,2025-10-05,Espanol,Betis,4645511,RCDE Stadium,9,1,9,0,ES1,9,0,2,3,1,3,0,EL,7,2,3
+2526,2025-10-05,Sociedad,Vallecano,4645514,Anoeta,7,1,7,0,ES1,7,1,2,3,1,3,0,UCOL,7,2,4
+2526,2025-10-05,Celta,Ath Madrid,4645509,Abanca Balaídos,3,1,3,0,EL,7,2,4,5,1,5,0,CL,8,1,4
+2526,2025-10-17,Oviedo,Espanol,4645603,Carlos Tartiere,13,1,13,0,ES1,13,0,1,12,1,12,0,ES1,12,0,1
+2526,2025-10-18,Sevilla,Mallorca,4645604,Ramón Sánchez-Pizjuán,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2526,2025-10-18,Barcelona,Girona,4645597,Olímpic Lluís Companys,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2526,2025-10-18,Villarreal,Betis,4645602,La Cerámica,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2526,2025-10-18,Ath Madrid,Osasuna,4645596,Riyadh Air Metropolitano,13,1,13,0,ES1,13,0,1,15,1,15,0,ES1,15,0,0
+2526,2025-10-19,Elche,Ath Bilbao,4645601,Manuel Martínez Valero,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2526,2025-10-19,Celta,Sociedad,4645598,Abanca Balaídos,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2526,2025-10-19,Levante,Vallecano,4645600,Ciutat de València,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2526,2025-10-19,Getafe,Real Madrid,4645599,Coliseum,16,1,16,0,ES1,16,0,0,15,1,15,0,ES1,15,0,0
+2526,2025-10-20,Alaves,Valencia,4645595,Mendizorroza,15,1,15,0,ES1,15,0,0,16,1,16,0,ES1,16,0,0
+2526,2025-10-24,Sociedad,Sevilla,4645557,Anoeta,5,1,5,0,ES1,5,1,1,6,1,6,0,ES1,6,1,1
+2526,2025-10-25,Girona,Oviedo,4645556,Montilivi,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2526,2025-10-25,Espanol,Elche,4645563,RCDE Stadium,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,1
+2526,2025-10-25,Ath Bilbao,Getafe,4645555,San Mamés,3,1,3,0,CL,6,2,2,6,1,6,0,ES1,6,1,1
+2526,2025-10-25,Valencia,Villarreal,4645558,Mestalla,5,1,5,0,ES1,5,1,1,4,1,4,0,CL,7,2,2
+2526,2025-10-26,Mallorca,Levante,4645564,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2526,2025-10-26,Real Madrid,Barcelona,4645561,Santiago Bernabéu,4,1,4,0,CL,7,2,2,5,1,5,0,CL,8,1,2
+2526,2025-10-26,Osasuna,Celta,4645562,El Sadar,8,1,8,0,ES1,8,0,1,3,1,3,0,EL,7,2,2
+2526,2025-10-26,Vallecano,Alaves,4645559,Estadio de Vallecas,3,1,3,0,UCOL,7,2,2,6,1,6,0,ES1,6,1,1
+2526,2025-10-27,Betis,Ath Madrid,4645560,La Cartuja,4,1,4,0,EL,9,1,2,6,1,6,0,CL,9,1,2
+2526,2025-10-31,Getafe,Girona,4645588,Coliseum,3,1,3,0,CDR,6,2,3,3,1,3,0,CDR,6,2,3
+2526,2025-11-01,Villarreal,Vallecano,4645593,La Cerámica,3,1,3,0,CDR,7,2,4,3,1,3,0,CDR,6,2,4
+2526,2025-11-01,Ath Madrid,Sevilla,4645585,Riyadh Air Metropolitano,5,1,5,0,ES1,5,1,3,4,1,4,0,CDR,8,1,3
+2526,2025-11-01,Sociedad,Ath Bilbao,4645590,Anoeta,4,1,4,0,CDR,8,1,3,7,1,7,0,ES1,7,1,3
+2526,2025-11-01,Real Madrid,Valencia,4645589,Santiago Bernabéu,6,1,6,0,ES1,6,1,3,4,1,4,0,CDR,7,2,3
+2526,2025-11-02,Levante,Celta,4645591,Ciutat de València,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,7,2,4
+2526,2025-11-02,Alaves,Espanol,4645594,Mendizorroza,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,8,1,2
+2526,2025-11-02,Barcelona,Elche,4645586,Olímpic Lluís Companys,7,1,7,0,ES1,7,1,2,4,1,4,0,CDR,8,1,3
+2526,2025-11-02,Betis,Mallorca,4645587,La Cartuja,3,1,3,0,CDR,6,2,3,4,1,4,0,CDR,7,2,2
+2526,2025-11-03,Oviedo,Osasuna,4645592,Carlos Tartiere,6,1,6,0,CDR,9,1,2,5,1,5,0,CDR,8,1,2
+2526,2025-11-07,Elche,Sociedad,4645547,Manuel Martínez Valero,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,3
+2526,2025-11-08,Girona,Alaves,4645550,Montilivi,8,1,8,0,ES1,8,0,3,6,1,6,0,ES1,6,1,3
+2526,2025-11-08,Sevilla,Osasuna,4645554,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,3
+2526,2025-11-08,Ath Madrid,Levante,4645546,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,3,6,1,6,0,ES1,6,1,3
+2526,2025-11-08,Espanol,Villarreal,4645548,RCDE Stadium,6,1,6,0,ES1,6,1,3,3,1,3,0,CL,7,2,4
+2526,2025-11-09,Ath Bilbao,Oviedo,4645545,San Mamés,4,1,4,0,CL,8,1,2,6,1,6,0,ES1,6,1,2
+2526,2025-11-09,Vallecano,Real Madrid,4645549,Estadio de Vallecas,3,1,3,0,UCOL,8,1,4,5,1,5,0,CL,8,1,3
+2526,2025-11-09,Mallorca,Getafe,4645553,Mallorca Son Moix,7,1,7,0,ES1,7,1,3,9,1,9,0,ES1,9,0,2
+2526,2025-11-09,Valencia,Betis,4645552,Mestalla,8,1,8,0,ES1,8,0,2,3,1,3,0,EL,7,2,4
+2526,2025-11-09,Celta,Barcelona,4645551,Abanca Balaídos,3,1,3,0,EL,7,2,4,4,1,4,0,CL,7,2,3
+2526,2025-11-21,Valencia,Levante,4645502,Mestalla,12,1,12,0,ES1,12,0,1,13,1,13,0,ES1,13,0,1
+2526,2025-11-22,Alaves,Celta,4645504,Mendizorroza,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2526,2025-11-22,Barcelona,Ath Bilbao,4645500,Spotify Camp Nou,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2526,2025-11-22,Osasuna,Sociedad,4645498,El Sadar,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2526,2025-11-22,Villarreal,Mallorca,4645503,La Cerámica,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2526,2025-11-23,Oviedo,Vallecano,4645499,Carlos Tartiere,14,1,14,0,ES1,14,0,1,14,1,14,0,ES1,14,0,1
+2526,2025-11-23,Betis,Girona,4645495,La Cartuja,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2526,2025-11-23,Getafe,Ath Madrid,4645501,Coliseum,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2526,2025-11-23,Elche,Real Madrid,4645496,Manuel Martínez Valero,16,1,16,0,ES1,16,0,0,14,1,14,0,ES1,14,0,1
+2526,2025-11-24,Espanol,Sevilla,4645497,RCDE Stadium,16,1,16,0,ES1,16,0,0,16,1,16,0,ES1,16,0,0
+2526,2025-11-28,Getafe,Elche,4645767,Coliseum,5,1,5,0,ES1,5,1,1,5,1,5,0,ES1,5,1,1
+2526,2025-11-29,Mallorca,Osasuna,4645761,Mallorca Son Moix,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2526,2025-11-29,Barcelona,Alaves,4645764,Spotify Camp Nou,4,1,4,0,CL,7,2,2,7,1,7,0,ES1,7,1,1
+2526,2025-11-29,Levante,Ath Bilbao,4645765,Ciutat de València,8,1,8,0,ES1,8,0,1,4,1,4,0,CL,7,2,2
+2526,2025-11-29,Ath Madrid,Oviedo,4645768,Riyadh Air Metropolitano,3,1,3,0,CL,6,2,2,6,1,6,0,ES1,6,1,1
+2526,2025-11-30,Sociedad,Villarreal,4645763,Anoeta,8,1,8,0,ES1,8,0,1,5,1,5,0,CL,8,1,2
+2526,2025-11-30,Sevilla,Betis,4645766,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,1,3,1,3,0,EL,7,2,2
+2526,2025-11-30,Celta,Espanol,4645769,Abanca Balaídos,3,1,3,0,EL,8,1,2,6,1,6,0,ES1,6,1,1
+2526,2025-11-30,Girona,Real Madrid,4645760,Montilivi,7,1,7,0,ES1,7,1,1,4,1,4,0,CL,7,2,2
+2526,2025-12-01,Vallecano,Valencia,4645762,Estadio de Vallecas,4,1,4,0,UCOL,8,1,2,10,1,10,0,ES1,10,0,1
+2526,2025-12-02,Barcelona,Ath Madrid,4645831,Spotify Camp Nou,3,1,3,0,ES1,3,2,3,3,1,3,0,ES1,3,2,3
+2526,2025-12-03,Ath Bilbao,Real Madrid,4645837,San Mamés,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,2,3
+2526,2025-12-05,Oviedo,Mallorca,4645776,Carlos Tartiere,6,1,6,0,ES1,6,1,2,3,1,3,0,CDR,6,2,3
+2526,2025-12-06,Villarreal,Getafe,4645774,La Cerámica,3,1,3,0,CDR,6,2,4,4,1,4,0,CDR,8,1,3
+2526,2025-12-06,Alaves,Sociedad,4645778,Mendizorroza,4,1,4,0,CDR,7,2,3,3,1,3,0,CDR,6,2,3
+2526,2025-12-06,Betis,Barcelona,4645772,La Cartuja,3,1,3,0,CDR,6,2,4,4,1,4,0,ES1,4,2,4
+2526,2025-12-06,Ath Bilbao,Ath Madrid,4645779,San Mamés,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,2,4
+2526,2025-12-07,Elche,Girona,4645770,Manuel Martínez Valero,4,1,4,0,CDR,9,1,3,4,1,4,0,CDR,7,2,3
+2526,2025-12-07,Valencia,Sevilla,4645777,Mestalla,3,1,3,0,CDR,6,2,2,3,1,3,0,CDR,7,2,3
+2526,2025-12-07,Espanol,Vallecano,4645771,RCDE Stadium,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,6,2,4
+2526,2025-12-07,Real Madrid,Celta,4645773,Santiago Bernabéu,4,1,4,0,ES1,4,2,4,3,1,3,0,CDR,7,2,3
+2526,2025-12-08,Osasuna,Levante,4645775,El Sadar,6,1,6,0,CDR,9,1,2,5,1,5,0,CDR,9,1,2
+2526,2025-12-12,Sociedad,Girona,4645785,Anoeta,6,1,6,0,ES1,6,1,3,5,1,5,0,ES1,5,1,3
+2526,2025-12-13,Ath Madrid,Valencia,4645788,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,4,6,1,6,0,ES1,6,1,3
+2526,2025-12-13,Mallorca,Elche,4645783,Mallorca Son Moix,8,1,8,0,ES1,8,0,3,6,1,6,0,ES1,6,1,2
+2526,2025-12-13,Barcelona,Osasuna,4645789,Spotify Camp Nou,4,1,4,0,CL,7,2,4,5,1,5,0,ES1,5,1,3
+2526,2025-12-13,Getafe,Espanol,4645784,Coliseum,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,3
+2526,2025-12-14,Sevilla,Oviedo,4645786,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,3,9,1,9,0,ES1,9,0,1
+2526,2025-12-14,Celta,Ath Bilbao,4645781,Abanca Balaídos,3,1,3,0,EL,7,2,4,4,1,4,0,CL,8,1,3
+2526,2025-12-14,Alaves,Real Madrid,4645787,Mendizorroza,8,1,8,0,ES1,8,0,2,4,1,4,0,CL,7,2,4
+2526,2025-12-15,Vallecano,Betis,4645782,Estadio de Vallecas,4,1,4,0,UCOL,8,1,4,4,1,4,0,EL,9,1,3
+2526,2025-12-19,Valencia,Mallorca,4645845,Mestalla,3,1,3,0,CDR,6,2,3,3,1,3,0,CDR,6,2,3
+2526,2025-12-20,Oviedo,Celta,4645844,Carlos Tartiere,6,1,6,0,ES1,6,1,1,3,1,3,0,CDR,6,2,4
+2526,2025-12-20,Levante,Sociedad,4645849,Ciutat de València,3,1,3,0,CDR,12,1,2,4,1,4,0,CDR,8,1,3
+2526,2025-12-20,Osasuna,Alaves,4645841,El Sadar,3,1,3,0,CDR,7,2,3,3,1,3,0,CDR,6,2,3
+2526,2025-12-20,Real Madrid,Sevilla,4645840,Santiago Bernabéu,3,1,3,0,CDR,6,2,4,3,1,3,0,CDR,6,2,3
+2526,2025-12-21,Girona,Ath Madrid,4645842,Montilivi,9,1,9,0,ES1,9,0,2,4,1,4,0,CDR,8,1,3
+2526,2025-12-21,Villarreal,Barcelona,4645843,La Cerámica,4,1,4,0,CDR,15,1,2,5,1,5,0,CDR,8,1,3
+2526,2025-12-21,Elche,Vallecano,4645848,Manuel Martínez Valero,5,1,5,0,CDR,8,1,3,3,1,3,0,UCOL,6,2,4
+2526,2025-12-21,Betis,Getafe,4645847,La Cartuja,3,1,3,0,CDR,6,2,3,3,1,3,0,CDR,8,1,2
+2526,2025-12-22,Ath Bilbao,Espanol,4645846,San Mamés,4,1,4,0,CDR,8,1,3,9,1,9,0,ES1,9,0,1
+2526,2026-01-02,Vallecano,Getafe,4645854,Estadio de Vallecas,12,1,12,0,ES1,12,0,1,12,1,12,0,ES1,12,0,1
+2526,2026-01-03,Celta,Valencia,4645858,Abanca Balaídos,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2526,2026-01-03,Osasuna,Ath Bilbao,4645850,El Sadar,14,1,14,0,ES1,14,0,1,12,1,12,0,ES1,12,0,1
+2526,2026-01-03,Elche,Villarreal,4645859,Manuel Martínez Valero,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2526,2026-01-03,Espanol,Barcelona,4645852,RCDE Stadium,12,1,12,0,ES1,12,0,1,13,1,13,0,ES1,13,0,1
+2526,2026-01-04,Sevilla,Levante,4645856,Ramón Sánchez-Pizjuán,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2526,2026-01-04,Real Madrid,Betis,4645853,Santiago Bernabéu,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2526,2026-01-04,Alaves,Oviedo,4645857,Mendizorroza,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2526,2026-01-04,Mallorca,Girona,4645855,Mallorca Son Moix,16,1,16,0,ES1,16,0,0,14,1,14,0,ES1,14,0,1
+2526,2026-01-04,Sociedad,Ath Madrid,4645851,Anoeta,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2526,2026-01-09,Getafe,Sociedad,4645838,Coliseum,7,1,7,0,ES1,7,1,1,5,1,5,0,ES1,5,1,1
+2526,2026-01-10,Oviedo,Betis,4645832,Carlos Tartiere,6,1,6,0,ES1,6,1,1,6,1,6,0,ES1,6,1,1
+2526,2026-01-10,Villarreal,Alaves,4645830,La Cerámica,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2526,2026-01-10,Girona,Osasuna,4645839,Montilivi,6,1,6,0,ES1,6,1,1,7,1,7,0,ES1,7,1,1
+2526,2026-01-10,Valencia,Elche,4645834,Mestalla,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,1
+2526,2026-01-11,Vallecano,Mallorca,4645836,Estadio de Vallecas,5,1,5,0,CDR,9,1,2,7,1,7,0,ES1,7,1,1
+2526,2026-01-11,Levante,Espanol,4645835,Ciutat de València,7,1,7,0,ES1,7,1,1,8,1,8,0,ES1,8,0,1
+2526,2026-01-12,Sevilla,Celta,4645833,Ramón Sánchez-Pizjuán,8,1,8,0,ES1,8,0,1,9,1,9,0,ES1,9,0,1
+2526,2026-01-16,Espanol,Girona,4645879,RCDE Stadium,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2526,2026-01-17,Real Madrid,Levante,4645875,Santiago Bernabéu,3,1,3,0,CDR,13,2,4,6,1,6,0,ES1,6,1,2
+2526,2026-01-17,Mallorca,Ath Bilbao,4645873,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,4,1,4,0,CDR,14,1,3
+2526,2026-01-17,Osasuna,Oviedo,4645871,El Sadar,4,1,4,0,CDR,7,2,3,7,1,7,0,ES1,7,1,2
+2526,2026-01-17,Betis,Villarreal,4645876,La Cartuja,3,1,3,0,CDR,7,2,3,7,1,7,0,ES1,7,1,2
+2526,2026-01-18,Getafe,Valencia,4645870,Coliseum,9,1,9,0,ES1,9,0,1,3,1,3,0,CDR,8,1,2
+2526,2026-01-18,Ath Madrid,Alaves,4645872,Riyadh Air Metropolitano,5,1,5,0,CDR,14,1,3,4,1,4,0,CDR,8,1,3
+2526,2026-01-18,Celta,Vallecano,4645877,Abanca Balaídos,6,1,6,0,ES1,6,1,1,4,1,4,0,CDR,7,2,3
+2526,2026-01-18,Sociedad,Barcelona,4645874,Anoeta,5,1,5,0,CDR,9,1,3,3,1,3,0,CDR,15,2,3
+2526,2026-01-19,Elche,Sevilla,4645878,Manuel Martínez Valero,5,1,5,0,CDR,9,1,2,7,1,7,0,ES1,7,1,1
+2526,2026-01-23,Levante,Elche,4645790,Ciutat de València,6,1,6,0,ES1,6,1,2,4,1,4,0,ES1,4,1,3
+2526,2026-01-24,Vallecano,Osasuna,4645793,Estadio de Vallecas,6,1,6,0,ES1,6,1,3,7,1,7,0,ES1,7,1,3
+2526,2026-01-24,Valencia,Espanol,4645791,Mestalla,6,1,6,0,ES1,6,1,3,8,1,8,0,ES1,8,0,2
+2526,2026-01-24,Sevilla,Ath Bilbao,4645798,Ramón Sánchez-Pizjuán,5,1,5,0,ES1,5,1,2,3,1,3,0,CL,7,2,3
+2526,2026-01-24,Villarreal,Real Madrid,4645794,La Cerámica,4,1,4,0,CL,7,2,3,4,1,4,0,CL,7,2,4
+2526,2026-01-25,Ath Madrid,Mallorca,4645796,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,3,8,1,8,0,ES1,8,0,2
+2526,2026-01-25,Barcelona,Oviedo,4645797,Spotify Camp Nou,4,1,4,0,CL,7,2,4,8,1,8,0,ES1,8,0,1
+2526,2026-01-25,Sociedad,Celta,4645799,Anoeta,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,7,2,3
+2526,2026-01-25,Alaves,Betis,4645795,Mendizorroza,7,1,7,0,ES1,7,1,2,3,1,3,0,EL,8,1,3
+2526,2026-01-26,Girona,Getafe,4645792,Montilivi,10,1,10,0,ES1,10,0,1,8,1,8,0,ES1,8,0,1
+2526,2026-01-30,Espanol,Alaves,4645809,RCDE Stadium,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2526,2026-01-31,Oviedo,Girona,4645803,Carlos Tartiere,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,1
+2526,2026-01-31,Osasuna,Villarreal,4645808,El Sadar,7,1,7,0,ES1,7,1,2,3,1,3,0,CL,7,2,4
+2526,2026-01-31,Levante,Ath Madrid,4645800,Ciutat de València,8,1,8,0,ES1,8,0,2,3,1,3,0,CL,6,2,4
+2526,2026-01-31,Elche,Barcelona,4645801,Manuel Martínez Valero,8,1,8,0,ES1,8,0,2,3,1,3,0,CL,6,2,4
+2526,2026-02-01,Real Madrid,Vallecano,4645804,Santiago Bernabéu,4,1,4,0,CL,8,1,3,8,1,8,0,ES1,8,0,2
+2526,2026-02-01,Betis,Valencia,4645806,La Cartuja,3,1,3,0,EL,7,2,3,8,1,8,0,ES1,8,0,2
+2526,2026-02-01,Getafe,Celta,4645802,Coliseum,6,1,6,0,ES1,6,1,2,3,1,3,0,EL,7,2,4
+2526,2026-02-01,Ath Bilbao,Sociedad,4645805,San Mamés,4,1,4,0,CL,8,1,3,7,1,7,0,ES1,7,1,2
+2526,2026-02-02,Mallorca,Sevilla,4645807,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,9,1,9,0,ES1,9,0,2
+2526,2026-02-06,Celta,Osasuna,4645810,Abanca Balaídos,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,2
+2526,2026-02-07,Barcelona,Mallorca,4645819,Spotify Camp Nou,4,1,4,0,CDR,7,2,4,5,1,5,0,ES1,5,1,2
+2526,2026-02-07,Sociedad,Elche,4645811,Anoeta,3,1,3,0,CDR,6,2,3,7,1,7,0,ES1,7,1,1
+2526,2026-02-08,Alaves,Getafe,4645816,Mendizorroza,4,1,4,0,CDR,9,1,3,7,1,7,0,ES1,7,1,2
+2526,2026-02-08,Ath Bilbao,Levante,4645817,San Mamés,4,1,4,0,CDR,7,2,3,8,1,8,0,ES1,8,0,1
+2526,2026-02-08,Sevilla,Girona,4645813,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,1,8,1,8,0,ES1,8,0,2
+2526,2026-02-08,Ath Madrid,Betis,4645818,Riyadh Air Metropolitano,3,1,3,0,CDR,8,1,4,3,1,3,0,CDR,7,2,4
+2526,2026-02-08,Valencia,Real Madrid,4645814,Mestalla,4,1,4,0,CDR,7,2,2,7,1,7,0,ES1,7,1,2
+2526,2026-02-09,Villarreal,Espanol,4645812,La Cerámica,9,1,9,0,ES1,9,0,2,10,1,10,0,ES1,10,0,1
+2526,2026-02-13,Elche,Osasuna,4645885,Manuel Martínez Valero,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-02-14,Espanol,Celta,4645884,RCDE Stadium,5,1,5,0,ES1,5,1,1,8,1,8,0,ES1,8,0,2
+2526,2026-02-14,Getafe,Villarreal,4645886,Coliseum,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2526,2026-02-14,Sevilla,Alaves,4645889,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2526,2026-02-14,Real Madrid,Sociedad,4645888,Santiago Bernabéu,6,1,6,0,ES1,6,1,2,3,1,3,0,CDR,7,2,4
+2526,2026-02-15,Oviedo,Ath Bilbao,4645880,Carlos Tartiere,15,1,15,0,ES1,15,0,0,4,1,4,0,CDR,7,2,4
+2526,2026-02-15,Vallecano,Ath Madrid,4645881,Estadio de Vallecas,14,1,14,0,ES1,14,0,1,3,1,3,0,CDR,7,2,3
+2526,2026-02-15,Levante,Valencia,4645887,Ciutat de València,7,1,7,0,ES1,7,1,1,7,1,7,0,ES1,7,1,3
+2526,2026-02-15,Mallorca,Betis,4645883,Mallorca Son Moix,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,3
+2526,2026-02-16,Girona,Barcelona,4645882,Montilivi,8,1,8,0,ES1,8,0,1,4,1,4,0,CDR,9,1,3
+2526,2026-02-18,Levante,Villarreal,4645780,Ciutat de València,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2526,2026-02-20,Ath Bilbao,Elche,4645865,San Mamés,5,1,5,0,ES1,5,1,3,7,1,7,0,ES1,7,1,2
+2526,2026-02-21,Sociedad,Oviedo,4645863,Anoeta,7,1,7,0,ES1,7,1,3,6,1,6,0,ES1,6,1,1
+2526,2026-02-21,Betis,Vallecano,4645868,La Cartuja,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,1
+2526,2026-02-21,Osasuna,Real Madrid,4645861,El Sadar,8,1,8,0,ES1,8,0,1,4,1,4,0,CL,7,2,3
+2526,2026-02-21,Ath Madrid,Espanol,4645866,Riyadh Air Metropolitano,3,1,3,0,CL,6,2,4,7,1,7,0,ES1,7,1,2
+2526,2026-02-22,Getafe,Sevilla,4645860,Coliseum,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,2
+2526,2026-02-22,Barcelona,Levante,4645867,Spotify Camp Nou,6,1,6,0,ES1,6,1,2,4,1,4,0,ES1,4,2,3
+2526,2026-02-22,Celta,Mallorca,4645869,Abanca Balaídos,3,1,3,0,EL,8,1,2,7,1,7,0,ES1,7,1,1
+2526,2026-02-22,Villarreal,Valencia,4645862,La Cerámica,4,1,4,0,ES1,4,1,3,7,1,7,0,ES1,7,1,2
+2526,2026-02-23,Alaves,Girona,4645864,Mendizorroza,9,1,9,0,ES1,9,0,1,7,1,7,0,ES1,7,1,1
+2526,2026-02-27,Levante,Alaves,4645828,Ciutat de València,5,1,5,0,ES1,5,1,3,4,1,4,0,ES1,4,1,2
+2526,2026-02-28,Vallecano,Ath Bilbao,4645829,Estadio de Vallecas,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,2
+2526,2026-02-28,Barcelona,Villarreal,4645824,Spotify Camp Nou,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,3
+2526,2026-02-28,Mallorca,Sociedad,4645827,Mallorca Son Moix,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-02-28,Oviedo,Ath Madrid,4645820,Carlos Tartiere,7,1,7,0,ES1,7,1,2,4,1,4,0,CL,7,2,4
+2526,2026-03-01,Elche,Espanol,4645826,Manuel Martínez Valero,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2526,2026-03-01,Valencia,Osasuna,4645823,Mestalla,7,1,7,0,ES1,7,1,2,8,1,8,0,ES1,8,0,1
+2526,2026-03-01,Betis,Sevilla,4645825,La Cartuja,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,1
+2526,2026-03-01,Girona,Celta,4645821,Montilivi,6,1,6,0,ES1,6,1,2,3,1,3,0,EL,7,2,3
+2526,2026-03-02,Real Madrid,Getafe,4645822,Santiago Bernabéu,5,1,5,0,CL,9,1,3,8,1,8,0,ES1,8,0,1
+2526,2026-03-04,Vallecano,Oviedo,4645815,Estadio de Vallecas,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2526,2026-03-06,Celta,Real Madrid,4645954,Abanca Balaídos,5,1,5,0,ES1,5,1,3,4,1,4,0,ES1,4,1,3
+2526,2026-03-07,Osasuna,Mallorca,4645950,El Sadar,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-03-07,Levante,Girona,4645949,Ciutat de València,8,1,8,0,ES1,8,0,2,6,1,6,0,ES1,6,1,2
+2526,2026-03-07,Ath Madrid,Sociedad,4645953,Riyadh Air Metropolitano,4,1,4,0,CDR,7,2,4,3,1,3,0,CDR,7,2,3
+2526,2026-03-07,Ath Bilbao,Barcelona,4645952,San Mamés,3,1,3,0,CDR,7,2,2,4,1,4,0,CDR,7,2,3
+2526,2026-03-08,Villarreal,Elche,4645958,La Cerámica,8,1,8,0,ES1,8,0,2,7,1,7,0,ES1,7,1,1
+2526,2026-03-08,Getafe,Betis,4645957,Coliseum,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,1
+2526,2026-03-08,Sevilla,Vallecano,4645951,Ramón Sánchez-Pizjuán,7,1,7,0,ES1,7,1,2,4,1,4,0,ES1,4,1,2
+2526,2026-03-08,Valencia,Alaves,4645956,Mestalla,7,1,7,0,ES1,7,1,2,9,1,9,0,ES1,9,0,2
+2526,2026-03-09,Espanol,Oviedo,4645955,RCDE Stadium,8,1,8,0,ES1,8,0,1,5,1,5,0,ES1,5,1,2
+2526,2026-03-13,Alaves,Villarreal,4645922,Mendizorroza,5,1,5,0,ES1,5,1,2,5,1,5,0,ES1,5,1,2
+2526,2026-03-14,Girona,Ath Bilbao,4645928,Montilivi,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,3
+2526,2026-03-14,Ath Madrid,Getafe,4645924,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,4,6,1,6,0,ES1,6,1,2
+2526,2026-03-14,Oviedo,Valencia,4645927,Carlos Tartiere,5,1,5,0,ES1,5,1,3,6,1,6,0,ES1,6,1,2
+2526,2026-03-14,Real Madrid,Elche,4645919,Santiago Bernabéu,3,1,3,0,CL,8,1,3,6,1,6,0,ES1,6,1,2
+2526,2026-03-15,Mallorca,Espanol,4645920,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,2
+2526,2026-03-15,Barcelona,Sevilla,4645925,Spotify Camp Nou,5,1,5,0,CL,8,1,3,7,1,7,0,ES1,7,1,2
+2526,2026-03-15,Betis,Celta,4645926,La Cartuja,3,1,3,0,EL,7,2,3,3,1,3,0,EL,9,1,3
+2526,2026-03-15,Sociedad,Osasuna,4645923,Anoeta,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,2
+2526,2026-03-16,Vallecano,Levante,4645921,Estadio de Vallecas,4,1,4,0,UCOL,8,1,3,9,1,9,0,ES1,9,0,1
+2526,2026-03-20,Villarreal,Sociedad,4645911,La Cerámica,7,1,7,0,ES1,7,1,2,5,1,5,0,ES1,5,1,2
+2526,2026-03-21,Elche,Mallorca,4645914,Manuel Martínez Valero,7,1,7,0,ES1,7,1,2,6,1,6,0,ES1,6,1,2
+2526,2026-03-21,Espanol,Getafe,4645915,RCDE Stadium,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-03-21,Levante,Oviedo,4645916,Ciutat de València,5,1,5,0,ES1,5,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-03-21,Osasuna,Girona,4645910,El Sadar,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-03-21,Sevilla,Valencia,4645917,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-03-22,Barcelona,Vallecano,4645913,Spotify Camp Nou,4,1,4,0,CL,7,2,3,3,1,3,0,UCOL,6,2,4
+2526,2026-03-22,Celta,Alaves,4645918,Abanca Balaídos,3,1,3,0,EL,7,2,3,9,1,9,0,ES1,9,0,2
+2526,2026-03-22,Ath Bilbao,Betis,4645912,San Mamés,8,1,8,0,ES1,8,0,1,3,1,3,0,EL,7,2,4
+2526,2026-03-22,Real Madrid,Ath Madrid,4645909,Santiago Bernabéu,5,1,5,0,CL,8,1,3,4,1,4,0,CL,8,1,3
+2526,2026-04-03,Vallecano,Elche,4645900,Estadio de Vallecas,12,1,12,0,ES1,12,0,1,13,1,13,0,ES1,13,0,1
+2526,2026-04-04,Sociedad,Levante,4645901,Anoeta,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2526,2026-04-04,Mallorca,Real Madrid,4645906,Mallorca Son Moix,14,1,14,0,ES1,14,0,1,13,1,13,0,ES1,13,0,1
+2526,2026-04-04,Betis,Espanol,4645904,La Cartuja,13,1,13,0,ES1,13,0,1,14,1,14,0,ES1,14,0,1
+2526,2026-04-04,Ath Madrid,Barcelona,4645903,Riyadh Air Metropolitano,13,1,13,0,ES1,13,0,1,13,1,13,0,ES1,13,0,1
+2526,2026-04-05,Getafe,Ath Bilbao,4645908,Coliseum,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2526,2026-04-05,Valencia,Celta,4645899,Mestalla,15,1,15,0,ES1,15,0,0,14,1,14,0,ES1,14,0,1
+2526,2026-04-05,Oviedo,Sevilla,4645907,Carlos Tartiere,15,1,15,0,ES1,15,0,0,15,1,15,0,ES1,15,0,0
+2526,2026-04-05,Alaves,Osasuna,4645902,Mendizorroza,14,1,14,0,ES1,14,0,1,15,1,15,0,ES1,15,0,0
+2526,2026-04-06,Girona,Villarreal,4645905,Montilivi,16,1,16,0,ES1,16,0,0,17,1,17,0,ES1,17,0,0
+2526,2026-04-10,Real Madrid,Girona,4645940,Santiago Bernabéu,3,1,3,0,CL,6,2,2,4,1,4,0,ES1,4,1,1
+2526,2026-04-11,Sociedad,Alaves,4645946,Anoeta,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2526,2026-04-11,Elche,Valencia,4645944,Manuel Martínez Valero,8,1,8,0,ES1,8,0,1,6,1,6,0,ES1,6,1,1
+2526,2026-04-11,Barcelona,Espanol,4645942,Spotify Camp Nou,3,1,3,0,CL,7,2,2,7,1,7,0,ES1,7,1,1
+2526,2026-04-11,Sevilla,Ath Madrid,4645947,Ramón Sánchez-Pizjuán,6,1,6,0,ES1,6,1,1,3,1,3,0,CL,7,2,2
+2526,2026-04-12,Osasuna,Betis,4645948,El Sadar,7,1,7,0,ES1,7,1,1,4,1,4,0,EL,8,1,2
+2526,2026-04-12,Mallorca,Vallecano,4645945,Mallorca Son Moix,8,1,8,0,ES1,8,0,1,3,1,3,0,UCOL,9,1,2
+2526,2026-04-12,Celta,Oviedo,4645943,Abanca Balaídos,3,1,3,0,EL,7,2,2,7,1,7,0,ES1,7,1,1
+2526,2026-04-12,Ath Bilbao,Villarreal,4645941,San Mamés,7,1,7,0,ES1,7,1,1,6,1,6,0,ES1,6,1,1
+2526,2026-04-13,Levante,Getafe,4645939,Ciutat de València,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,1
+2526,2026-04-21,Ath Bilbao,Osasuna,4645930,San Mamés,9,1,9,0,ES1,9,0,1,9,1,9,0,ES1,9,0,1
+2526,2026-04-21,Mallorca,Valencia,4645933,Mallorca Son Moix,9,1,9,0,ES1,9,0,1,10,1,10,0,ES1,10,0,1
+2526,2026-04-21,Girona,Betis,4645937,Montilivi,11,1,11,0,ES1,11,0,1,5,1,5,0,EL,9,1,3
+2526,2026-04-21,Real Madrid,Alaves,4645935,Santiago Bernabéu,6,1,6,0,CL,11,1,3,10,1,10,0,ES1,10,0,1
+2526,2026-04-22,Elche,Ath Madrid,4645936,Manuel Martínez Valero,11,1,11,0,ES1,11,0,1,4,1,4,0,CDR,11,1,4
+2526,2026-04-22,Sociedad,Getafe,4645929,Anoeta,4,1,4,0,CDR,11,1,2,9,1,9,0,ES1,9,0,1
+2526,2026-04-22,Barcelona,Celta,4645931,Spotify Camp Nou,8,1,8,0,CL,11,0,3,6,1,6,0,EL,10,1,3
+2526,2026-04-23,Levante,Sevilla,4645932,Ciutat de València,10,1,10,0,ES1,10,0,1,12,1,12,0,ES1,12,0,1
+2526,2026-04-23,Vallecano,Espanol,4645938,Estadio de Vallecas,7,1,7,0,UCOL,11,1,3,12,1,12,0,ES1,12,0,1
+2526,2026-04-23,Oviedo,Villarreal,4645934,Carlos Tartiere,11,1,11,0,ES1,11,0,1,11,1,11,0,ES1,11,0,1
+2526,2026-04-24,Betis,Real Madrid,4645971,La Cartuja,3,1,3,0,ES1,3,1,3,3,1,3,0,ES1,3,1,3
+2526,2026-04-25,Alaves,Mallorca,4645970,Mendizorroza,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2526,2026-04-25,Getafe,Barcelona,4645976,Coliseum,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,3
+2526,2026-04-25,Valencia,Girona,4645969,Mestalla,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,1
+2526,2026-04-25,Ath Madrid,Ath Bilbao,4645975,Riyadh Air Metropolitano,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,1,2
+2526,2026-04-26,Vallecano,Sociedad,4645974,Estadio de Vallecas,3,1,3,0,ES1,3,1,3,4,1,4,0,ES1,4,1,2
+2526,2026-04-26,Oviedo,Elche,4645978,Carlos Tartiere,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,1
+2526,2026-04-26,Osasuna,Sevilla,4645973,El Sadar,5,1,5,0,ES1,5,1,2,3,1,3,0,ES1,3,1,1
+2526,2026-04-26,Villarreal,Celta,4645977,La Cerámica,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,3
+2526,2026-04-27,Espanol,Levante,4645972,RCDE Stadium,4,1,4,0,ES1,4,1,1,4,1,4,0,ES1,4,1,2
+2526,2026-05-01,Girona,Mallorca,4646006,Montilivi,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2526,2026-05-02,Villarreal,Levante,4645999,La Cerámica,6,1,6,0,ES1,6,1,2,5,1,5,0,ES1,5,1,2
+2526,2026-05-02,Valencia,Ath Madrid,4646007,Mestalla,7,1,7,0,ES1,7,1,2,3,1,3,0,CL,7,2,4
+2526,2026-05-02,Alaves,Ath Bilbao,4646001,Mendizorroza,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-05-02,Osasuna,Barcelona,4646008,El Sadar,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-05-03,Celta,Elche,4646003,Abanca Balaídos,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-05-03,Getafe,Vallecano,4646005,Coliseum,8,1,8,0,ES1,8,0,2,3,1,3,0,UCOL,7,2,3
+2526,2026-05-03,Betis,Oviedo,4646002,La Cartuja,9,1,9,0,ES1,9,0,2,7,1,7,0,ES1,7,1,2
+2526,2026-05-03,Espanol,Real Madrid,4646004,RCDE Stadium,6,1,6,0,ES1,6,1,2,9,1,9,0,ES1,9,0,2
+2526,2026-05-04,Sevilla,Sociedad,4646000,Ramón Sánchez-Pizjuán,8,1,8,0,ES1,8,0,2,8,1,8,0,ES1,8,0,2
+2526,2026-05-08,Levante,Osasuna,4646013,Ciutat de València,6,1,6,0,ES1,6,1,2,6,1,6,0,ES1,6,1,2
+2526,2026-05-09,Elche,Alaves,4646015,Manuel Martínez Valero,6,1,6,0,ES1,6,1,2,7,1,7,0,ES1,7,1,2
+2526,2026-05-09,Sevilla,Espanol,4646017,Ramón Sánchez-Pizjuán,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,2
+2526,2026-05-09,Ath Madrid,Celta,4646011,Riyadh Air Metropolitano,4,1,4,0,CL,7,2,4,6,1,6,0,ES1,6,1,2
+2526,2026-05-09,Sociedad,Betis,4646016,Anoeta,5,1,5,0,ES1,5,1,2,6,1,6,0,ES1,6,1,1
+2526,2026-05-10,Mallorca,Villarreal,4646014,Mallorca Son Moix,9,1,9,0,ES1,9,0,1,8,1,8,0,ES1,8,0,2
+2526,2026-05-10,Ath Bilbao,Valencia,4646010,San Mamés,8,1,8,0,ES1,8,0,1,8,1,8,0,ES1,8,0,1
+2526,2026-05-10,Oviedo,Getafe,4646018,Carlos Tartiere,7,1,7,0,ES1,7,1,2,7,1,7,0,ES1,7,1,1
+2526,2026-05-10,Barcelona,Real Madrid,4646012,Spotify Camp Nou,8,1,8,0,ES1,8,0,1,7,1,7,0,ES1,7,1,1
+2526,2026-05-11,Vallecano,Girona,4646009,Estadio de Vallecas,4,1,4,0,UCOL,8,1,3,10,1,10,0,ES1,10,0,1
+2526,2026-05-12,Celta,Levante,4645961,Abanca Balaídos,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2526,2026-05-12,Betis,Elche,4645960,La Cartuja,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2526,2026-05-12,Osasuna,Ath Madrid,4645965,El Sadar,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,4
+2526,2026-05-13,Espanol,Ath Bilbao,4645964,RCDE Stadium,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2526,2026-05-13,Villarreal,Sevilla,4645967,La Cerámica,3,1,3,0,ES1,3,1,2,4,1,4,0,ES1,4,1,2
+2526,2026-05-13,Alaves,Barcelona,4645959,Mendizorroza,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,1,2
+2526,2026-05-13,Getafe,Mallorca,4645962,Coliseum,3,1,3,0,ES1,3,1,2,3,1,3,0,ES1,3,1,2
+2526,2026-05-14,Valencia,Vallecano,4645966,Mestalla,4,1,4,0,ES1,4,1,2,3,1,3,0,ES1,3,2,4
+2526,2026-05-14,Girona,Sociedad,4645963,Montilivi,3,1,3,0,ES1,3,1,2,5,1,5,0,ES1,5,1,2
+2526,2026-05-14,Real Madrid,Oviedo,4645968,Santiago Bernabéu,4,1,4,0,ES1,4,1,2,4,1,4,0,ES1,4,1,2
+2526,2026-05-17,Ath Bilbao,Celta,4645989,San Mamés,4,1,4,0,ES1,4,2,2,5,1,5,0,ES1,5,1,3
+2526,2026-05-17,Ath Madrid,Girona,4645990,Riyadh Air Metropolitano,5,1,5,0,ES1,5,1,3,3,1,3,0,ES1,3,2,2
+2526,2026-05-17,Elche,Getafe,4645992,Manuel Martínez Valero,5,1,5,0,ES1,5,1,3,4,1,4,0,ES1,4,2,3
+2526,2026-05-17,Levante,Mallorca,4645993,Ciutat de València,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,2,2
+2526,2026-05-17,Osasuna,Espanol,4645997,El Sadar,5,1,5,0,ES1,5,1,2,4,1,4,0,ES1,4,1,3
+2526,2026-05-17,Oviedo,Alaves,4645996,Carlos Tartiere,3,1,3,0,ES1,3,2,3,4,1,4,0,ES1,4,1,2
+2526,2026-05-17,Sevilla,Real Madrid,4645998,Ramón Sánchez-Pizjuán,4,1,4,0,ES1,4,1,3,3,1,3,0,ES1,3,2,3
+2526,2026-05-17,Sociedad,Valencia,4645995,Anoeta,3,1,3,0,ES1,3,1,3,3,1,3,0,ES1,3,2,2
+2526,2026-05-17,Vallecano,Villarreal,4645994,Estadio de Vallecas,3,1,3,0,ES1,3,2,4,4,1,4,0,ES1,4,2,2
+2526,2026-05-17,Barcelona,Betis,4645991,Spotify Camp Nou,4,1,4,0,ES1,4,2,2,5,1,5,0,ES1,5,1,3
+2526,2026-05-23,Alaves,Vallecano,4645979,Mendizorroza,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2526,2026-05-23,Betis,Levante,4645980,La Cartuja,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,2
+2526,2026-05-23,Celta,Sevilla,4645981,Abanca Balaídos,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2526,2026-05-23,Espanol,Sociedad,4645982,RCDE Stadium,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2526,2026-05-23,Getafe,Osasuna,4645983,Coliseum,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,2
+2526,2026-05-23,Girona,Elche,4645988,Montilivi,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2526,2026-05-23,Mallorca,Oviedo,4645984,Mallorca Son Moix,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2526,2026-05-23,Real Madrid,Ath Bilbao,4645985,Santiago Bernabéu,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2526,2026-05-23,Valencia,Barcelona,4645987,Mestalla,6,1,6,0,ES1,6,1,3,6,1,6,0,ES1,6,1,3
+2526,2026-05-24,Villarreal,Ath Madrid,4645986,La Cerámica,7,1,7,0,ES1,7,1,3,7,1,7,0,ES1,7,1,2

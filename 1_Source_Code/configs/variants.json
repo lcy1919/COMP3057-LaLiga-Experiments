@@ -1,0 +1,7 @@
+{
+  "_note": "Main variants (preregistration section 2). Specs are oos.run specs; tuning adds lr, dropout, hidden from grid.json.",
+  "B": {},
+  "B+M1": {"kind": "gated", "drop": "absence"},
+  "B+M2": {"head": "dc"},
+  "B+M1+M2": {"kind": "gated", "head": "dc", "drop": "absence"}
+}

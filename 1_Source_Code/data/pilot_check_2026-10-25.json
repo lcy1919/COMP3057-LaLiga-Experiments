@@ -1,0 +1,203 @@
+{
+  "checked_date_local": "2026-10-25",
+  "purpose": "pilot data check; simple baselines only, no neural model trained",
+  "label_share_by_split": {
+    "train": {
+      "H": 0.4509,
+      "D": 0.2693,
+      "A": 0.2798
+    },
+    "val": {
+      "D": 0.2553,
+      "H": 0.4447,
+      "A": 0.3
+    },
+    "test": {
+      "A": 0.2658,
+      "H": 0.4895,
+      "D": 0.2447
+    }
+  },
+  "rows_by_split": {
+    "warmup": 380,
+    "train": 1140,
+    "val": 380,
+    "test": 380,
+    "forward": 89
+  },
+  "history_coverage": {
+    "warmup": {
+      "matches": 380,
+      "both_have_5_prior_matches": 326,
+      "both_have_5_prior_venue_matches": 274
+    },
+    "train": {
+      "matches": 1140,
+      "both_have_5_prior_matches": 1111,
+      "both_have_5_prior_venue_matches": 1082,
+      "involves_promoted_team": 324
+    },
+    "val": {
+      "matches": 380,
+      "both_have_5_prior_matches": 375,
+      "both_have_5_prior_venue_matches": 370,
+      "involves_promoted_team": 108
+    },
+    "test": {
+      "matches": 380,
+      "both_have_5_prior_matches": 375,
+      "both_have_5_prior_venue_matches": 370,
+      "involves_promoted_team": 108
+    },
+    "forward": {
+      "matches": 89,
+      "both_have_5_prior_matches": 75,
+      "both_have_5_prior_venue_matches": 63,
+      "involves_promoted_team": 26
+    }
+  },
+  "train_goal_stats": {
+    "mean_goals_per_team": 1.277,
+    "variance_over_mean": 1.106,
+    "draw_scorelines": {
+      "1-1": 142,
+      "0-0": 100,
+      "2-2": 53,
+      "3-3": 11
+    },
+    "share_of_draws_0_0_or_1_1": 0.7883
+  },
+  "train_class_share": {
+    "H": 0.4509,
+    "D": 0.2693,
+    "A": 0.2798
+  },
+  "val_majority_baseline": {
+    "accuracy": 0.4447,
+    "macro_f1": 0.2052,
+    "recall": {
+      "H": 1.0,
+      "D": 0.0,
+      "A": 0.0
+    },
+    "log_loss": null,
+    "brier": 1.1105,
+    "confusion_true_by_pred": {
+      "H": {
+        "H": 169,
+        "D": 0,
+        "A": 0
+      },
+      "D": {
+        "H": 97,
+        "D": 0,
+        "A": 0
+      },
+      "A": {
+        "H": 114,
+        "D": 0,
+        "A": 0
+      }
+    }
+  },
+  "val_frequency_baseline": {
+    "accuracy": 0.4447,
+    "macro_f1": 0.2052,
+    "recall": {
+      "H": 1.0,
+      "D": 0.0,
+      "A": 0.0
+    },
+    "log_loss": 1.0712,
+    "brier": 0.6477,
+    "confusion_true_by_pred": {
+      "H": {
+        "H": 169,
+        "D": 0,
+        "A": 0
+      },
+      "D": {
+        "H": 97,
+        "D": 0,
+        "A": 0
+      },
+      "A": {
+        "H": 114,
+        "D": 0,
+        "A": 0
+      }
+    }
+  },
+  "test_majority_baseline": {
+    "accuracy": 0.4895,
+    "macro_f1": 0.2191,
+    "recall": {
+      "H": 1.0,
+      "D": 0.0,
+      "A": 0.0
+    },
+    "log_loss": null,
+    "brier": 1.0211,
+    "confusion_true_by_pred": {
+      "H": {
+        "H": 186,
+        "D": 0,
+        "A": 0
+      },
+      "D": {
+        "H": 93,
+        "D": 0,
+        "A": 0
+      },
+      "A": {
+        "H": 101,
+        "D": 0,
+        "A": 0
+      }
+    }
+  },
+  "test_frequency_baseline": {
+    "accuracy": 0.4895,
+    "macro_f1": 0.2191,
+    "recall": {
+      "H": 1.0,
+      "D": 0.0,
+      "A": 0.0
+    },
+    "log_loss": 1.0495,
+    "brier": 0.6322,
+    "confusion_true_by_pred": {
+      "H": {
+        "H": 186,
+        "D": 0,
+        "A": 0
+      },
+      "D": {
+        "H": 93,
+        "D": 0,
+        "A": 0
+      },
+      "A": {
+        "H": 101,
+        "D": 0,
+        "A": 0
+      }
+    }
+  },
+  "test_schedule_subsets": {
+    "season": "2526",
+    "linked_matches": 380,
+    "either_team_rest_le_3_days": 109,
+    "rest_gap_ge_2_days": 144
+  },
+  "forward_test": {
+    "matches": 89,
+    "date_min": "2026-08-15",
+    "date_max": "2026-10-21",
+    "promoted_teams": [
+      "La Coruna",
+      "Malaga",
+      "Santander"
+    ]
+  }
+}

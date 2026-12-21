@@ -1,0 +1,22 @@
+{
+ "downloaded_local": "2026-11-25",
+ "source": "dcaribou/transfermarkt-datasets public bucket (snapshot last modified 2026-09-05)",
+ "files": [
+  {
+   "file": "player_valuations.csv.gz",
+   "url": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/player_valuations.csv.gz",
+   "sha256": "608e32e5ad2231074f3505c469ad727be66d7e6efda6af918afd85379439631d",
+   "bytes": 7197935,
+   "rows": 656301,
+   "header": "\"player_id\",\"date\",\"market_value_in_eur\",\"current_club_name\",\"current_club_id\",\"player_club_domestic_competition_id\""
+  },
+  {
+   "file": "players.csv.gz",
+   "url": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/players.csv.gz",
+   "sha256": "d22e407981d5b51a79bf8ff59835729f3526f7dc3495a6d8ed2f852ed2e86403",
+   "bytes": 4389958,
+   "rows": 50149,
+   "header": "\"player_id\",\"first_name\",\"last_name\",\"name\",\"last_season\",\"current_club_id\",\"player_code\",\"country_of_birth\",\"city_of_birth\",\"country_of_citizenship\",\"date_of_birth\",\"sub_position\",\"position\",\"foot\",\"height_in_cm\",\"contract_expiration_date\",\"agent_name\",\"image_url\",\"international_caps\",\"international_goals\",\"current_national_team_id\",\"url\",\"current_club_domestic_competition_id\",\"current_club_name\",\"market_value_in_eur\",\"highest_market_value_in_eur\""
+  }
+ ]
+}

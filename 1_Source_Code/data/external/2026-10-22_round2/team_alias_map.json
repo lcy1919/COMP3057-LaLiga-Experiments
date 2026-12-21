@@ -1,0 +1,106 @@
+{
+  "Alaves": {
+    "tm_name": "Deportivo Alavés",
+    "tm_id": "1108"
+  },
+  "Almeria": {
+    "tm_name": "UD Almería",
+    "tm_id": "3302"
+  },
+  "Ath Bilbao": {
+    "tm_name": "Athletic Bilbao",
+    "tm_id": "621"
+  },
+  "Ath Madrid": {
+    "tm_name": "Atlético de Madrid",
+    "tm_id": "13"
+  },
+  "Barcelona": {
+    "tm_name": "FC Barcelona",
+    "tm_id": "131"
+  },
+  "Betis": {
+    "tm_name": "Real Betis Balompié",
+    "tm_id": "150"
+  },
+  "Cadiz": {
+    "tm_name": "Cádiz CF",
+    "tm_id": "2687"
+  },
+  "Celta": {
+    "tm_name": "Celta de Vigo",
+    "tm_id": "940"
+  },
+  "Elche": {
+    "tm_name": "Elche CF",
+    "tm_id": "1531"
+  },
+  "Espanol": {
+    "tm_name": "RCD Espanyol Barcelona",
+    "tm_id": "714"
+  },
+  "Getafe": {
+    "tm_name": "Getafe CF",
+    "tm_id": "3709"
+  },
+  "Girona": {
+    "tm_name": "Girona FC",
+    "tm_id": "12321"
+  },
+  "Granada": {
+    "tm_name": "Granada CF",
+    "tm_id": "16795"
+  },
+  "Las Palmas": {
+    "tm_name": "UD Las Palmas",
+    "tm_id": "472"
+  },
+  "Leganes": {
+    "tm_name": "CD Leganés",
+    "tm_id": "1244"
+  },
+  "Levante": {
+    "tm_name": "Levante UD",
+    "tm_id": "3368"
+  },
+  "Mallorca": {
+    "tm_name": "RCD Mallorca",
+    "tm_id": "237"
+  },
+  "Osasuna": {
+    "tm_name": "CA Osasuna",
+    "tm_id": "331"
+  },
+  "Oviedo": {
+    "tm_name": "Real Oviedo",
+    "tm_id": "2497"
+  },
+  "Real Madrid": {
+    "tm_name": "Real Madrid",
+    "tm_id": "418"
+  },
+  "Sevilla": {
+    "tm_name": "Sevilla FC",
+    "tm_id": "368"
+  },
+  "Sociedad": {
+    "tm_name": "Real Sociedad",
+    "tm_id": "681"
+  },
+  "Valencia": {
+    "tm_name": "Valencia CF",
+    "tm_id": "1049"
+  },
+  "Valladolid": {
+    "tm_name": "Real Valladolid CF",
+    "tm_id": "366"
+  },
+  "Vallecano": {
+    "tm_name": "Rayo Vallecano",
+    "tm_id": "367"
+  },
+  "Villarreal": {
+    "tm_name": "Villarreal CF",
+    "tm_id": "1050"
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "checked_date_local": "2026-11-03",
+  "protocol": "Validation of M1 (walk-forward 2016/17-2024/25 only; 2025/26 and 2026/27 never loaded).\n\n1  What does M1 learn? All variants use the tuned B+M1 hyperparameters (configs/tuned_specs.json) and are compared\n   with the tuned B on the same folds and seeds.\n     load_only      rest days, matches in 7/14 days, league rest   (competition type zeroed)\n     comp_only      previous competition type only                 (load zeroed)\n     placebo_next   every schedule field taken from the NEXT fixture instead of the previous one. It is still\n                    pre-match information (fixture lists are public; the next fixture is always decided by games\n                    already played), but it cannot carry fatigue from the past.\n     elo_only       a team-strength control: pre-match Elo (from earlier results only) in the encoder, no schedule\n     m1_plus_elo    schedule + Elo: does the schedule add anything once strength is given?\n   Diagnostic context files are written to data/processed/ (context_v2_placebo_next.csv, context_v2_elo.csv).\n   Elo is diagnostic only: it occupies the two absence slots (susp_w = Elo/100, susp_ok = 1; inj slots empty).\n2  Does the gate fall back to B? The tuned B+M1 is retrained per fold and seed and predicts the validation season\n   twice: with its context, and with the context unobserved (sched_ok = 0, as in 2026/27). With no context the gate\n   path is exactly zero, so the prediction is the trunk alone; it should be close to the tuned B.",
+  "variants": {
+    "B": {
+      "kind": "b",
+      "head": "softmax",
+      "drop": null,
+      "absence": "raw",
+      "aux_ce": 0.0,
+      "lr": 0.003,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "hidden": 32,
+      "context": "v2"
+    },
+    "B+M1": {
+      "kind": "gated",
+      "head": "softmax",
+      "drop": "absence",
+      "absence": "raw",
+      "aux_ce": 0.0,
+      "lr": 0.003,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "hidden": 32,
+      "context": "v2"
+    },
+    "load_only": {
+      "kind": "gated",
+      "head": "softmax",
+      "drop": "absence+comp",
+      "absence": "raw",
+      "aux_ce": 0.0,
+      "lr": 0.003,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "hidden": 32,
+      "context": "v2"
+    },
+    "comp_only": {
+      "kind": "gated",
+      "head": "softmax",
+      "drop": "absence+load",
+      "absence": "raw",
+      "aux_ce": 0.0,
+      "lr": 0.003,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "hidden": 32,
+      "context": "v2"
+    },
+    "placebo_next": {
+      "kind": "gated",
+      "head": "softmax",
+      "drop": "absence",
+      "absence": "raw",
+      "aux_ce": 0.0,
+      "lr": 0.003,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "hidden": 32,
+      "context": "placebo_next"
+    },
+    "elo_only": {
+      "kind": "gated",
+      "head": "softmax",
+      "drop": "schedule+load",
+      "absence": "raw",
+      "aux_ce": 0.0,
+      "lr": 0.003,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "hidden": 32,
+      "context": "elo"
+    },
+    "m1_plus_elo": {
+      "kind": "gated",
+      "head": "softmax",
+      "drop": null,
+      "absence": "raw",
+      "aux_ce": 0.0,
+      "lr": 0.003,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "hidden": 32,
+      "context": "elo"
+    }
+  },
+  "information_channels": {
+    "B": {
+      "ensemble_log_loss": 1.0174847841262817,
+      "accuracy": 0.4915204678362573,
+      "brier": 0.6094390009801237
+    },
+    "B+M1": {
+      "ensemble_log_loss": 1.0138570070266724,
+      "accuracy": 0.49970760233918127,
+      "brier": 0.6070072784196114,
+      "vs_B": {
+        "cluster_bootstrap": [
+          -0.0036278569605201483,
+          -0.006316975690424442,
+          -0.0009240360232070088
+        ],
+        "fold_t": {
+          "mean": -0.003627856494858861,
+          "ci95": [
+            -0.006991779287779313,
+            -0.0002639337019384089
+          ],
+          "folds_below_zero": 6,
+          "folds": 9
+        },
+        "congestion_S1": [
+          -0.004381812643259764,
+          -0.00977263879030943,
+          0.001442363834939897
+        ]
+      }
+    },
+    "load_only": {
+      "ensemble_log_loss": 1.0148307085037231,
+      "accuracy": 0.5011695906432748,
+      "brier": 0.6077461626050749,
+      "vs_B": {
+        "cluster_bootstrap": [
+          -0.0026541135739535093,
+          -0.0057843816466629505,
+          0.0007449868135154247
+        ],
+        "fold_t": {
+          "mean": -0.0026541128754615784,
+          "ci95": [
+            -0.006727323915044576,
+            0.0014190981641214193
+          ],
+          "folds_below_zero": 6,
+          "folds": 9
+        },
+        "congestion_S1": [
+          -0.0026881948579102755,
+          -0.00833413377404213,
+          0.0031638892833143473
+        ]
+      }
+    },
+    "comp_only": {
+      "ensemble_log_loss": 1.0143027305603027,
+      "accuracy": 0.49912280701754386,
+      "brier": 0.6074910391355144,
+      "vs_B": {
+        "cluster_bootstrap": [
+          -0.0031820018775761127,
+          -0.005052560940384865,
+          -0.0012710264418274164
+        ],
+        "fold_t": {
+          "mean": -0.0031820014119148254,
+          "ci95": [
+            -0.005538069056537108,
+            -0.0008259337672925434
+          ],
+          "folds_below_zero": 8,
+          "folds": 9
+        },
+        "congestion_S1": [
+          -0.005711630918085575,
+          -0.009027497842907906,
+          -0.0024364590644836426
+        ]
+      }
+    },
+    "placebo_next": {
+      "ensemble_log_loss": 1.014799952507019,
+      "accuracy": 0.49853801169590645,
+      "brier": 0.6074186283975275,
+      "vs_B": {
+        "cluster_bootstrap": [
+          -0.0026848495472222567,
+          -0.005555578973144293,
+          8.872812941262964e-06
+        ],
+        "fold_t": {
+          "mean": -0.002684849314391613,
+          "ci95": [
+            -0.00630592761990688,
+            0.000936228991123654
+          ],
+          "folds_below_zero": 5,
+          "folds": 9
+        },
+        "congestion_S1": [
+          -0.000510841840878129,
+          -0.00500847352668643,
+          0.004098605364561081
+        ]
+      }
+    },
+    "elo_only": {
+      "ensemble_log_loss": 0.9962101578712463,
+      "accuracy": 0.5128654970760234,
+      "brier": 0.5942362652807709,
+      "vs_B": {
+        "cluster_bootstrap": [
+          -0.021274644881486893,
+          -0.02535770647227764,
+          -0.017321990802884102
+        ],
+        "fold_t": {
+          "mean": -0.021274644881486893,
+          "ci95": [
+            -0.02624757305895018,
+            -0.016301716704023604
+          ],
+          "folds_below_zero": 9,
+          "folds": 9
+        },
+        "congestion_S1": [
+          -0.02576391212642193,
+          -0.0369977243244648,
+          -0.014481885358691216
+        ]
+      }
+    },
+    "m1_plus_elo": {
+      "ensemble_log_loss": 0.9960572123527527,
+      "accuracy": 0.5178362573099415,
+      "brier": 0.5942441945124339,
+      "vs_B": {
+        "cluster_bootstrap": [
+          -0.021427586674690247,
+          -0.025086987763643265,
+          -0.017915410920977592
+        ],
+        "fold_t": {
+          "mean": -0.021427586674690247,
+          "ci95": [
+            -0.02607952450696984,
+            -0.016775648842410652
+          ],
+          "folds_below_zero": 9,
+          "folds": 9
+        },
+        "congestion_S1": [
+          -0.02495332807302475,
+          -0.0362304151058197,
+          -0.012450329028069973
+        ]
+      },
+      "vs_elo_only": {
+        "cluster_bootstrap": [
+          -0.0001529425207991153,
+          -0.0028375526890158653,
+          0.002544587943702936
+        ],
+        "fold_t": {
+          "mean": -0.00015294243348762393,
+          "ci95": [
+            -0.0035432879218599013,
+            0.0032374030548846535
+          ],
+          "folds_below_zero": 4,
+          "folds": 9
+        }
+      }
+    }
+  },
+  "elo_sanity_train": {
+    "home_win_rate_by_gap_tercile": [
+      0.2717391304347826,
+      0.4316901408450704,
+      0.6659420289855073
+    ]
+  },
+  "gate_fallback": {
+    "with_context_log_loss": 1.0138570070266724,
+    "without_context_log_loss": 1.0188312530517578,
+    "tuned_B_log_loss": 1.0174847841262817,
+    "without_minus_B": {
+      "cluster_bootstrap": [
+        0.0013464585645124316,
+        -0.00044708611676469445,
+        0.003163623157888651
+      ],
+      "fold_t": {
+        "mean": 0.0013464585645124316,
+        "ci95": [
+          -0.0009465309304641854,
+          0.0036394480594890487
+        ],
+        "folds_below_zero": 3,
+        "folds": 9
+      }
+    },
+    "with_minus_B": {
+      "cluster_bootstrap": [
+        -0.0036278569605201483,
+        -0.006316975690424442,
+        -0.0009240360232070088
+      ],
+      "fold_t": {
+        "mean": -0.003627856494858861,
+        "ci95": [
+          -0.006991779287779313,
+          -0.0002639337019384089
+        ],
+        "folds_below_zero": 6,
+        "folds": 9
+      }
+    },
+    "reproduces_cached_B+M1": true,
+    "mean_abs_prob_change_when_context_removed": 0.024251826107501984,
+    "mean_gate_with_context_per_fold": [
+      0.13961101770401002,
+      0.14065881073474884,
+      0.13813670873641967,
+      0.14175936579704285,
+      0.1462772458791733,
+      0.13766901195049286,
+      0.14012735784053804,
+      0.14368299543857574,
+      0.12807691544294358
+    ]
+  }
+}

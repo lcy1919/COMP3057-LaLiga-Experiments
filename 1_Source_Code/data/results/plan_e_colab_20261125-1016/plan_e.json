@@ -1,0 +1,298 @@
+{
+ "protocol": "Plan E (exploratory): more data for B' - other leagues as extra fitting rows, and line-up market values as inputs.\n\nBase: B'+M2 (16 form features + both teams' pre-match Elo, Dixon-Coles goal head) with its tuned hyperparameters\n(configs/tuned_specs_prime.json). Variants add\n  V  line-up and squad market values (extra_data.Values; 8 values + 2 missing flags)\n  L  the four other leagues (E0, D1, I1, F1) as fitting rows, with a 5-way league indicator; their Elo is computed\n     per league with the frozen settings. Fold v fits La Liga 2013/14 .. v-2 plus the other leagues 2013/14 .. v-1\n     (their season v-1 ends before La Liga season v starts), early-stops on La Liga v-1 and predicts La Liga v.\n  P  position-level line-up features: market value and 14-day minutes of the GK / DEF / MID / ATT starters, and the\n     attacking starters' goals + assists per 90 (extra_data.Values.positions)\n  M1p  a player-level M1: the gated context encoder of models.Model fed with each side's line-up load (14-day minutes\n     by position group, 30-day minutes, days since the previous game, regulars share, coverage mask) instead of the\n     club calendar\nand B' with a softmax head, with and without L (the softmax network overfits fastest, so it gains most from data).\nInputs are standardised with fit-split statistics and clipped to +-CLIP standard deviations (a near-constant column,\nsuch as the share of valued starters, otherwise yields values of 15+ that can blow up the goal head's expected goals);\nmissing values take the fit-split mean (flags mark them). A seed whose training diverges is dropped from the ensemble\nand counted in the report; the run does not stop.\n9 walk-forward folds (2016/17-2024/25, 3,420 La Liga matches), 5 seeds, ensemble. Nothing from 2025/26 or later is\nread. Not preregistered. Caches under data/results/plan_e/; writes data/results/plan_e.json.\nUsage: plan_e.py",
+ "n": 3420,
+ "fit_rows_other_leagues": 18549,
+ "value_coverage_la_liga": 0.9845029239766082,
+ "models": {
+  "B'+M2": {
+   "log_loss": 0.9899426698684692,
+   "accuracy": 0.5187134502923977,
+   "accuracy_2024_25": 0.5289473684210526,
+   "log_loss_2024_25": 0.9856346249580383,
+   "median_epochs": 62.0,
+   "diverged_seeds": 0
+  },
+  "B'+M2 +V": {
+   "log_loss": 0.9867416024208069,
+   "accuracy": 0.525438596491228,
+   "accuracy_2024_25": 0.5394736842105263,
+   "log_loss_2024_25": 0.9819719791412354,
+   "median_epochs": 49.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": -0.003201018087565899,
+    "ci95": [
+     -0.012482952094405574,
+     0.006080915919273776
+    ],
+    "folds_below_zero": 6,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": 0.006725146198830409,
+    "ci95": [
+     0.0010837968393344862,
+     0.012366495558326331
+    ],
+    "folds_below_zero": 1,
+    "folds": 9
+   }
+  },
+  "B'+M2 +P": {
+   "log_loss": 0.9859173893928528,
+   "accuracy": 0.5269005847953216,
+   "accuracy_2024_25": 0.5236842105263158,
+   "log_loss_2024_25": 0.9794372320175171,
+   "median_epochs": 33.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": -0.004025197122246027,
+    "ci95": [
+     -0.010821894413018333,
+     0.0027715001685262803
+    ],
+    "folds_below_zero": 5,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": 0.008187134502923975,
+    "ci95": [
+     -0.0012706920714310923,
+     0.017644961077279045
+    ],
+    "folds_below_zero": 3,
+    "folds": 9
+   }
+  },
+  "B'+M2 +V+P": {
+   "log_loss": 0.9857578873634338,
+   "accuracy": 0.5210526315789473,
+   "accuracy_2024_25": 0.5236842105263158,
+   "log_loss_2024_25": 0.9777660369873047,
+   "median_epochs": 30.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": -0.004184724297374487,
+    "ci95": [
+     -0.014303208165649896,
+     0.005933759570900922
+    ],
+    "folds_below_zero": 5,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": 0.0023391812865497085,
+    "ci95": [
+     -0.008385743033369034,
+     0.013064105606468451
+    ],
+    "folds_below_zero": 5,
+    "folds": 9
+   }
+  },
+  "B'+M1p+M2": {
+   "log_loss": 0.9910686612129211,
+   "accuracy": 0.5169590643274854,
+   "accuracy_2024_25": 0.5368421052631579,
+   "log_loss_2024_25": 0.9792755246162415,
+   "median_epochs": 55.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": 0.001126019866205752,
+    "ci95": [
+     -0.006333351997468955,
+     0.00858539172988046
+    ],
+    "folds_below_zero": 4,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": -0.0017543859649122797,
+    "ci95": [
+     -0.014100161283544537,
+     0.010591389353719978
+    ],
+    "folds_below_zero": 4,
+    "folds": 9
+   }
+  },
+  "B'+M1p+M2 +V+P": {
+   "log_loss": 0.9846779108047485,
+   "accuracy": 0.5233918128654971,
+   "accuracy_2024_25": 0.5263157894736842,
+   "log_loss_2024_25": 0.976002037525177,
+   "median_epochs": 31.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": -0.00526466965675354,
+    "ci95": [
+     -0.013406433518406292,
+     0.0028770942048992124
+    ],
+    "folds_below_zero": 5,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": 0.004678362573099415,
+    "ci95": [
+     -0.004467883618366123,
+     0.013824608764564953
+    ],
+    "folds_below_zero": 3,
+    "folds": 9
+   }
+  },
+  "B'+M2 +L": {
+   "log_loss": 0.9873121380805969,
+   "accuracy": 0.5210526315789473,
+   "accuracy_2024_25": 0.5394736842105263,
+   "log_loss_2024_25": 0.9864922761917114,
+   "median_epochs": 42.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": -0.0026304959319531918,
+    "ci95": [
+     -0.006627399398247567,
+     0.0013664075343411833
+    ],
+    "folds_below_zero": 7,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": 0.002339181286549708,
+    "ci95": [
+     -0.006269324542926877,
+     0.010947687116026294
+    ],
+    "folds_below_zero": 5,
+    "folds": 9
+   }
+  },
+  "B'+M2 +V+P+L": {
+   "log_loss": 0.9821581244468689,
+   "accuracy": 0.5271929824561403,
+   "accuracy_2024_25": 0.5263157894736842,
+   "log_loss_2024_25": 0.9806971549987793,
+   "median_epochs": 30.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": -0.007784517481923103,
+    "ci95": [
+     -0.015993510153301707,
+     0.0004244751894555022
+    ],
+    "folds_below_zero": 7,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": 0.008479532163742691,
+    "ci95": [
+     -0.0025432908080672573,
+     0.019502355135552638
+    ],
+    "folds_below_zero": 3,
+    "folds": 9
+   }
+  },
+  "B' (softmax)": {
+   "log_loss": 0.9930140376091003,
+   "accuracy": 0.5140350877192983,
+   "accuracy_2024_25": 0.5368421052631579,
+   "log_loss_2024_25": 0.9826847910881042,
+   "median_epochs": 48.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": 0.0030714005697518587,
+    "ci95": [
+     -0.00039247524358529363,
+     0.0065352763830890115
+    ],
+    "folds_below_zero": 2,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": -0.004678362573099416,
+    "ci95": [
+     -0.01676360993088951,
+     0.007406884784690679
+    ],
+    "folds_below_zero": 5,
+    "folds": 9
+   }
+  },
+  "B' (softmax) +L": {
+   "log_loss": 0.9883739352226257,
+   "accuracy": 0.5152046783625731,
+   "accuracy_2024_25": 0.5421052631578948,
+   "log_loss_2024_25": 0.985691249370575,
+   "median_epochs": 36.0,
+   "diverged_seeds": 0,
+   "vs_base_log_loss": {
+    "mean": -0.0015686992555856705,
+    "ci95": [
+     -0.004733575419094981,
+     0.0015961769079236407
+    ],
+    "folds_below_zero": 4,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": -0.0035087719298245615,
+    "ci95": [
+     -0.013921827052477489,
+     0.006904283192828365
+    ],
+    "folds_below_zero": 5,
+    "folds": 9
+   }
+  },
+  "Dixon-Coles (rolling)": {
+   "log_loss": 0.9809316694290285,
+   "accuracy": 0.525438596491228,
+   "accuracy_2024_25": 0.5236842105263158,
+   "log_loss_2024_25": 0.974170542800521,
+   "vs_base_log_loss": {
+    "mean": -0.009010946585031971,
+    "ci95": [
+     -0.017623998393034104,
+     -0.0003978947770298391
+    ],
+    "folds_below_zero": 7,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": 0.006725146198830408,
+    "ci95": [
+     -0.004078968891193318,
+     0.017529261288854132
+    ],
+    "folds_below_zero": 3,
+    "folds": 9
+   }
+  },
+  "average of B'+M2 +V+P+L and Dixon-Coles (rolling)": {
+   "log_loss": 0.9780392420844998,
+   "accuracy": 0.5283625730994153,
+   "accuracy_2024_25": 0.531578947368421,
+   "log_loss_2024_25": 0.975431635406708,
+   "vs_base_log_loss": {
+    "mean": -0.011903373929560894,
+    "ci95": [
+     -0.01856475996173648,
+     -0.005241987897385308
+    ],
+    "folds_below_zero": 9,
+    "folds": 9
+   },
+   "vs_base_accuracy": {
+    "mean": 0.009649122807017543,
+    "ci95": [
+     -0.0018826721277928945,
+     0.02118091774182798
+    ],
+    "folds_below_zero": 1,
+    "folds": 9
+   }
+  }
+ }
+}

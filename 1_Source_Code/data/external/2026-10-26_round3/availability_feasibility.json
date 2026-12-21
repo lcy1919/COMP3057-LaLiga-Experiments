@@ -1,0 +1,84 @@
+{
+  "checked_date_local": "2026-10-26",
+  "purpose": "feasibility of pre-match absence features; training split used for the signal check only",
+  "games": 2280,
+  "both_clubs_have_round_status": {
+    "2020": {
+      "yes": 380,
+      "no": 0
+    },
+    "2021": {
+      "yes": 380,
+      "no": 0
+    },
+    "2022": {
+      "yes": 380,
+      "no": 0
+    },
+    "2023": {
+      "yes": 380,
+      "no": 0
+    },
+    "2024": {
+      "yes": 380,
+      "no": 0
+    },
+    "2025": {
+      "yes": 380,
+      "no": 0
+    }
+  },
+  "lineup_consistency": {
+    "starting_total": 50127,
+    "starting_and_in_starting_lineup": 50119,
+    "injured_total": 9562,
+    "injured_but_in_lineup": 0
+  },
+  "red_card_follow_up": {
+    "second_yellow_with_next_game": 175,
+    "second_yellow_absent_from_next_lineup": 168,
+    "next_status_not_in_squad": 208,
+    "red_with_next_game": 269,
+    "red_absent_from_next_lineup": 264,
+    "next_status_absent": 213,
+    "next_status_starting": 8,
+    "next_status_injured": 9,
+    "next_status_bench": 2,
+    "next_status_sub_in": 2,
+    "next_status_None": 2
+  },
+  "injury_detail_hindsight": {
+    "spells_ge_3_rounds": 1078,
+    "identical_detail_every_round": 1007
+  },
+  "status_suspended_recorded_by_season": {
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 65
+  },
+  "train_result_by_absence_gap": {
+    "similar": {
+      "A": 316,
+      "n": 1122,
+      "H": 492,
+      "D": 314
+    },
+    "home_more_absent(diff>=1)": {
+      "H": 108,
+      "n": 211,
+      "D": 50,
+      "A": 53
+    },
+    "away_more_absent(diff<=-1)": {
+      "H": 72,
+      "n": 187,
+      "D": 52,
+      "A": 63
+    }
+  },
+  "test_matches_with_a_team_absence_weight_ge_1": 122,
+  "feature_rows": 2280
+}

@@ -1,0 +1,306 @@
+{
+  "date": "2026-10-22",
+  "games_rows": 88958,
+  "games_date_max": "2026-07-06",
+  "laliga_season_counts": {
+    "2012": 380,
+    "2013": 380,
+    "2014": 380,
+    "2015": 380,
+    "2016": 380,
+    "2017": 380,
+    "2018": 380,
+    "2019": 380,
+    "2020": 380,
+    "2021": 380,
+    "2022": 380,
+    "2023": 380,
+    "2024": 380,
+    "2025": 380
+  },
+  "matched_by_season": {
+    "2122": 380,
+    "2223": 379,
+    "2324": 379,
+    "2425": 380,
+    "2526": 380
+  },
+  "joined_rows": 1898,
+  "join_issues": [
+    {
+      "season": "2223",
+      "date": "2022-12-29",
+      "home": "Ath Madrid",
+      "away": "Elche",
+      "matches": 0
+    },
+    {
+      "season": "2324",
+      "date": "2023-12-11",
+      "home": "Granada",
+      "away": "Ath Bilbao",
+      "matches": 0
+    }
+  ],
+  "calendar_competitions": {
+    "USC": 11,
+    "ES1": 5268,
+    "SUC": 34,
+    "ELQ": 41,
+    "CDR": 1009,
+    "CL": 563,
+    "EL": 404,
+    "CLQ": 10,
+    "KLUB": 21,
+    "ECLQ": 8,
+    "UCOL": 37
+  },
+  "comp_names": {
+    "CDR": "copa-del-rey",
+    "CL": "uefa-champions-league",
+    "CLQ": "uefa-champions-league-qualifying",
+    "ECLQ": "uefa-conference-league-qualifying",
+    "EL": "uefa-europa-league",
+    "ELQ": "uefa-europa-league-qualifying",
+    "ES1": "laliga",
+    "SUC": "supercopa",
+    "UCOL": "uefa-conference-league",
+    "USC": "uefa-super-cup"
+  },
+  "gap_examples": [
+    {
+      "target_date": "2021-09-18",
+      "team": "Ath Madrid",
+      "previous_recorded_date": "2021-09-15",
+      "previous_competition": "CL",
+      "calendar_gap_days": 3,
+      "laliga_gap_days": 6
+    },
+    {
+      "target_date": "2021-09-19",
+      "team": "Villarreal",
+      "previous_recorded_date": "2021-09-14",
+      "previous_competition": "CL",
+      "calendar_gap_days": 5,
+      "laliga_gap_days": 21
+    },
+    {
+      "target_date": "2021-09-19",
+      "team": "Sociedad",
+      "previous_recorded_date": "2021-09-16",
+      "previous_competition": "EL",
+      "calendar_gap_days": 3,
+      "laliga_gap_days": 7
+    },
+    {
+      "target_date": "2021-09-19",
+      "team": "Sevilla",
+      "previous_recorded_date": "2021-09-14",
+      "previous_competition": "CL",
+      "calendar_gap_days": 5,
+      "laliga_gap_days": 22
+    },
+    {
+      "target_date": "2021-09-19",
+      "team": "Betis",
+      "previous_recorded_date": "2021-09-16",
+      "previous_competition": "EL",
+      "calendar_gap_days": 3,
+      "laliga_gap_days": 6
+    },
+    {
+      "target_date": "2021-09-19",
+      "team": "Real Madrid",
+      "previous_recorded_date": "2021-09-15",
+      "previous_competition": "CL",
+      "calendar_gap_days": 4,
+      "laliga_gap_days": 7
+    },
+    {
+      "target_date": "2021-09-20",
+      "team": "Barcelona",
+      "previous_recorded_date": "2021-09-14",
+      "previous_competition": "CL",
+      "calendar_gap_days": 6,
+      "laliga_gap_days": 22
+    },
+    {
+      "target_date": "2021-10-02",
+      "team": "Ath Madrid",
+      "previous_recorded_date": "2021-09-28",
+      "previous_competition": "CL",
+      "calendar_gap_days": 4,
+      "laliga_gap_days": 7
+    },
+    {
+      "target_date": "2021-10-02",
+      "team": "Barcelona",
+      "previous_recorded_date": "2021-09-29",
+      "previous_competition": "CL",
+      "calendar_gap_days": 3,
+      "laliga_gap_days": 6
+    },
+    {
+      "target_date": "2021-10-03",
+      "team": "Real Madrid",
+      "previous_recorded_date": "2021-09-28",
+      "previous_competition": "CL",
+      "calendar_gap_days": 5,
+      "laliga_gap_days": 8
+    },
+    {
+      "target_date": "2021-10-03",
+      "team": "Sociedad",
+      "previous_recorded_date": "2021-09-30",
+      "previous_competition": "EL",
+      "calendar_gap_days": 3,
+      "laliga_gap_days": 7
+    },
+    {
+      "target_date": "2021-10-03",
+      "team": "Villarreal",
+      "previous_recorded_date": "2021-09-29",
+      "previous_competition": "CL",
+      "calendar_gap_days": 4,
+      "laliga_gap_days": 8
+    }
+  ],
+  "stadium_missing": 0,
+  "stadium_variations": [
+    {
+      "season": "2223",
+      "team": "Villarreal",
+      "stadiums": [
+        "Ciutat de València",
+        "La Cerámica"
+      ]
+    },
+    {
+      "season": "2324",
+      "team": "Getafe",
+      "stadiums": [
+        "Civitas Metropolitano",
+        "Coliseum"
+      ]
+    },
+    {
+      "season": "2526",
+      "team": "Barcelona",
+      "stadiums": [
+        "Johan Cruyff",
+        "Olímpic Lluís Companys",
+        "Spotify Camp Nou"
+      ]
+    }
+  ],
+  "availability_spanish_club_season_counts": {
+    "2015": 20,
+    "2016": 20,
+    "2017": 20,
+    "2018": 20,
+    "2019": 20,
+    "2020": 20,
+    "2021": 20,
+    "2022": 20,
+    "2023": 20,
+    "2024": 20,
+    "2025": 20
+  },
+  "availability_samples": {
+    "athletic-bilbao.json": {
+      "scrapedAt": "2026-03-28T07:46:08.020777+00:00",
+      "competitions": [
+        "ES1",
+        "EL",
+        "CDR",
+        "SUC"
+      ],
+      "player_match_status_counts": {
+        "injured": 78,
+        "bench": 370,
+        "starting": 605,
+        "absent": 4,
+        "sub_in": 273,
+        "not_in_squad": 127,
+        "not_at_club": 400,
+        "not_included": 39
+      }
+    },
+    "atletico-madrid.json": {
+      "scrapedAt": "2026-03-28T07:45:29.689137+00:00",
+      "competitions": [
+        "ES1",
+        "CL",
+        "CDR",
+        "KLUB"
+      ],
+      "player_match_status_counts": {
+        "starting": 638,
+        "not_in_squad": 189,
+        "not_at_club": 588,
+        "bench": 384,
+        "not_included": 63,
+        "injured": 98,
+        "sub_in": 285,
+        "absent": 6
+      }
+    }
+  },
+  "weather": {
+    "weather_multivar_madrid_city_2021.json": {
+      "temperature_2m_previous_day1": {
+        "n": 24,
+        "non_null": 24
+      },
+      "relative_humidity_2m_previous_day1": {
+        "n": 24,
+        "non_null": 0
+      },
+      "precipitation_previous_day1": {
+        "n": 24,
+        "non_null": 0
+      },
+      "wind_speed_10m_previous_day1": {
+        "n": 24,
+        "non_null": 0
+      }
+    },
+    "weather_multivar_madrid_city_2025.json": {
+      "temperature_2m_previous_day1": {
+        "n": 24,
+        "non_null": 24
+      },
+      "relative_humidity_2m_previous_day1": {
+        "n": 24,
+        "non_null": 24
+      },
+      "precipitation_previous_day1": {
+        "n": 24,
+        "non_null": 24
+      },
+      "wind_speed_10m_previous_day1": {
+        "n": 24,
+        "non_null": 24
+      }
+    },
+    "weather_previous_day1_madrid_city_2021.json": {
+      "temperature_2m_previous_day1": {
+        "n": 24,
+        "non_null": 24
+      }
+    },
+    "weather_previous_day1_madrid_city_2025.json": {
+      "temperature_2m_previous_day1": {
+        "n": 24,
+        "non_null": 24
+      }
+    }
+  },
+  "limitations": [
+    "calendar is source-recorded competitive fixtures, not verified complete all-match exposure",
+    "date-only gaps are not exact rest hours or match-completion intervals",
+    "stadium is retrospective and pre-match announcement time has not been verified",
+    "absence data scraped retrospectively and season summaries leak future information",
+    "weather samples are Madrid city, not stadium-matched fixtures"
+  ]
+}

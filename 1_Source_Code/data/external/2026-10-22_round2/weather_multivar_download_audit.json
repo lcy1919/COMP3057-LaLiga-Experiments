@@ -1,0 +1,38 @@
+[
+  {
+    "name": "weather_multivar_madrid_city_2021.json",
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=40.4168&longitude=-3.7038&start_date=2021-08-15&end_date=2021-08-15&hourly=temperature_2m_previous_day1%2Crelative_humidity_2m_previous_day1%2Cprecipitation_previous_day1%2Cwind_speed_10m_previous_day1&models=gfs_seamless&timezone=UTC",
+    "bytes": 1446,
+    "sha256": "127a0c2504b930c30c54a7ac5fedbdd9e2de182739eb9a65c76dde2da188551e",
+    "json_type": "dict",
+    "keys": [
+      "latitude",
+      "longitude",
+      "generationtime_ms",
+      "utc_offset_seconds",
+      "timezone",
+      "timezone_abbreviation",
+      "elevation",
+      "hourly_units",
+      "hourly"
+    ]
+  },
+  {
+    "name": "weather_multivar_madrid_city_2025.json",
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=40.4168&longitude=-3.7038&start_date=2025-08-15&end_date=2025-08-15&hourly=temperature_2m_previous_day1%2Crelative_humidity_2m_previous_day1%2Cprecipitation_previous_day1%2Cwind_speed_10m_previous_day1&models=gfs_seamless&timezone=UTC",
+    "bytes": 1384,
+    "sha256": "90b62d52325dfe14da6dfb473f9bfd44d631194364b6f09ad3cdb51bee6dd6ac",
+    "json_type": "dict",
+    "keys": [
+      "latitude",
+      "longitude",
+      "generationtime_ms",
+      "utc_offset_seconds",
+      "timezone",
+      "timezone_abbreviation",
+      "elevation",
+      "hourly_units",
+      "hourly"
+    ]
+  }
+]

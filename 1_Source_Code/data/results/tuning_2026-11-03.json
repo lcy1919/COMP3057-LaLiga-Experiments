@@ -1,0 +1,845 @@
+{
+  "checked_date_local": "2026-11-03",
+  "grid": [
+    {
+      "dropout": 0.2,
+      "hidden": 32,
+      "lr": 0.001
+    },
+    {
+      "dropout": 0.2,
+      "hidden": 32,
+      "lr": 0.003
+    },
+    {
+      "dropout": 0.2,
+      "hidden": 64,
+      "lr": 0.001
+    },
+    {
+      "dropout": 0.2,
+      "hidden": 64,
+      "lr": 0.003
+    },
+    {
+      "dropout": 0.4,
+      "hidden": 32,
+      "lr": 0.001
+    },
+    {
+      "dropout": 0.4,
+      "hidden": 32,
+      "lr": 0.003
+    },
+    {
+      "dropout": 0.4,
+      "hidden": 64,
+      "lr": 0.001
+    },
+    {
+      "dropout": 0.4,
+      "hidden": 64,
+      "lr": 0.003
+    }
+  ],
+  "variants": {
+    "B": {},
+    "B+M1": {
+      "kind": "gated",
+      "drop": "absence"
+    },
+    "B+M2": {
+      "head": "dc"
+    },
+    "B+M1+M2": {
+      "kind": "gated",
+      "head": "dc",
+      "drop": "absence"
+    }
+  },
+  "diverged": {},
+  "protocol": "Phase 3: equal-budget tuning of the four main variants and the 2x2 module ablation (walk-forward only).\n\nconfigs/variants.json x configs/grid.json -> 4 x 8 specs, each run on all 9 walk-forward folds with 5 seeds (oos.run,\ncached by fingerprint). Data roles follow configs/preregistration.md:\n  selection    folds 1-8 (2016/17-2023/24): pick, per variant, the config with the lowest ensemble log loss\n  confirmation fold 9 (2024/25): report the selected configs (never used for selection)\n  nested       fold v uses the config that was best on folds 1..v-1 (folds 2-9): an estimate free of selection bias\nWrites data/results/tuning_2026-11-03.json and configs/tuned_specs.json. 2025/26 and 2026/27 are never loaded.",
+  "tuning_table": {
+    "B": [
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0202077627182007,
+        "confirmation_log_loss": 1.0042927265167236,
+        "all_9_folds_log_loss": 1.0184394121170044,
+        "epochs_median": 28.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0193465948104858,
+        "confirmation_log_loss": 1.0025907754898071,
+        "all_9_folds_log_loss": 1.0174847841262817,
+        "epochs_median": 23.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.020247459411621,
+        "confirmation_log_loss": 1.0047284364700317,
+        "all_9_folds_log_loss": 1.0185229778289795,
+        "epochs_median": 25.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0227231979370117,
+        "confirmation_log_loss": 1.0045113563537598,
+        "all_9_folds_log_loss": 1.0206996202468872,
+        "epochs_median": 22.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0201255083084106,
+        "confirmation_log_loss": 1.0059846639633179,
+        "all_9_folds_log_loss": 1.0185543298721313,
+        "epochs_median": 32.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.021095871925354,
+        "confirmation_log_loss": 1.0065271854400635,
+        "all_9_folds_log_loss": 1.019477128982544,
+        "epochs_median": 27.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0209282636642456,
+        "confirmation_log_loss": 1.003618597984314,
+        "all_9_folds_log_loss": 1.0190049409866333,
+        "epochs_median": 27.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0227357149124146,
+        "confirmation_log_loss": 1.0049930810928345,
+        "all_9_folds_log_loss": 1.0207643508911133,
+        "epochs_median": 23.0
+      }
+    ],
+    "B+M1": [
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0158535242080688,
+        "confirmation_log_loss": 0.9998180866241455,
+        "all_9_folds_log_loss": 1.0140719413757324,
+        "epochs_median": 28.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0154298543930054,
+        "confirmation_log_loss": 1.001273512840271,
+        "all_9_folds_log_loss": 1.0138570070266724,
+        "epochs_median": 24.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0182065963745117,
+        "confirmation_log_loss": 0.999725341796875,
+        "all_9_folds_log_loss": 1.01615309715271,
+        "epochs_median": 25.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.017685055732727,
+        "confirmation_log_loss": 1.0025830268859863,
+        "all_9_folds_log_loss": 1.0160071849822998,
+        "epochs_median": 22.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0163387060165405,
+        "confirmation_log_loss": 1.0032895803451538,
+        "all_9_folds_log_loss": 1.0148887634277344,
+        "epochs_median": 31.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0171923637390137,
+        "confirmation_log_loss": 1.0023233890533447,
+        "all_9_folds_log_loss": 1.0155401229858398,
+        "epochs_median": 25.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0159927606582642,
+        "confirmation_log_loss": 0.9998353719711304,
+        "all_9_folds_log_loss": 1.0141974687576294,
+        "epochs_median": 26.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.016456127166748,
+        "confirmation_log_loss": 1.0028108358383179,
+        "all_9_folds_log_loss": 1.0149400234222412,
+        "epochs_median": 23.0
+      }
+    ],
+    "B+M2": [
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.017417311668396,
+        "confirmation_log_loss": 1.0065724849700928,
+        "all_9_folds_log_loss": 1.0162123441696167,
+        "epochs_median": 34.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0184826850891113,
+        "confirmation_log_loss": 1.0062097311019897,
+        "all_9_folds_log_loss": 1.0171189308166504,
+        "epochs_median": 29.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0197073221206665,
+        "confirmation_log_loss": 1.006062388420105,
+        "all_9_folds_log_loss": 1.0181910991668701,
+        "epochs_median": 32.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.019838571548462,
+        "confirmation_log_loss": 1.0074894428253174,
+        "all_9_folds_log_loss": 1.0184664726257324,
+        "epochs_median": 26.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0176976919174194,
+        "confirmation_log_loss": 1.008417010307312,
+        "all_9_folds_log_loss": 1.0166665315628052,
+        "epochs_median": 40.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0179933309555054,
+        "confirmation_log_loss": 1.008213758468628,
+        "all_9_folds_log_loss": 1.01690673828125,
+        "epochs_median": 28.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0181430578231812,
+        "confirmation_log_loss": 1.006011962890625,
+        "all_9_folds_log_loss": 1.016795039176941,
+        "epochs_median": 31.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0200477838516235,
+        "confirmation_log_loss": 1.0070688724517822,
+        "all_9_folds_log_loss": 1.0186057090759277,
+        "epochs_median": 29.0
+      }
+    ],
+    "B+M1+M2": [
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0146654844284058,
+        "confirmation_log_loss": 0.9987176060676575,
+        "all_9_folds_log_loss": 1.0128934383392334,
+        "epochs_median": 32.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0148845911026,
+        "confirmation_log_loss": 1.0013997554779053,
+        "all_9_folds_log_loss": 1.0133861303329468,
+        "epochs_median": 26.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0152615308761597,
+        "confirmation_log_loss": 1.001020908355713,
+        "all_9_folds_log_loss": 1.0136791467666626,
+        "epochs_median": 29.0
+      },
+      {
+        "config": {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0164291858673096,
+        "confirmation_log_loss": 1.0028798580169678,
+        "all_9_folds_log_loss": 1.0149236917495728,
+        "epochs_median": 24.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.014479637145996,
+        "confirmation_log_loss": 1.0013151168823242,
+        "all_9_folds_log_loss": 1.013016939163208,
+        "epochs_median": 38.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0145347118377686,
+        "confirmation_log_loss": 1.0014352798461914,
+        "all_9_folds_log_loss": 1.013079285621643,
+        "epochs_median": 26.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        "selection_log_loss": 1.0150519609451294,
+        "confirmation_log_loss": 1.0009266138076782,
+        "all_9_folds_log_loss": 1.0134824514389038,
+        "epochs_median": 31.0
+      },
+      {
+        "config": {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        "selection_log_loss": 1.0152184963226318,
+        "confirmation_log_loss": 1.0027838945388794,
+        "all_9_folds_log_loss": 1.0138367414474487,
+        "epochs_median": 25.0
+      }
+    ]
+  },
+  "selected": {
+    "B": {
+      "config": {
+        "dropout": 0.2,
+        "hidden": 32,
+        "lr": 0.003
+      },
+      "spec": {
+        "dropout": 0.2,
+        "hidden": 32,
+        "lr": 0.003
+      }
+    },
+    "B+M1": {
+      "config": {
+        "dropout": 0.2,
+        "hidden": 32,
+        "lr": 0.003
+      },
+      "spec": {
+        "kind": "gated",
+        "drop": "absence",
+        "dropout": 0.2,
+        "hidden": 32,
+        "lr": 0.003
+      }
+    },
+    "B+M2": {
+      "config": {
+        "dropout": 0.2,
+        "hidden": 32,
+        "lr": 0.001
+      },
+      "spec": {
+        "head": "dc",
+        "dropout": 0.2,
+        "hidden": 32,
+        "lr": 0.001
+      }
+    },
+    "B+M1+M2": {
+      "config": {
+        "dropout": 0.4,
+        "hidden": 32,
+        "lr": 0.001
+      },
+      "spec": {
+        "kind": "gated",
+        "head": "dc",
+        "drop": "absence",
+        "dropout": 0.4,
+        "hidden": 32,
+        "lr": 0.001
+      }
+    }
+  },
+  "summary": {
+    "B": {
+      "confirmation_2024_25": {
+        "accuracy": 0.5157894736842106,
+        "macro_f1": 0.38374172719935434,
+        "log_loss": 1.0025907754898071,
+        "brier": 0.6001331173893083
+      },
+      "confirmation_recall": {
+        "H": 0.7810650887573964,
+        "D": 0.0,
+        "A": 0.5614035087719298
+      },
+      "selection_folds_log_loss_optimistic": 1.0193465948104858,
+      "nested_folds_2_9_log_loss": 1.0240146740266172,
+      "nested_picks": [
+        {
+          "dropout": 0.2,
+          "hidden": 64,
+          "lr": 0.001
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        }
+      ]
+    },
+    "B+M1": {
+      "confirmation_2024_25": {
+        "accuracy": 0.5131578947368421,
+        "macro_f1": 0.37943262411347517,
+        "log_loss": 1.001273512840271,
+        "brier": 0.5989281201582435
+      },
+      "confirmation_recall": {
+        "H": 0.7988165680473372,
+        "D": 0.0,
+        "A": 0.5263157894736842
+      },
+      "selection_folds_log_loss_optimistic": 1.0154298543930054,
+      "nested_folds_2_9_log_loss": 1.0208608535645334,
+      "nested_picks": [
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.003
+        }
+      ],
+      "vs_B_confirmation_log_loss_diff_match_bootstrap": [
+        -0.0013171592727303505,
+        -0.006499079987406731,
+        0.0036980845034122467
+      ],
+      "vs_B_nested_folds_2_9": {
+        "cluster_bootstrap": [
+          -0.003153820462083738,
+          -0.005651433556064915,
+          -0.0007664933744940522
+        ],
+        "fold_t": {
+          "mean": -0.0031538204620837383,
+          "ci95": [
+            -0.006430387654494548,
+            0.00012274673032707135
+          ],
+          "folds_below_zero": 6,
+          "folds": 8
+        }
+      },
+      "vs_B_all_9_folds_tuned_optimistic": {
+        "cluster_bootstrap": [
+          -0.0036278569605201483,
+          -0.006316975690424442,
+          -0.0009240360232070088
+        ],
+        "fold_t": {
+          "mean": -0.003627856494858861,
+          "ci95": [
+            -0.006991779287779313,
+            -0.0002639337019384089
+          ],
+          "folds_below_zero": 6,
+          "folds": 9
+        }
+      }
+    },
+    "B+M2": {
+      "confirmation_2024_25": {
+        "accuracy": 0.5052631578947369,
+        "macro_f1": 0.372301024428684,
+        "log_loss": 1.0065724849700928,
+        "brier": 0.6026545143902199
+      },
+      "confirmation_recall": {
+        "H": 0.7928994082840237,
+        "D": 0.0,
+        "A": 0.5087719298245614
+      },
+      "selection_folds_log_loss_optimistic": 1.017417311668396,
+      "nested_folds_2_9_log_loss": 1.0218760743222544,
+      "nested_picks": [
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        },
+        {
+          "dropout": 0.2,
+          "hidden": 32,
+          "lr": 0.001
+        }
+      ],
+      "vs_B_confirmation_log_loss_diff_match_bootstrap": [
+        0.003981626592576504,
+        -0.001252094516530633,
+        0.009009528905153275
+      ],
+      "vs_B_nested_folds_2_9": {
+        "cluster_bootstrap": [
+          -0.0021385997043628442,
+          -0.005111683591416008,
+          0.000800849482000458
+        ],
+        "fold_t": {
+          "mean": -0.002138599704362844,
+          "ci95": [
+            -0.006034179144633738,
+            0.0017569797359080507
+          ],
+          "folds_below_zero": 6,
+          "folds": 8
+        }
+      },
+      "vs_B_all_9_folds_tuned_optimistic": {
+        "cluster_bootstrap": [
+          -0.0012724066618829966,
+          -0.004301977809518576,
+          0.002055724849924445
+        ],
+        "fold_t": {
+          "mean": -0.0012724066618829966,
+          "ci95": [
+            -0.005219842965096834,
+            0.0026750296413308406
+          ],
+          "folds_below_zero": 6,
+          "folds": 9
+        }
+      }
+    },
+    "B+M1+M2": {
+      "confirmation_2024_25": {
+        "accuracy": 0.5184210526315789,
+        "macro_f1": 0.38076781470696525,
+        "log_loss": 1.0013151168823242,
+        "brier": 0.5979961317888493
+      },
+      "confirmation_recall": {
+        "H": 0.8284023668639053,
+        "D": 0.0,
+        "A": 0.5
+      },
+      "selection_folds_log_loss_optimistic": 1.014479637145996,
+      "nested_folds_2_9_log_loss": 1.020581872690175,
+      "nested_picks": [
+        {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 64,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.003
+        },
+        {
+          "dropout": 0.4,
+          "hidden": 32,
+          "lr": 0.001
+        }
+      ],
+      "vs_B_confirmation_log_loss_diff_match_bootstrap": [
+        -0.0012756130890920758,
+        -0.015001104213297367,
+        0.012251069769263268
+      ],
+      "vs_B_nested_folds_2_9": {
+        "cluster_bootstrap": [
+          -0.0034328013364421693,
+          -0.007401382780976986,
+          0.0001415559897003198
+        ],
+        "fold_t": {
+          "mean": -0.0034328013364421693,
+          "ci95": [
+            -0.00835772447920861,
+            0.0014921218063242729
+          ],
+          "folds_below_zero": 5,
+          "folds": 8
+        }
+      },
+      "vs_B_all_9_folds_tuned_optimistic": {
+        "cluster_bootstrap": [
+          -0.00446791248396039,
+          -0.00882800668478012,
+          0.0001726249320199713
+        ],
+        "fold_t": {
+          "mean": -0.004467912949621677,
+          "ci95": [
+            -0.01028003043034817,
+            0.0013442045311048137
+          ],
+          "folds_below_zero": 7,
+          "folds": 9
+        }
+      }
+    }
+  },
+  "ablation_2x2": {
+    "confirmation_2024_25": {
+      "log_loss": {
+        "B": 1.0025907754898071,
+        "B+M1": 1.001273512840271,
+        "B+M2": 1.0065724849700928,
+        "B+M1+M2": 1.0013151168823242
+      },
+      "M1_main_effect": -0.0032873153686523438,
+      "M2_main_effect": 0.0020116567611694336,
+      "interaction": -0.003940105438232422
+    },
+    "nested_folds_2_9": {
+      "log_loss": {
+        "B": 1.0240146740266172,
+        "B+M1": 1.0208608535645334,
+        "B+M2": 1.0218760743222544,
+        "B+M1+M2": 1.020581872690175
+      },
+      "M1_main_effect": -0.0022240110470815866,
+      "M2_main_effect": -0.0012087902893606062,
+      "interaction": 0.0018596188300044059
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": "context_v1",
+  "built": "2026-10-26",
+  "key": [
+    "season",
+    "date",
+    "home",
+    "away"
+  ],
+  "rule": "every value uses only events dated strictly before the match; *_ok = 1 means observed, 0 means not observable (value blank, model sees mask 0, never an imputed 0 without the mask)",
+  "match_fields": {
+    "season": "Football-Data season code",
+    "split": "pilot_check.SPLIT",
+    "tm_game_id": "Transfermarkt game id",
+    "tm_join": "same_date | date_differs (FD date used) | blank (no Transfermarkt game, 2026/27)"
+  },
+  "side_fields (prefix h_ / a_)": {
+    "rest_days": "days since the previous competitive fixture of any competition (raw; cap at 14 when used)",
+    "n7": "competitive fixtures in the previous 7 days",
+    "n14": "competitive fixtures in the previous 14 days",
+    "prev_comp": "previous fixture: league | ucl | uel_uecl | cup | supercup | other",
+    "sched_ok": "schedule observed: Transfermarkt calendar covers the date (to its snapshot end) and the club is mapped",
+    "league_rest_days": "days since the previous SP1/SP2 league match (Football-Data, all seasons incl. 2026/27)",
+    "susp_w": "start-share-weighted players sent off (red, or 2+ yellows) in the previous La Liga match",
+    "susp_ok": "previous La Liga match in the same spell has lineup and appearance records",
+    "inj_w": "start-share-weighted players recorded injured in the previous La Liga match",
+    "inj_ok": "susp_ok and the previous match is in a season with availability records (2020/21-2025/26)"
+  },
+  "sources": {
+    "schedule": "transfermarkt-datasets games (snapshot 2026-09-05, last game 2026-07-06) + Football-Data SP1/SP2",
+    "absence": "withqwerty/availability-data @5c6286c (injuries), transfermarkt lineups/appearances (cards, start share)"
+  },
+  "spell_rule": "a club's La Liga sequence restarts after a gap > 120 days (a stay in Segunda)",
+  "known_limits": [
+    "calendar completeness of Transfermarkt cups is not independently verified",
+    "date-only rest, not hours",
+    "injury status is retrospective (only the previous match is read)",
+    "2026/27 has no Transfermarkt or availability data: only league_rest_days is observed"
+  ]
+}
